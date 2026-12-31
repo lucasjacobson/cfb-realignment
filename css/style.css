@@ -72,6 +72,7 @@ button:disabled { opacity: .45; cursor: default; }
 .count input::-webkit-inner-spin-button { appearance: none; }
 
 .actions { display: flex; gap: 8px; margin-left: auto; }
+.about { margin-left: -8px; color: inherit; text-underline-offset: 3px; white-space: nowrap; }
 
 /* Layout: two panes that scroll on their own */
 
@@ -104,7 +105,17 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
 }
 
 .conf { display: flex; flex-direction: column; min-height: 170px; border-radius: 8px; background: var(--card); }
-.conf-head { display: flex; align-items: center; gap: 8px; padding: 8px 8px 6px 10px; border-bottom: 1px solid var(--rule); }
+.conf-head { display: flex; align-items: center; gap: 8px; padding: 8px 8px 0 10px; }
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 16px;
+  padding: 0 17px 7px;
+  border-bottom: 1px solid var(--rule);
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.stats b { color: var(--ink); font-weight: 600; }
 .conf-name {
   flex: 1;
   min-width: 0;
@@ -161,6 +172,8 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
 }
 .team img { width: 46px; height: 46px; object-fit: contain; pointer-events: none; }
 .team span { max-width: 100%; overflow-wrap: break-word; }
+.team .score { margin-top: -2px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.team[aria-pressed="true"] .score { color: inherit; }
 .team:hover { background: rgb(23 35 29 / 7%); }
 .team[aria-pressed="true"] { background: var(--flag); }
 .team.lifted { opacity: .25; }
@@ -187,9 +200,10 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
 @media (max-width: 760px) {
   .toolbar { gap: 10px 16px; padding: 10px 12px; }
   .toolbar h1 { font-size: 23px; }
-  .count { margin-left: auto; }
+  .about { margin-left: auto; }
+  .count { order: 1; margin-left: 0; }
   .count label { margin-right: 2px; }
-  .actions { margin-left: 0; width: 100%; }
+  .actions { order: 2; margin-left: 0; width: 100%; }
   .actions button { flex: 1; padding: 0 6px; }
 
   main { grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr 36%; }

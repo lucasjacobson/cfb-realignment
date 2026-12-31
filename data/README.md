@@ -42,7 +42,7 @@ The game-score rating gives each team a number so that the difference between tw
 | `raw/pageviews.csv` | Wikipedia page views, 2016–2026. Not used in the score: they didn't improve the fan estimate | `fetch_pageviews.py` |
 | `margin_curve.csv` | Fitted from the game scores | `fit_margins.py` |
 | `fans.csv`, `fans_by_metro.csv` | Modeled | `fans.py` |
-| `importance.csv` | | `score.py` |
+| `importance.csv`, and `js/scores.js` for the site | | `score.py` |
 
 ## Rebuild
 

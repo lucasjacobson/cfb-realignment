@@ -8,6 +8,8 @@ const $ = (id) => document.getElementById(id);
 const board = $("board");
 const pool = $("pool");
 const teamById = new Map(TEAMS.map((t) => [t.id, t]));
+const scoreOf = (id) => SCORES[id] ?? 0;
+const rankOf = new Map([...TEAMS].sort((a, b) => scoreOf(b.id) - scoreOf(a.id)).map((t, i) => [t.id, i + 1]));
 
 // ---------- State ----------
 // conferences: [{ id, name }], in board order
@@ -129,7 +131,13 @@ const logoUrl = (id) =>
 const tiles = new Map(
   TEAMS.map((t) => {
     const img = el("img", { src: logoUrl(t.id), alt: "", draggable: false });
-    const tile = el("button", { type: "button", className: "team", title: `${t.school} ${t.mascot}` }, img, el("span", { textContent: t.school }));
+    const tile = el(
+      "button",
+      { type: "button", className: "team", title: `${t.school} ${t.mascot}\nImportance score ${scoreOf(t.id).toFixed(1)}, ranked ${rankOf.get(t.id)} of ${TEAMS.length}` },
+      img,
+      el("span", { textContent: t.school }),
+      el("span", { className: "score", textContent: scoreOf(t.id).toFixed(1) })
+    );
     tile.dataset.team = t.id;
     return [t.id, tile];
   })
@@ -154,11 +162,19 @@ function conferenceCard(conf, teamIds) {
   remove.disabled = state.conferences.length === 1;
   remove.addEventListener("click", () => change((s) => dropConferences(s, [conf]), `${conf.name} removed`));
 
-  const size = el("span", { className: "size", textContent: teamCount(teamIds.length) });
+  const total = teamIds.reduce((sum, id) => sum + scoreOf(id), 0);
+  const stats = el(
+    "div",
+    { className: "stats" },
+    el("span", { textContent: teamCount(teamIds.length) }),
+    el("span", {}, "Average ", el("b", { textContent: teamIds.length ? (total / teamIds.length).toFixed(1) : "–" })),
+    el("span", {}, "Total ", el("b", { textContent: total.toFixed(1) }))
+  );
   const card = el(
     "section",
     { className: "conf" },
-    el("div", { className: "conf-head" }, name, size, move, remove),
+    el("div", { className: "conf-head" }, name, move, remove),
+    stats,
     el("div", { className: "teams" }, ...teamIds.map((id) => tiles.get(id)))
   );
   card.dataset.conf = conf.id;
