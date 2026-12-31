@@ -331,16 +331,17 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
   left: 0;
   z-index: 1;
   flex-direction: row;
-  gap: 5px;
+  gap: 3px;
   height: 24px;
-  padding: 0 3px;
+  padding: 0 0 0 3px;
   border-right: 1px solid var(--gridline);
   border-radius: 3px 0 0 3px;
   background: var(--card);
 }
-.grid .conf .team[aria-pressed="true"] { background: var(--flag); }
+.grid .conf .team[aria-pressed="true"] { background: var(--flag); box-shadow: inset 0 0 0 2px var(--ink); } /* the outline sets it apart from the Big 8 */
 .grid .conf .team img { width: 20px; height: 20px; }
-.grid .conf .team .name { font-size: 13px; }
+.grid .conf .team .name { flex: 1; align-self: stretch; padding-left: 4px; font-size: 13px; line-height: 24px; text-align: left; background: var(--classic, none); }
+.grid .conf .team[aria-pressed="true"] .name { background: none; }
 .grid .conf .team .rank, .grid .conf .team .score { display: none; }
 .column { display: grid; place-items: center; height: 26px; border-bottom: 1px solid var(--gridline); }
 .column img { width: 20px; height: 20px; object-fit: contain; }
@@ -360,6 +361,9 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
 .cell.dark, .legend .step.dark { color: #fff; }
 .cell.dark { border-color: rgb(255 255 255 / .5); }
 .cell.self { background: #8b9a91; }
+.legend .key { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; }
+.legend .classics { display: flex; flex-wrap: wrap; gap: 3px; }
+.legend .classic { padding: 4px 7px; border-radius: 3px; background: var(--classic); font: 600 13px/1 var(--display); }
 .legend .steps { display: flex; gap: 1px; }
 .legend .step {
   min-width: 38px;

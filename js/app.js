@@ -389,6 +389,22 @@ function scoreBar(id) {
 
 // Team tiles are created once and moved between conferences, so logos never reload.
 // Logos outside FBS wait until they are first scrolled into view.
+// The conferences whose schools have colored names in the grids, with their members in 1990, before expansion.
+// The Big East's first football season was 1991. Everyone else stays white.
+// Listed in color wheel order for the legend.
+const CLASSICS = [
+  { name: "SEC", color: "#f2a099" },
+  { name: "SWC", color: "#cfae88", source: "Southwest" },
+  { name: "Big 8", color: "#fbec8c", source: "Big Eight" },
+  { name: "Pac-10", color: "#b5e0b0" },
+  { name: "Big Ten", color: "#b3d1f7" },
+  { name: "ACC", color: "#d3bff0" },
+  { name: "Big East", color: "#fccbe6", year: 1991 },
+];
+const classicColor = new Map(
+  CLASSICS.flatMap(({ name, color, source = name, year = 1990 }) => PAST_SEASONS[year][source].map((id) => [id, color]))
+);
+
 const tiles = new Map(
   [...teamById.values()].map((t) => {
     const rank = rankOf.get(t.id);
@@ -410,6 +426,7 @@ const tiles = new Map(
       share: `${about}. The bar is ${BASE.toFixed(1)} points longer than the score, because 0 is set at the lowest FBS school's total.`,
     });
     tile.dataset.team = t.id;
+    if (classicColor.has(t.id)) tile.style.setProperty("--classic", classicColor.get(t.id));
     tile.dataset.about = `${t.school} ${t.mascot}\n${about}`;
     tint(tile, scoreOf(t.id));
     return [t.id, tile];
@@ -638,7 +655,17 @@ function gridLegend(grid) {
     shadeCell(sample, grid, parseInt(step));
     return sample;
   });
-  return el("div", { className: "legend" }, el("span", { textContent: grid.title }), el("span", { className: "steps" }, ...steps));
+  const classics = CLASSICS.map(({ name, color, year = 1990 }) => {
+    const sample = el("b", { className: "classic", textContent: name, title: `${name} members in ${year}` });
+    sample.style.setProperty("--classic", color);
+    return sample;
+  });
+  return el(
+    "div",
+    { className: "legend" },
+    el("span", { className: "key" }, grid.title, el("span", { className: "steps" }, ...steps)),
+    el("span", { className: "key" }, "Classic conferences", el("span", { className: "classics" }, ...classics))
+  );
 }
 
 const teamCount = (n) => `${n} ${n === 1 ? "team" : "teams"}`;
