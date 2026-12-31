@@ -11,17 +11,23 @@ from common import DATA, SCHOOLS, TEAMS, read_csv, write_csv
 from measures import all_measures, scale
 
 WEIGHTS = {
-    "football_value": 20, "department_value": 10, "polls": 15, "fans": 10, "attendance": 10, "tv": 5,
-    "sagarin": 7, "score_rating": 3, "draft": 10, "academics": 5, "research": 5,
+    "football_value": 15, "department_value": 10, "polls": 15, "fans": 10, "attendance": 10, "tv": 5,
+    "sagarin": 10, "score_rating": 5, "draft": 10, "academics": 5, "research": 5,
 }
 CONFERENCES = {
     "8": "SEC", "5": "Big Ten", "4": "Big 12", "1": "ACC", "9": "Pac-12", "151": "American",
     "17": "Mountain West", "37": "Sun Belt", "15": "MAC", "12": "Conference USA", None: "Independent",
 }
+POWER = np.array([CONFERENCES[t["conference"]] in ("SEC", "Big Ten", "Big 12", "ACC") or t["school"] == "Notre Dame"
+                  for t in TEAMS])
 
 
 def combine(measures, weights=WEIGHTS):
-    return scale(sum(w * scale(measures[k]) for k, w in weights.items()) / sum(weights.values()))
+    """Weighted sum of the parts, each divided by its spread among power conference schools.
+
+    Without that, a part where those schools barely differ would count for less than its weight says.
+    """
+    return scale(sum(w * measures[k] / measures[k][POWER].std() for k, w in weights.items()))
 
 
 def ranks(score):

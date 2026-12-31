@@ -4,20 +4,22 @@
 
 | Part | Weight | Measured by |
 |---|---|---|
-| Football program value | 20% | The Athletic's 2026 estimates |
+| Football program value | 15% | The Athletic's 2026 estimates |
 | Athletic department value | 10% | CNBC's 2025 estimates |
 | Polls | 15% | TipTop25 season-ending top 25s, 1901–2025 |
 | Fans | 10% | Modeled, see below |
 | Attendance | 10% | Average home crowd since 2002, excluding 2020 |
 | TV | 5% | Networks a team's games were on since 2016, credit shared with the opponent |
-| Strength | 10% | Sagarin ratings since 1998 (7%) and a rating from every game score since 1869 (3%) |
+| Strength | 15% | Sagarin ratings since 1998 (10%) and a rating from every game score since 1869 (5%) |
 | NFL draft | 10% | Picks since 1970, early picks worth more |
 | Academics | 5% | US News national rank blended with four global rankings |
 | Research | 5% | Total R&D spending, 2010–2025 |
 
+Each part is divided by its spread (standard deviation) among power conference schools and Notre Dame before weighting. Otherwise a part where those schools barely differ would count for less than its weight says. The columns in `importance.csv` show each part on a 0–100 scale before that step.
+
 Older seasons count less. A season's weight halves every 25 years for polls, the draft and the game-score rating, every 10 for attendance, Sagarin and research, and every 5 for TV.
 
-These were chosen by judgment, then checked. Against The Athletic's valuations, polls fit best at about 25 years, the draft at about 15 and game scores at about 25, but nearby values do almost as well. For predicting future results alone, 3 to 5 years works best.
+These half-lives were chosen by judgment, then checked. Against The Athletic's valuations, polls fit best at about 25 years, the draft at about 15 and game scores at about 25, but nearby values do almost as well. For predicting future results alone, 3 to 5 years works best.
 
 The game-score rating gives each team a number so that the difference between two teams, plus home field, matches the scoring margin as closely as possible. Blowouts are shrunk first: a margin m becomes ((1 + m)^p − 1) / p. `fit_margins.py` picks p for each season from the data. It drifts from about 0.7 in the 1910s to about 0.97 now, so modern blowouts count almost in full and early ones count less.
 
