@@ -7,8 +7,9 @@ Build your own college football conferences. Pick how many conferences there are
 - **Move several at once:** Ctrl-click or Shift-click teams to select them (on a touch screen, press, hold and let go), then drag any one of them or press **Move here** on a conference.
 - **Scores:** the bold number on each team is its importance score, from 0 to 100, and the other number is its national rank. Each conference shows its average, which updates as teams move, shaded like the teams: blue is high, white is 50 and red is low. **Sort by average** puts the strongest conferences first.
 - **Shared history and compactness:** each conference also gets a 0–100 score for how often its teams have played each other, and one for how close together their campuses are. Hover over either (or tap it) for the details.
-- **Conferences:** set the number at the top, click a name to rename it, or press × to remove one. Teams from removed conferences go to **Independent**.
-- **Reset to…** restores the real conferences of any season since 1978. Schools that have since left FBS, like Idaho, come back for the seasons they were in it. They have no score and don't count in averages. Teams that were independent, or not yet in FBS, go to **Independent**. Undo brings your board back.
+- **Conferences:** set the number at the top, click a name to rename it, or press × to remove one. Teams from removed conferences go to **FBS Independents**, or back to their own list if they aren't an FBS school.
+- **Other schools:** the list at the left also has every FCS school, and a **No D-I football** list for schools with no team or a lower-division one that season. They can be moved like any other team. They're scored on the same scale, where a score below 0 means below every current FBS school.
+- **Reset to…** restores the real conferences of any season since 1978. Schools that have since left FBS, like Idaho, come back for the seasons they were in it. Undo brings your board back.
 
 The board is saved in your browser.
 
@@ -28,7 +29,7 @@ In the repository, go to **Settings → Pages**, choose **Deploy from a branch**
 
 ## Importance score
 
-`data/importance.csv` rates every team from 0 to 100 on how much it matters to conference realignment. The site shows each team's score and the average for each conference. See [data/README.md](data/README.md) for the formula, the sources and how to rebuild it.
+`data/importance.csv` rates every team from 0 to 100 on how much it matters to conference realignment. The site shows each team's score and the average for each conference. See [data/README.md](data/README.md) for the formula, the sources and how to rebuild it. `data/fcs_importance.csv` rates the other schools on the same scale.
 
 ## Credits
 

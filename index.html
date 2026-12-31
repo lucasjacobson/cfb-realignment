@@ -23,7 +23,7 @@
       <input id="count" type="number" min="1" max="40" inputmode="numeric">
       <button type="button" id="more" aria-label="Add a conference">+</button>
     </div>
-    <input type="search" id="search" placeholder="Find a team" aria-label="Find a team">
+    <input type="search" id="search" autocomplete="off" placeholder="Find a team" aria-label="Find a team">
     <div class="actions">
       <button type="button" id="undo">Undo</button>
       <button type="button" id="sort">Sort by average</button>
@@ -35,17 +35,35 @@
   <main>
     <div class="side">
       <section class="details" id="details" aria-label="School details"></section>
-      <section class="pool" id="pool" data-conf="" aria-labelledby="pool-title">
-        <div class="pool-head">
-          <h2 id="pool-title">Independent</h2>
-          <span class="size" id="pool-size"></span>
-          <button type="button" class="move-here" data-move="">Move here</button>
-        </div>
+      <div class="pool" id="pool">
         <div class="scroll">
-          <div class="teams" id="pool-teams"></div>
-          <p class="empty" id="pool-empty">Every team has a conference. Drag one here to make it independent.</p>
+          <section class="group" data-conf="" aria-labelledby="pool-title">
+            <div class="pool-head">
+              <h2 id="pool-title">FBS Independents</h2>
+              <span class="size" id="pool-size"></span>
+              <button type="button" class="move-here" data-move="">Move here</button>
+            </div>
+            <div class="teams" id="pool-teams"></div>
+            <p class="empty" id="pool-empty">No independents. Drag a team here to make it one.</p>
+          </section>
+          <section class="group" id="fcs" data-conf="fcs" aria-labelledby="fcs-title">
+            <div class="pool-head">
+              <h2 id="fcs-title">FCS</h2>
+              <span class="size" id="fcs-size"></span>
+              <button type="button" class="move-here" data-move="fcs">Move here</button>
+            </div>
+            <div class="teams" id="fcs-teams"></div>
+          </section>
+          <section class="group" id="no-football" data-conf="no-football" aria-labelledby="no-football-title">
+            <div class="pool-head">
+              <h2 id="no-football-title">No D-I football</h2>
+              <span class="size" id="no-football-size"></span>
+              <button type="button" class="move-here" data-move="no-football">Move here</button>
+            </div>
+            <div class="teams" id="no-football-teams"></div>
+          </section>
         </div>
-      </section>
+      </div>
     </div>
     <section class="board scroll" id="board" aria-label="Conferences"></section>
   </main>
@@ -56,6 +74,7 @@
   <script src="js/teams.js"></script>
   <script src="js/scores.js"></script>
   <script src="js/details.js"></script>
+  <script src="js/fcs.js"></script>
   <script src="js/matchups.js"></script>
   <script src="js/seasons.js"></script>
   <script src="js/app.js"></script>
