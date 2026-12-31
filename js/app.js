@@ -801,13 +801,18 @@ function view(id) {
   $("details").scrollTop = 0;
 }
 
-const plain = (s) => s.normalize("NFD").replace(/[^\p{L}\p{N}& ]/gu, "").toLowerCase();
+const plain = (s) => s.normalize("NFD").replace(/[-–]/g, " ").replace(/[^\p{L}\p{N}& ]/gu, "").toLowerCase();
+
+// Everything each team can be found by, including names from js/aliases.js
+const searchNames = new Map(
+  [...teamById.values()].map((t) => [t.id, [`${t.school} ${t.mascot} ${t.abbr} ${shortName(t)}`, ...(ALIASES[t.id] ?? [])].map(plain)])
+);
 
 /** Hide non-matching teams in the pool; fade them on the board. */
 function renderSearch() {
   const query = plain($("search").value.trim());
   for (const t of teamById.values()) {
-    const miss = query !== "" && !plain(`${t.school} ${t.mascot} ${t.abbr} ${shortName(t)}`).includes(query);
+    const miss = query !== "" && !searchNames.get(t.id).some((name) => name.includes(query));
     const tile = tiles.get(t.id);
     tile.hidden = miss && (!state.placement[t.id] || state.placement[t.id] in GROUPS);
     tile.classList.toggle("miss", miss);

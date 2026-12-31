@@ -67,6 +67,7 @@ The 25 games and 750 miles are where each score reaches 50. They were chosen by 
 | `raw/conferences.csv`, `raw/fcs_seasons.csv` | [CollegeFootballData](https://collegefootballdata.com/), FBS conference lineups and FCS members since 1978, when Division I-A (now FBS) began. Same API key | `fetch_conferences.py` |
 | `js/seasons.js` for the site | From `raw/conferences.csv` and `raw/fcs_seasons.csv` | `seasons.py` |
 | `js/matchups.js` for the site | Counted from `raw/game_history.csv` and `raw/campus_locations.csv` | `matchups.py` |
+| `js/aliases.js` for the site's search | From `fcs_schools.csv` and the lists in `scripts/importance/common.py` | `aliases.py` |
 | `margin_curve.csv` | Fitted from the game scores | `fit_margins.py` |
 | `fans.csv`, `fans_by_metro.csv` | Modeled | `fans.py` |
 | `importance.csv`, and `js/scores.js` and `js/details.js` for the site | | `score.py` |
