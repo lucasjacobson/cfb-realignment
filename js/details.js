@@ -62,7 +62,7 @@ const PARTS = [
   {
     "label": "Game rating",
     "title": "Rating from game scores",
-    "about": "Our own rating from the score of every game since 1869, adjusted for opponent and home field, with blowouts counting a little less. Higher is better. A season's weight halves every 25 years. Source: CollegeFootballData.",
+    "about": "Our own rating from the score of every game on record back to 1869, adjusted for opponent and home field, with blowouts counting a little less. Higher is better. A season's weight halves every 25 years. Source: CollegeFootballData.",
     "weight": 5.0,
     "group": "Football",
     "worth": 7.1833

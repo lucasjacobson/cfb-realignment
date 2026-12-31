@@ -10,7 +10,7 @@
 | Fans | 10% | Modeled, see below |
 | Attendance | 10% | Average home crowd since 2002, excluding 2020 |
 | TV | 5% | Networks a team's games were on since 2016, credit shared with the opponent |
-| Strength | 15% | Sagarin ratings since 1998 (10%) and a rating from every game score since 1869 (5%) |
+| Strength | 15% | Sagarin ratings since 1998 (10%) and a rating from every game score on record back to 1869 (5%) |
 | NFL draft | 10% | Picks since 1970, early picks worth more |
 | Academics | 5% | US News national rank blended with four global rankings |
 | Research | 5% | Total R&D spending, 2010–2025 |
@@ -38,7 +38,7 @@ The game-score rating gives each team a number so that the difference between tw
 
 The site also scores each conference from 0 to 100 on two things, using every pair of its teams. Neither is part of the importance score.
 
-- **Shared history:** 100 × (1 − 0.5^(g / 25)), where g is the average number of games each pair has played since 1869.
+- **Shared history:** 100 × (1 − 0.5^(g / 25)), where g is the average number of games each pair has on record.
 - **Compactness:** 100 × 0.5^(d / 750), where d is the average straight-line distance in miles between each pair of campuses.
 
 The 25 games and 750 miles are where each score reaches 50. They were chosen by judgment, to spread out today's conferences. `matchups.py` prepares the data, and the formulas are in `js/app.js`.
@@ -49,7 +49,7 @@ The 25 games and 750 miles are where each score reaches 50. They were chosen by 
 |---|---|---|
 | `schools.csv` | Names each source uses for our schools | By hand |
 | `raw/games.csv` | ESPN, since 2002, with attendance and TV networks | `fetch_games.py` |
-| `raw/game_history.csv` | [CollegeFootballData](https://collegefootballdata.com/), every score since 1869. Needs a free API key, see the script | `fetch_history.py` |
+| `raw/game_history.csv` | [CollegeFootballData](https://collegefootballdata.com/), every score it has, back to 1869. Needs a free API key, see the script | `fetch_history.py` |
 | `fcs_schools.csv` | FCS schools from CollegeFootballData, and six former FBS schools, with the names each source uses | By hand |
 | `raw/fcs_games.csv` | ESPN, since 2002, games between FCS teams | `fetch_games.py --fcs` |
 | `raw/fcs_academic_rankings.csv`, `raw/fcs_campus_locations.csv` | Wikipedia | `fetch_schools.py --fcs` |

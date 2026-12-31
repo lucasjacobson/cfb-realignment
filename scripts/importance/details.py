@@ -36,7 +36,7 @@ PARTS = {
         "Average of Jeff Sagarin's computer ratings, 1998–2025, which measure how strong a team was each "
         "season. A season's weight halves every 10 years."),
     "score_rating": ("Game rating", "Rating from game scores",
-        "Our own rating from the score of every game since 1869, adjusted for opponent and home field, with "
+        "Our own rating from the score of every game on record back to 1869, adjusted for opponent and home field, with "
         "blowouts counting a little less. Higher is better. A season's weight halves every 25 years. "
         "Source: CollegeFootballData."),
     "draft": ("NFL draft picks", "NFL draft picks",

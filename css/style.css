@@ -66,7 +66,7 @@ button:disabled { opacity: .45; cursor: default; }
   background: transparent;
 }
 .toolbar button { padding: 0 11px; }
-.toolbar select { padding: 0 8px; cursor: pointer; }
+.toolbar select { width: 100px; padding: 0 8px; cursor: pointer; } /* or it grows to fit its longest option */
 .toolbar option { color: var(--ink); background: #fff; }
 .toolbar select:hover, .toolbar button:hover:enabled { background: rgb(255 255 255 / 12%); }
 
@@ -156,6 +156,7 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
 .tip h3 { margin: 0 0 4px; font: 700 18px/1.2 var(--display); }
 .tip p { margin: 0; }
 .tip .note, .tip .share { margin-top: 8px; }
+.tip .note { white-space: pre-line; }
 .tip .share { color: var(--flag); }
 
 .details th small { display: block; margin-top: -3px; color: var(--muted); font-size: 11px; line-height: 13px; }
@@ -177,8 +178,8 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
 
 .board {
   display: grid;
-  /* As many columns as fit, up to --columns (set in app.js). The 1px guards against rounding. */
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, max(var(--narrowest, 330px), (100% - (var(--columns) - 1) * 16px) / var(--columns) - 1px)), 1fr));
+  /* As many columns as fit at --narrowest, up to --columns (both set in app.js). The 1px guards against rounding. */
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, max(var(--narrowest), (100% - (var(--columns) - 1) * 16px) / var(--columns) - 1px)), 1fr));
   grid-auto-rows: max-content;
   align-content: start;
   gap: 16px;
@@ -199,6 +200,7 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
   font-variant-numeric: tabular-nums;
 }
 .stats b { color: var(--ink); font-weight: 600; }
+.conf.huge { grid-column: 1 / -1; }
 .average { display: inline-block; padding: 0 7px; border: 1px solid var(--rule); border-radius: 4px; background: color-mix(in srgb, var(--tint) var(--strength), #fff); }
 .pair-stats { display: flex; flex-wrap: wrap; gap: 0 16px; width: 100%; }
 .pair-stat { padding: 0; border: 0; background: none; cursor: help; }
@@ -314,11 +316,11 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
 
 /* Games and Distance ("miles") views: a grid with a number for each pair of teams in a conference */
 
-.games { --pair: #6aabf1; }
-.miles { --pair: #f27a38; }
-.grid .board { --narrowest: 530px; } /* fits 18 teams */
+.grid { --gridline: rgb(23 35 29 / .25); }
+.games { --pair: #0f4c94; }
+.miles { --pair: #a83a06; }
 .grid .conf .teams {
-  grid-template-columns: 101px repeat(var(--teams), minmax(23px, 40px));
+  grid-template-columns: 101px repeat(var(--teams), minmax(var(--cell), 40px));
   gap: 0;
   padding: 4px 6px 8px;
   place-content: start;
@@ -332,26 +334,31 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
   gap: 5px;
   height: 24px;
   padding: 0 3px;
-  border-radius: 3px;
+  border-right: 1px solid var(--gridline);
+  border-radius: 3px 0 0 3px;
   background: var(--card);
 }
 .grid .conf .team[aria-pressed="true"] { background: var(--flag); }
 .grid .conf .team img { width: 20px; height: 20px; }
 .grid .conf .team .name { font-size: 13px; }
 .grid .conf .team .rank, .grid .conf .team .score { display: none; }
-.column { display: grid; place-items: center; height: 26px; }
+.column { display: grid; place-items: center; height: 26px; border-bottom: 1px solid var(--gridline); }
 .column img { width: 20px; height: 20px; object-fit: contain; }
 .cell {
   display: grid;
   place-items: center;
-  border: solid var(--card);
+  /* See-through, so gridlines are always a bit darker than their cell, or lighter where it is dark. */
+  border: solid var(--gridline);
   border-width: 0 1px 1px 0;
   background: color-mix(in srgb, var(--pair) var(--shade), #fff);
-  font: 600 13px/1 var(--display); /* narrow enough for four digits */
+  font: 600 13px/1 var(--display);
   font-variant-numeric: tabular-nums;
 }
 .cell:not(.self):hover { outline: 2px solid var(--ink); outline-offset: -2px; }
+.cell.long { font-size: 11px; } /* four digits, in the same width as three */
 .cell.zero { color: var(--muted); }
+.cell.dark, .legend .step.dark { color: #fff; }
+.cell.dark { border-color: rgb(255 255 255 / .5); }
 .cell.self { background: #8b9a91; }
 .legend .steps { display: flex; gap: 1px; }
 .legend .step {
@@ -388,7 +395,7 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
   .toolbar .actions button, .toolbar .views button { padding: 0 6px; }
   .count label { font: 600 17px/1 var(--display); }
   .setup { gap: 8px; }
-  .toolbar select { padding: 0 4px; }
+  .toolbar select { width: 86px; padding: 0 4px; }
   .toolbar .count button { width: 32px; }
   .count input { width: 40px; }
   #search { flex-basis: 84px; padding: 0 5px; font-size: 14px; }

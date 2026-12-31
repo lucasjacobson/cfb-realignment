@@ -109,31 +109,46 @@ const shortName = (t) => SHORT_NAMES[t.school] ?? t.school;
 // values to show in the legend. Color marks a good fit: many games, or few miles.
 const GRIDS = {
   games: {
-    title: "Games played since 1869",
+    title: "Games on record",
     value: (a, b) => meetings(a, b),
-    shade: (games) => Math.min(games / 100, 1),
-    steps: ["0", "25", "50", "75", "100+"],
+    shade: (games) => Math.min(games / 120, 1),
+    whiteText: 0.71, // the shade from which white text is easier to read than dark
+    steps: ["0", "30", "60", "90", "120+"],
   },
   miles: {
     title: "Miles between campuses",
     value: (a, b) => Math.round(miles(a, b)),
     // Halves every 400 miles, because most pairs are close and an even fade would make them look alike
     shade: (distance) => 0.5 ** (distance / 400),
+    whiteText: 0.77,
     steps: ["0", "200", "400", "800", "1600"],
   },
 };
-const shadePercent = (grid, value) => `${grid.shade(value) * 100}%`;
+/** Color a cell or legend sample for a value, with white text where the color is dark. */
+function shadeCell(node, grid, value) {
+  node.style.setProperty("--shade", `${grid.shade(value) * 100}%`);
+  node.classList.toggle("dark", grid.shade(value) >= grid.whiteText);
+}
 const HISTORY_HALF = 25; // average meetings per pair that score 50; each further 25 halves the gap to 100
 const COMPACT_HALF = 750; // average miles between campuses that score 50; each further 750 halves the score
 
 /** Team a's [wins, losses, ties] against team b. */
 function record(a, b) {
-  if (RECORDS[a]?.[b]) return [...RECORDS[a][b], 0].slice(0, 3);
-  const [losses, wins, ties = 0] = RECORDS[b]?.[a] ?? [0, 0];
+  if (RECORDS[a]?.[b]) return RECORDS[a][b].slice(0, 3);
+  const [losses, wins, ties] = RECORDS[b]?.[a] ?? [0, 0, 0];
   return [wins, losses, ties];
 }
 
 const meetings = (a, b) => record(a, b).reduce((sum, n) => sum + n);
+
+const dayFormat = new Intl.DateTimeFormat("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+
+/** For example "123 games on record" and when they were played, a line each. Only for teams that have met. */
+function gameDates(a, b) {
+  const [first, last] = (RECORDS[a]?.[b] ?? RECORDS[b][a]).slice(3).map((day) => dayFormat.format(Date.UTC(1869, 0, 1 + day)));
+  const games = meetings(a, b);
+  return games === 1 ? `1 game on record\n${first}` : `${games} games on record\nFirst: ${first}\nLast: ${last}`;
+}
 
 /** For example "Alabama leads 47–39–3". */
 function series(a, b) {
@@ -217,6 +232,16 @@ function defaultState(season = SEASON) {
 }
 
 /** Order conferences from highest to lowest average score, with empty ones last. */
+/** This season's FBS teams in two boxes: major conferences plus Notre Dame, and everyone else. */
+function splitState() {
+  const split = defaultState();
+  split.conferences = [{ id: "major", name: "Power 4" }, { id: "minor", name: "Group of 6" }];
+  const major = new Set(["SEC", "Big Ten", "Big 12", "ACC"]);
+  const isMajor = (t) => t.school === "Notre Dame" || major.has(DEFAULT_CONFERENCES.find((c) => c.id === t.conference)?.name);
+  for (const t of TEAMS) split.placement[t.id] = isMajor(t) ? "major" : "minor";
+  return split;
+}
+
 function sortByAverage(s) {
   const average = new Map(s.conferences.map((c) => {
     const members = Object.keys(s.placement).filter((id) => s.placement[id] === c.id);
@@ -391,6 +416,19 @@ const tiles = new Map(
   })
 );
 
+const CELL = 23; // narrowest width of a grid cell, in pixels
+const HUGE = 24; // a conference with more teams than this gets a row to itself
+
+/** Set how many conferences go in a row: a roughly square layout, but never so many that one gets cut off. */
+function layOutBoard(sizes) {
+  const shared = sizes.filter((size) => size <= HUGE);
+  // Room for the biggest conference: in a grid, its team names and padding (113px) and a cell for each team
+  const needed = boardView in GRIDS ? 113 + Math.max(0, ...shared) * CELL : 0;
+  board.style.setProperty("--narrowest", `${Math.max(330, needed)}px`);
+  board.style.setProperty("--columns", Math.max(1, Math.ceil(Math.sqrt(shared.length))));
+  board.style.setProperty("--cell", `${CELL}px`);
+}
+
 function conferenceCard(conf, teamIds) {
   const name = el("input", { className: "conf-name", value: conf.name, maxLength: 40, spellcheck: false });
   name.setAttribute("aria-label", "Conference name");
@@ -424,13 +462,81 @@ function conferenceCard(conf, teamIds) {
     stats,
     boardView in GRIDS ? pairGrid(GRIDS[boardView], teamIds) : el("div", { className: "teams" }, ...teamIds.map((id) => tiles.get(id)))
   );
+  card.classList.toggle("huge", teamIds.length > HUGE);
   card.dataset.conf = conf.id;
   card.setAttribute("aria-label", conf.name);
   return card;
 }
 
+/**
+ * Order teams so the darkest cells sit near the diagonal, which puts teams that fit together side by side.
+ * It minimizes the sum of each pair's shade times the number of places between the two teams. Trying every
+ * order would take far too long, so it starts from several sensible orders, slides one team at a time to its
+ * best place until nothing helps, and keeps the best result.
+ */
+function groupTeams(grid, teamIds) {
+  const n = teamIds.length;
+  if (n < 2) return teamIds;
+  const shades = teamIds.map((a) => teamIds.map((b) => (a === b ? 0 : grid.shade(grid.value(a, b)))));
+  const all = teamIds.map((_, i) => i);
+
+  // Begin with one team, then keep adding the team closest to those already placed, recent ones most
+  const chain = (first) => {
+    const order = [first];
+    const left = new Set(all.filter((i) => i !== first));
+    const pull = shades[first].slice();
+    while (left.size) {
+      const next = [...left].reduce((best, i) => (pull[i] > pull[best] ? i : best));
+      order.push(next);
+      left.delete(next);
+      for (const i of left) pull[i] = pull[i] / 2 + shades[next][i];
+    }
+    return order;
+  };
+
+  const improve = (order) => {
+    for (let improved = true; improved; ) {
+      improved = false;
+      for (const team of all) {
+        const others = order.filter((i) => i !== team);
+        // Moving the team one place to the right changes the cost by its shades and by those of the team it
+        // passes, which ends up one place closer to everything on its left
+        const total = shades[team].reduce((sum, shade) => sum + shade, 0);
+        let before = 0;
+        let cost = 0;
+        const costs = [0];
+        others.forEach((other, place) => {
+          let otherSides = 0;
+          others.forEach((third, i) => (otherSides += i < place ? -shades[other][third] : shades[other][third]));
+          const shade = shades[team][other];
+          cost += before - (total - before - shade) + otherSides;
+          before += shade;
+          costs.push(cost);
+        });
+        const from = order.indexOf(team);
+        const to = costs.reduce((best, c, i) => (c < costs[best] - 1e-9 ? i : best), from);
+        if (to === from) continue;
+        others.splice(to, 0, team);
+        order = others;
+        improved = true;
+      }
+    }
+    let cost = 0;
+    for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) cost += shades[order[i]][order[j]] * (j - i);
+    return { order, cost };
+  };
+
+  const starts = [all, ...all.slice(0, n > 30 ? 3 : n).map(chain)];
+  const { order } = starts.map(improve).reduce((best, next) => (next.cost < best.cost - 1e-9 ? next : best));
+  const grouped = order.map((i) => teamIds[i]);
+  // Either direction is equally good, so run from west to east: longitude should rise down the list
+  const trend = grouped.reduce((sum, id, place) => sum + (place - (n - 1) / 2) * CAMPUSES[id][1], 0);
+  return trend < 0 ? grouped.reverse() : grouped;
+}
+
 /** A row and a column for every team, with a number for each pair. */
-function pairGrid(grid, teamIds) {
+function pairGrid(grid, teams) {
+  const teamIds = groupTeams(grid, teams);
   const corner = el("span");
   const columns = teamIds.map((id) => {
     const { school } = teamById.get(id);
@@ -443,11 +549,12 @@ function pairGrid(grid, teamIds) {
       const shown = grid.value(a, b);
       const games = meetings(a, b);
       const cell = el("span", { className: shown ? "cell" : "cell zero", textContent: shown });
-      cell.style.setProperty("--shade", shadePercent(grid, shown));
+      shadeCell(cell, grid, shown);
+      cell.classList.toggle("long", shown >= 1000);
       explanations.set(cell, {
         title: `${teamById.get(a).school} and ${teamById.get(b).school}`,
         about: games ? series(a, b) : "No games on record",
-        note: games && `${games} ${games === 1 ? "game" : "games"} since 1869`,
+        note: games && gameDates(a, b),
         share: `${Math.round(miles(a, b)).toLocaleString("en-US")} miles apart`,
       });
       return cell;
@@ -473,7 +580,7 @@ function pairStats(conf, teamIds) {
     "div",
     { className: "pair-stats" },
     stat("Shared history", s?.history,
-      `How often these teams have played each other since 1869. An average of ${HISTORY_HALF} meetings for every pair of teams scores 50, and more brings it closer to 100. Source: CollegeFootballData, which is missing many games from schools' years in lower divisions.`,
+      `How often these teams have played each other, from the games on record. An average of ${HISTORY_HALF} meetings for every pair of teams scores 50, and more brings it closer to 100. Source: CollegeFootballData, which is missing some early games and many from schools' years in lower divisions.`,
       s && `Average: ${s.averageGames.toFixed(1)} meetings per pair. ` +
         (s.mostPlayed.games ? `Most: ${names(s.mostPlayed)}, ${s.mostPlayed.games}. ` : "") +
         `Pairs that have never met: ${s.never} of ${s.pairs}.`),
@@ -495,7 +602,7 @@ const legend = el("div", { className: "legend" }, ...PART_GROUPS.map((group) => 
 function gridLegend(grid) {
   const steps = grid.steps.map((step) => {
     const sample = el("b", { className: "step", textContent: step });
-    sample.style.setProperty("--shade", shadePercent(grid, parseInt(step)));
+    shadeCell(sample, grid, parseInt(step));
     return sample;
   });
   return el("div", { className: "legend" }, el("span", { textContent: grid.title }), el("span", { className: "steps" }, ...steps));
@@ -513,8 +620,7 @@ function render() {
   const scroll = board.scrollTop;
   $("pool-teams").replaceChildren(...unplaced.map((id) => tiles.get(id)));
   board.replaceChildren(boardView in GRIDS ? gridLegend(GRIDS[boardView]) : legend, ...state.conferences.map((c) => conferenceCard(c, members.get(c.id))));
-  // A roughly square layout: 4 conferences make 2 rows of 2, up to 9 make rows of 3
-  board.style.setProperty("--columns", Math.ceil(Math.sqrt(state.conferences.length)));
+  layOutBoard(state.conferences.map((c) => members.get(c.id).length));
   board.scrollTop = scroll;
 
   for (const group in GROUPS) {
@@ -809,15 +915,17 @@ $("sort").addEventListener("click", () => {
 $("clear").addEventListener("click", () => change((s) => {
   for (const [team, conf] of Object.entries(s.placement)) if (!(conf in GROUPS)) release(s, team);
 }, "All teams removed from conferences"));
-// Picking a year resets the board right away, then the menu goes back to saying "Season…".
+// Picking a layout resets the board right away, then the menu goes back to saying "Season…".
 for (const year of [SEASON, ...Object.keys(PAST_SEASONS).map(Number).sort((a, b) => b - a)]) {
   $("reset").append(el("option", { value: year, textContent: year }));
+  if (year === SEASON) $("reset").append(el("option", { value: "split", textContent: `${year}: Power 4 and Group of 6` }));
 }
 $("reset").addEventListener("change", () => {
-  const year = Number($("reset").value);
+  const choice = $("reset").value;
   $("reset").value = "";
-  if (!year) return;
-  change((s) => Object.assign(s, defaultState(year)), `Loaded the ${year} conferences`);
+  if (!choice) return;
+  if (choice === "split") change((s) => Object.assign(s, splitState()), "Split the teams into Power 4 and Group of 6");
+  else change((s) => Object.assign(s, defaultState(Number(choice))), `Loaded the ${choice} conferences`);
   board.scrollTop = 0;
 });
 $("search").addEventListener("input", renderSearch);

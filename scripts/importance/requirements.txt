@@ -2,3 +2,4 @@ cfbd
 numpy
 openpyxl
 scipy
+tzdata
