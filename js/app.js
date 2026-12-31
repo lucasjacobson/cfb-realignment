@@ -12,6 +12,36 @@ const scoreOf = (id) => SCORES[id] ?? 0;
 const ranked = [...TEAMS].sort((a, b) => scoreOf(b.id) - scoreOf(a.id));
 const rankOf = new Map(ranked.map((t, i) => [t.id, i + 1]));
 
+// Names too long for one line of a tile. The full name still shows on hover and works in search.
+const SHORT_NAMES = {
+  "Arkansas State": "Arkansas St.",
+  "Central Michigan": "C. Michigan",
+  "Coastal Carolina": "Coastal Caro.",
+  "Eastern Michigan": "E. Michigan",
+  "Florida Atlantic": "FAU",
+  "Florida International": "FIU",
+  "Georgia Southern": "Ga. Southern",
+  "Jacksonville State": "Jax State",
+  "James Madison": "JMU",
+  "Kennesaw State": "Kennesaw St.",
+  "Louisiana Tech": "La. Tech",
+  "Massachusetts": "UMass",
+  "Middle Tennessee": "Middle Tenn.",
+  "Mississippi State": "Miss. State",
+  "New Mexico State": "NM State",
+  "North Dakota State": "N. Dakota St.",
+  "Northern Illinois": "N. Illinois",
+  "Oklahoma State": "Oklahoma St.",
+  "Sacramento State": "Sac State",
+  "San Diego State": "San Diego St.",
+  "San José State": "San José St.",
+  "South Alabama": "S. Alabama",
+  "Washington State": "Wash. State",
+  "Western Kentucky": "W. Kentucky",
+  "Western Michigan": "W. Michigan",
+};
+const shortName = (t) => SHORT_NAMES[t.school] ?? t.school;
+
 // ---------- State ----------
 // conferences: [{ id, name }], in board order
 // placement:   { teamId: conferenceId }; a team with no entry has no conference
@@ -147,8 +177,9 @@ const tiles = new Map(
       "button",
       { type: "button", className: "team", title: `${t.school} ${t.mascot}\nImportance score ${scoreOf(t.id).toFixed(1)}, ranked ${rankOf.get(t.id)} of ${TEAMS.length}` },
       img,
-      el("span", { textContent: t.school }),
-      el("span", { className: "score", textContent: scoreOf(t.id).toFixed(1) })
+      el("span", { className: shortName(t).length > 12 ? "name long" : "name", textContent: shortName(t) }),
+      el("span", { className: "score", textContent: scoreOf(t.id).toFixed(1) }),
+      el("span", { className: "rank", textContent: `#${rankOf.get(t.id)}` })
     );
     tile.dataset.team = t.id;
     // Tint: red at 0, white at 50 (about the average power conference team), blue at 100
@@ -232,7 +263,7 @@ const plain = (s) => s.normalize("NFD").replace(/[^\p{L}\p{N}& ]/gu, "").toLower
 function renderSearch() {
   const query = plain($("search").value.trim());
   for (const t of TEAMS) {
-    const miss = query !== "" && !plain(`${t.school} ${t.mascot} ${t.abbr}`).includes(query);
+    const miss = query !== "" && !plain(`${t.school} ${t.mascot} ${t.abbr} ${shortName(t)}`).includes(query);
     const tile = tiles.get(t.id);
     tile.hidden = miss && !state.placement[t.id];
     tile.classList.toggle("miss", miss);
