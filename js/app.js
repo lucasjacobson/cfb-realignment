@@ -105,10 +105,29 @@ const shortName = (t) => SHORT_NAMES[t.school] ?? t.school;
 // ---------- Conference scores ----------
 // Both run from 0 to 100 and look at every pair of teams in a conference.
 
+// The grid views: what each cell shows for a pair of teams, and the value that gets the darkest shade
+const GRIDS = {
+  games: { value: (a, b) => meetings(a, b), darkest: 100, title: "Games played since 1869" },
+  miles: { value: (a, b) => Math.round(miles(a, b)), darkest: 2500, title: "Miles between campuses" },
+};
 const HISTORY_HALF = 25; // average meetings per pair that score 50; each further 25 halves the gap to 100
 const COMPACT_HALF = 750; // average miles between campuses that score 50; each further 750 halves the score
 
-const meetings = (a, b) => MEETINGS[a]?.[b] ?? MEETINGS[b]?.[a] ?? 0;
+/** Team a's [wins, losses, ties] against team b. */
+function record(a, b) {
+  if (RECORDS[a]?.[b]) return [...RECORDS[a][b], 0].slice(0, 3);
+  const [losses, wins, ties = 0] = RECORDS[b]?.[a] ?? [0, 0];
+  return [wins, losses, ties];
+}
+
+const meetings = (a, b) => record(a, b).reduce((sum, n) => sum + n);
+
+/** For example "Alabama leads 47–39–3". */
+function series(a, b) {
+  const [wins, losses, ties] = record(a, b);
+  const score = [Math.max(wins, losses), Math.min(wins, losses), ...(ties ? [ties] : [])].join("–");
+  return wins === losses ? `Series even at ${score}` : `${teamById.get(wins > losses ? a : b).school} leads ${score}`;
+}
 
 /** Straight-line miles between two campuses. */
 function miles(a, b) {
@@ -158,6 +177,7 @@ function release(s, id) {
 let state = load() ?? defaultState();
 const undoStack = [];
 const selected = new Set();
+let boardView = "tiles"; // or "bars", or one of the GRIDS
 let viewed = null; // id of the team in the details box
 
 /** The real conferences of a season, strongest first. */
@@ -389,11 +409,40 @@ function conferenceCard(conf, teamIds) {
     { className: "conf" },
     el("div", { className: "conf-head" }, name, el("span", { className: "size", textContent: teamCount(teamIds.length) }), move, remove),
     stats,
-    el("div", { className: "teams" }, ...teamIds.map((id) => tiles.get(id)))
+    boardView in GRIDS ? pairGrid(GRIDS[boardView], teamIds) : el("div", { className: "teams" }, ...teamIds.map((id) => tiles.get(id)))
   );
   card.dataset.conf = conf.id;
   card.setAttribute("aria-label", conf.name);
   return card;
+}
+
+/** A row and a column for every team, with a number for each pair. */
+function pairGrid({ value, darkest }, teamIds) {
+  const corner = el("span");
+  const columns = teamIds.map((id) => {
+    const { school } = teamById.get(id);
+    return el("span", { className: "column", title: school }, el("img", { src: logoUrl(id), alt: school, draggable: false }));
+  });
+  const rows = teamIds.flatMap((a) => [
+    tiles.get(a),
+    ...teamIds.map((b) => {
+      if (a === b) return el("span", { className: "cell self" });
+      const shown = value(a, b);
+      const games = meetings(a, b);
+      const cell = el("span", { className: shown ? "cell" : "cell zero", textContent: shown });
+      cell.style.setProperty("--shade", `${Math.min(shown / darkest, 1) * 100}%`);
+      explanations.set(cell, {
+        title: `${teamById.get(a).school} and ${teamById.get(b).school}`,
+        about: games ? series(a, b) : "No games on record",
+        note: games && `${games} ${games === 1 ? "game" : "games"} since 1869`,
+        share: `${Math.round(miles(a, b)).toLocaleString("en-US")} miles apart`,
+      });
+      return cell;
+    }),
+  ]);
+  const matrix = el("div", { className: "teams matrix" }, ...(teamIds.length ? [corner, ...columns, ...rows] : []));
+  matrix.style.setProperty("--teams", teamIds.length);
+  return matrix;
 }
 
 /** The two pair scores, each with a pop-up explaining it. */
@@ -421,7 +470,7 @@ function pairStats(conf, teamIds) {
   );
 }
 
-// Shown above the conferences in the Bars view
+// Shown above the conferences, except in the Tiles view
 const legend = el("div", { className: "legend" }, ...PART_GROUPS.map((group) => {
   const swatch = el("i");
   swatch.style.background = groupColor(group);
@@ -429,6 +478,9 @@ const legend = el("div", { className: "legend" }, ...PART_GROUPS.map((group) => 
   const weight = parts.reduce((sum, p) => sum + p.weight, 0);
   return el("span", { title: parts.map((p) => `${p.title} (${p.weight}%)`).join("\n") }, swatch, `${group} (${weight}%)`);
 }));
+
+const gridLegend = ({ title, darkest }) => el("div", { className: "legend" }, el("span", { textContent: title }),
+  el("span", {}, "0", el("i", { className: "ramp" }), `${darkest.toLocaleString("en-US")}+`));
 
 const teamCount = (n) => `${n} ${n === 1 ? "team" : "teams"}`;
 
@@ -441,7 +493,7 @@ function render() {
 
   const scroll = board.scrollTop;
   $("pool-teams").replaceChildren(...unplaced.map((id) => tiles.get(id)));
-  board.replaceChildren(legend, ...state.conferences.map((c) => conferenceCard(c, members.get(c.id))));
+  board.replaceChildren(boardView in GRIDS ? gridLegend(GRIDS[boardView]) : legend, ...state.conferences.map((c) => conferenceCard(c, members.get(c.id))));
   // A roughly square layout: 4 conferences make 2 rows of 2, up to 9 make rows of 3
   board.style.setProperty("--columns", Math.ceil(Math.sqrt(state.conferences.length)));
   board.scrollTop = scroll;
@@ -464,8 +516,7 @@ function render() {
 
 /** The browser's own tooltip, except where the Bars view has a pop-up. */
 function renderTitles() {
-  const bars = document.body.classList.contains("bars");
-  for (const tile of tiles.values()) tile.title = bars && tile.closest(".conf") ? "" : tile.dataset.about;
+  for (const tile of tiles.values()) tile.title = boardView === "bars" && tile.closest(".conf") ? "" : tile.dataset.about;
 }
 
 function renderSelection() {
@@ -755,7 +806,7 @@ $("search").value = ""; // some browsers restore it on refresh
 
 // Hovering with a mouse, tabbing to an element or tapping it (which focuses it) shows its explanation.
 const explained = (e) => {
-  const target = e.target.closest("#details tbody tr, .pair-stat, .bars .conf .team");
+  const target = e.target.closest("#details tbody tr, .pair-stat, .bars .conf .team, .cell:not(.self)");
   return explanations.has(target) ? target : null;
 };
 for (const pane of [$("details"), board]) {
@@ -773,9 +824,11 @@ for (const pane of [$("details"), board]) {
 const VIEW_KEY = "cfb-realignment:view";
 
 function setView(name) {
-  document.body.classList.toggle("bars", name === "bars");
+  boardView = name;
+  for (const view of ["bars", ...Object.keys(GRIDS)]) document.body.classList.toggle(view, name === view);
+  document.body.classList.toggle("grid", name in GRIDS);
   for (const button of document.querySelectorAll("[data-view]")) button.setAttribute("aria-pressed", button.dataset.view === name);
-  renderTitles();
+  render();
   hideTip();
 }
 for (const button of document.querySelectorAll("[data-view]")) {
@@ -791,6 +844,4 @@ let savedView = null;
 try {
   savedView = localStorage.getItem(VIEW_KEY);
 } catch {}
-setView(savedView === "bars" ? "bars" : "tiles");
-
-render();
+setView(savedView === "bars" || Object.hasOwn(GRIDS, savedView ?? "") ? savedView : "tiles");

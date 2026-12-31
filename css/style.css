@@ -95,8 +95,10 @@ button:disabled { opacity: .45; cursor: default; }
 #search::placeholder { color: var(--muted); opacity: 1; }
 
 .views { display: flex; }
+.views button { border-radius: 0; }
 .views button:first-child { border-radius: 6px 0 0 6px; }
-.views button:last-child { border-left: 0; border-radius: 0 6px 6px 0; }
+.views button + button { border-left: 0; }
+.views button:last-child { border-radius: 0 6px 6px 0; }
 .toolbar .views button[aria-pressed="true"] { color: var(--ink); background: #fff; }
 
 .actions { display: flex; gap: 8px; margin-left: auto; }
@@ -174,7 +176,7 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
 .board {
   display: grid;
   /* As many columns as fit, up to --columns (set in app.js). The 1px guards against rounding. */
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, max(330px, (100% - (var(--columns) - 1) * 16px) / var(--columns) - 1px)), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, max(var(--narrowest, 330px), (100% - (var(--columns) - 1) * 16px) / var(--columns) - 1px)), 1fr));
   grid-auto-rows: max-content;
   align-content: start;
   gap: 16px;
@@ -293,7 +295,7 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
 .bars .conf .parts { grid-area: parts; display: flex; width: 100%; height: 14px; pointer-events: none; }
 .parts i { flex: none; border-right: 2px solid transparent; background-clip: padding-box !important; }
 .parts i:last-child { border-right: 0; border-radius: 0 4px 4px 0; }
-.bars .legend {
+.bars .legend, .grid .legend {
   grid-column: 1 / -1;
   justify-self: start;
   display: flex;
@@ -307,6 +309,49 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
 .bars .details .bar i { background: var(--part); }
 .tip ul { margin: 6px 0; padding: 0; list-style: none; }
 .tip li b { float: right; font-variant-numeric: tabular-nums; }
+
+/* Games and Miles views: a grid with a number for each pair of teams in a conference */
+
+.games { --pair: #6aabf1; }
+.miles { --pair: #f58f58; }
+.grid .board { --narrowest: 530px; } /* fits 18 teams */
+.grid .conf .teams {
+  grid-template-columns: 101px repeat(var(--teams), minmax(23px, 40px));
+  gap: 0;
+  padding: 4px 6px 8px;
+  place-content: start;
+  overflow-x: auto;
+}
+.grid .conf .team {
+  position: sticky; /* names stay put when a wide conference scrolls sideways */
+  left: 0;
+  z-index: 1;
+  flex-direction: row;
+  gap: 5px;
+  height: 24px;
+  padding: 0 3px;
+  border-radius: 3px;
+  background: var(--card);
+}
+.grid .conf .team[aria-pressed="true"] { background: var(--flag); }
+.grid .conf .team img { width: 20px; height: 20px; }
+.grid .conf .team .name { font-size: 13px; }
+.grid .conf .team .rank, .grid .conf .team .score { display: none; }
+.column { display: grid; place-items: center; height: 26px; }
+.column img { width: 20px; height: 20px; object-fit: contain; }
+.cell {
+  display: grid;
+  place-items: center;
+  border: solid var(--card);
+  border-width: 0 1px 1px 0;
+  background: color-mix(in srgb, var(--pair) var(--shade), #fff);
+  font: 600 13px/1 var(--display); /* narrow enough for four digits */
+  font-variant-numeric: tabular-nums;
+}
+.cell:not(.self):hover { outline: 2px solid var(--ink); outline-offset: -2px; }
+.cell.zero { color: var(--muted); }
+.cell.self { background: #8b9a91; }
+.legend .ramp { width: 70px; margin: 0 6px; background: linear-gradient(90deg, #fff, var(--pair)); }
 
 /* Dragging */
 
@@ -326,11 +371,16 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
 }
 
 /* Narrower letters keep the toolbar on one row */
-@media (min-width: 761px) and (max-width: 1140px) {
-  .toolbar { column-gap: 10px; padding-inline: 12px; }
+@media (min-width: 761px) and (max-width: 1260px) {
+  .toolbar { column-gap: 8px; padding-inline: 12px; }
+  .toolbar h1 { font-size: 23px; }
+  .count label { margin-right: 2px; }
   .toolbar button, .toolbar select { font: 600 17px/1 var(--display); }
-  .toolbar .actions button { padding: 0 7px; }
+  .toolbar .actions button { padding: 0 6px; }
   .toolbar select { padding: 0 4px; }
+  .toolbar .count button { width: 32px; }
+  .count input { width: 44px; }
+  #search { flex-basis: 84px; padding: 0 5px; font-size: 14px; }
   .actions { gap: 5px; }
 }
 
@@ -342,7 +392,7 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
   .actions { display: grid; grid-template-columns: repeat(6, 1fr); margin-left: 0; width: 100%; }
   .actions > * { grid-column: span 2; }
   .views, #sort { order: 1; grid-column: span 3; }
-  .views button { flex: 1; }
+  .toolbar .views button { flex: auto; padding: 0 2px; }
 
   main { grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr 36%; }
   .board { grid-row: 1; padding: 10px; gap: 10px; }

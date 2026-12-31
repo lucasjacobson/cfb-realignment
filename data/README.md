@@ -86,7 +86,7 @@ If `raw/game_history.csv` changes, run `fit_margins.py` before the others. Run `
 
 ## Known limits
 
-- **Game history is thin for lower divisions.** Schools that joined FBS recently have many earlier games missing. It lists 9 meetings between Sam Houston and Texas State, for example, though they shared conferences for decades.
+- **Game history is thin for lower divisions.** Schools that joined FBS recently have many earlier games missing. It lists 9 meetings between Sam Houston and Texas State, for example, though they shared conferences for decades. Some early major-college games are missing too: its Alabama–Auburn series starts in 1902, not 1893. Records are as played on the field, and canceled games it lists as 0–0 are left out.
 - **Fans are modeled, not surveyed.** When a team Silver counted is hidden from the model, the prediction is typically off by about 1.7x. Team strength alone does slightly better on totals; the model's use is showing where fans are.
 - **Valuations cover 68 football programs and 75 departments.** The rest are predicted and capped at the lowest published value. The `_estimated` columns mark them.
 - **TV uses assumed audiences per network,** not ratings.
