@@ -49,6 +49,7 @@ const shortName = (t) => SHORT_NAMES[t.school] ?? t.school;
 let state = load() ?? defaultState();
 const undoStack = [];
 const selected = new Set();
+let viewed = null; // id of the team in the details box
 
 function defaultState() {
   const placement = {};
@@ -250,11 +251,57 @@ function render() {
   $("undo").disabled = !undoStack.length;
   renderSelection();
   renderSearch();
+  renderDetails();
 }
 
 function renderSelection() {
   for (const [id, tile] of tiles) tile.setAttribute("aria-pressed", selected.has(id));
   document.body.classList.toggle("has-selection", selected.size > 0);
+}
+
+/** The figures behind the viewed team's score. Before a team is chosen, the same rows without figures. */
+function renderDetails() {
+  const team = teamById.get(viewed);
+  const conference = state.conferences.find((c) => c.id === state.placement[viewed])?.name ?? "No conference";
+  const close = el("button", { type: "button", className: "remove", textContent: "×", title: "Close" });
+  close.setAttribute("aria-label", "Close school details");
+  close.addEventListener("click", () => view(null));
+
+  const head = el("div", { className: "details-head" });
+  if (team) {
+    head.append(
+      el("img", { src: logoUrl(team.id), alt: "" }),
+      el("div", {}, el("h2", { textContent: team.school }), el("p", { textContent: team.mascot }), el("p", { textContent: conference })),
+      el("div", { className: "overall" }, el("b", { textContent: scoreOf(team.id).toFixed(1) }), el("span", { textContent: `#${rankOf.get(team.id)} of ${TEAMS.length}` })),
+      close
+    );
+  } else {
+    head.append(el("div", {}, el("h2", { textContent: "School details" }), el("p", { textContent: "Click a team to see its data." })));
+  }
+
+  const rows = PARTS.map((part, i) => {
+    const [figure, value, rank] = team ? DETAILS[team.id][i] : ["–", 0, null];
+    const bar = el("i");
+    bar.style.width = `${value}%`;
+    return el(
+      "tr",
+      { title: part.about + (team ? `\n${team.school} gets ${value} out of 100` : "") },
+      el("th", { scope: "row", textContent: part.label }),
+      el("td", { className: "weight", textContent: `${part.weight}%` }),
+      el("td", { textContent: figure }),
+      el("td", { className: "value" }, el("span", { className: "bar" }, bar)),
+      el("td", { className: "place", textContent: rank ? `#${rank}` : "–" })
+    );
+  });
+  const headings = ["Part", "Weight", "Figure", "0–100", "Rank"].map((text) => el("th", { scope: "col", textContent: text }));
+  $("details").replaceChildren(head, el("table", {}, el("thead", {}, el("tr", {}, ...headings)), el("tbody", {}, ...rows)));
+  document.body.classList.toggle("viewing", Boolean(team));
+}
+
+function view(id) {
+  viewed = id;
+  renderDetails();
+  $("details").scrollTop = 0;
 }
 
 const plain = (s) => s.normalize("NFD").replace(/[^\p{L}\p{N}& ]/gu, "").toLowerCase();
@@ -324,7 +371,7 @@ function autoScroll() {
 
 function endDrag(drop) {
   if (!drag) return;
-  const { active, teams, zone, ghost, timer, frame } = drag;
+  const { active, team, teams, zone, ghost, timer, frame, touch, moved } = drag;
   clearTimeout(timer);
   drag = null;
   if (!active) return;
@@ -335,7 +382,8 @@ function endDrag(drop) {
   zone?.classList.remove("drop");
   document.body.classList.remove("dragging");
   for (const id of teams) tiles.get(id).classList.remove("lifted");
-  if (drop && zone) moveTeams(teams, zone.dataset.conf);
+  if (drop && touch && !moved) toggleSelected(team); // held without dragging
+  else if (drop && zone) moveTeams(teams, zone.dataset.conf);
 }
 
 document.addEventListener("pointerdown", (e) => {
@@ -354,8 +402,9 @@ document.addEventListener("pointermove", (e) => {
   if (!drag || !e.isPrimary) return;
   drag.x = e.clientX;
   drag.y = e.clientY;
+  const distance = Math.hypot(e.clientX - drag.startX, e.clientY - drag.startY);
+  if (distance > TOUCH_TOLERANCE) drag.moved = true;
   if (!drag.active) {
-    const distance = Math.hypot(e.clientX - drag.startX, e.clientY - drag.startY);
     if (drag.touch) {
       if (distance > TOUCH_TOLERANCE) endDrag(false); // it's a scroll
       return;
@@ -374,15 +423,23 @@ document.addEventListener("touchmove", (e) => drag?.active && e.preventDefault()
 document.addEventListener("contextmenu", (e) => drag?.touch && e.preventDefault());
 
 // ---------- Clicks and keyboard ----------
-// Click (or tap, or Enter) selects teams; "Move here" then places them all.
+// Click (or tap, or Enter) shows a team's details and selects it. Ctrl, Cmd or Shift with a click,
+// or a press and hold on a touch screen, selects several. "Move here" then places them all.
+
+function toggleSelected(id) {
+  if (!selected.delete(id)) selected.add(id);
+  renderSelection();
+}
 
 document.addEventListener("click", (e) => {
   const tile = e.target.closest(".team");
   if (tile) {
     if (suppressClick) return;
     const id = tile.dataset.team;
-    if (!selected.delete(id)) selected.add(id);
-    renderSelection();
+    const several = e.ctrlKey || e.metaKey || e.shiftKey;
+    if (!several && !(selected.size === 1 && selected.has(id))) selected.clear();
+    toggleSelected(id);
+    view(id);
     return;
   }
   const move = e.target.closest("[data-move]");

@@ -32,18 +32,21 @@
   </header>
 
   <main>
-    <section class="pool" id="pool" data-conf="" aria-labelledby="pool-title">
-      <div class="pool-head">
-        <h2 id="pool-title">No conference</h2>
-        <span class="size" id="pool-size"></span>
-        <button type="button" class="move-here" data-move="">Move here</button>
-        <input type="search" id="search" placeholder="Find a team" aria-label="Find a team">
-      </div>
-      <div class="scroll">
-        <div class="teams" id="pool-teams"></div>
-        <p class="empty" id="pool-empty">Every team has a conference. Drag one here to make it independent.</p>
-      </div>
-    </section>
+    <div class="side">
+      <section class="details" id="details" aria-label="School details"></section>
+      <section class="pool" id="pool" data-conf="" aria-labelledby="pool-title">
+        <div class="pool-head">
+          <h2 id="pool-title">No conference</h2>
+          <span class="size" id="pool-size"></span>
+          <button type="button" class="move-here" data-move="">Move here</button>
+          <input type="search" id="search" placeholder="Find a team" aria-label="Find a team">
+        </div>
+        <div class="scroll">
+          <div class="teams" id="pool-teams"></div>
+          <p class="empty" id="pool-empty">Every team has a conference. Drag one here to make it independent.</p>
+        </div>
+      </section>
+    </div>
     <section class="board scroll" id="board" aria-label="Conferences"></section>
   </main>
 
@@ -51,6 +54,7 @@
 
   <script src="js/teams.js"></script>
   <script src="js/scores.js"></script>
+  <script src="js/details.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

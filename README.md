@@ -3,7 +3,8 @@
 Build your own college football conferences. Pick how many conferences there are, then drag team logos between them.
 
 - **Move a team:** drag its logo. On a touch screen, press and hold first.
-- **Move several at once:** click teams to select them, then drag any one of them or press **Move here** on a conference.
+- **See a school's data:** click it. The box at the left shows every figure behind its score, how it compares on a 0–100 bar, and its national rank for each. On a phone the box opens at the bottom.
+- **Move several at once:** Ctrl-click or Shift-click teams to select them (on a touch screen, press, hold and let go), then drag any one of them or press **Move here** on a conference.
 - **Scores:** the bold number on each team is its importance score, from 0 to 100, and the other number is its national rank. Each conference shows its average and total, which update as teams move. **Sort by average** puts the strongest conferences first.
 - **Conferences:** set the number at the top, click a name to rename it, or press × to remove one. Teams from removed conferences go to **No conference**.
 
