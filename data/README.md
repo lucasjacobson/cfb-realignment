@@ -44,6 +44,18 @@ The site also scores each conference from 0 to 100 on two things, using every pa
 
 The 25 games and 750 miles are where each score reaches 50. They were chosen by judgment, to spread out today's conferences. `matchups.py` prepares the data, and the formulas are in `js/app.js`.
 
+## How Sagarin's ratings work
+
+`sagarin_rebuild.py` rebuilds Jeff Sagarin's ratings from game scores. It isn't part of the importance score. Its settings were tuned on odd seasons and tested on the others, where an FBS team is typically off by about 1 point and 2 to 5 places.
+
+- **Overall rating:** each component becomes a win probability against an average team, those are averaged, and the result is turned back into points. The weights have changed almost every year since 2013. The script uses equal ones.
+- **ELO:** only wins and losses count, and a win counts as about 0.94 instead of 1.
+- **Predictor:** the full margin counts, with mismatches counting a little less.
+- **Golden Mean and Recent:** close wins count for more than their margin and blowouts for less. Recent also gives later games more weight.
+- **Schedule rating:** through 2008, the average opponent's rating adjusted for home field. From 2009 to 2012, the rating that would win half the games, on a normal curve with a spread of 15 or 16 points.
+
+The overall blend, ELO and schedule rating are well established. The other components are approximations.
+
 ## Files
 
 | File | Source | Collected by |
@@ -65,6 +77,7 @@ The 25 games and 750 miles are where each score reaches 50. They were chosen by 
 | `raw/polls.csv` | TipTop25: [1936 on](https://www.tiptop25.com/fixedpolls.html), [1901–1935](https://www.tiptop25.com/top25s_1901_1935.html) | By hand |
 | `raw/valuations.csv` | $ millions. [The Athletic, via On3](https://www.on3.com/news/the-athletic-ranks-most-valuable-college-football-programs-top-10-conference-breakdown-entering-2026-season/); [CNBC](https://www.cnbc.com/2025/12/19/cnbc-official-college-sports-valuations-2025-top-75-athletic-programs.html) | By hand |
 | `raw/sagarin.csv` | Jeff Sagarin's ratings, 1998–2025, from a compiled workbook | `import_sagarin.py` |
+| `raw/sagarin_components.csv`, `raw/sagarin_home_edges.csv` | Every rating and home edge on his season-ending pages, 1997–2025, saved from the Wayback Machine. Not used in the score | `import_sagarin_pages.py` |
 | `raw/pageviews.csv` | Wikipedia page views, 2016–2026. Not used in the score: they didn't improve the fan estimate | `fetch_pageviews.py` |
 | `raw/conferences.csv`, `raw/fcs_seasons.csv` | [CollegeFootballData](https://collegefootballdata.com/), FBS conference lineups and FCS members since 1978, when Division I-A (now FBS) began. Same API key | `fetch_conferences.py` |
 | `js/seasons.js` for the site | From `raw/conferences.csv` and `raw/fcs_seasons.csv` | `seasons.py` |
