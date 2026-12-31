@@ -1,0 +1,3133 @@
+season,rank,team
+1901,1,Harvard
+1901,2,Michigan
+1901,2,Wisconsin
+1901,4,Yale
+1901,5,Army
+1901,6,Princeton
+1901,7,Cornell
+1901,8,Minnesota
+1901,9,Dartmouth
+1901,10,Lafayette
+1901,11,Syracuse
+1901,12,Columbia
+1901,13,Pennsylvania
+1901,14,Northwestern
+1901,15,Illinois
+1901,16,Williams
+1901,17,Penn State
+1901,18,Navy
+1901,19,Nebraska
+1901,20,Iowa
+1901,21,Massachusetts
+1901,22,Notre Dame
+1901,23,Virginia
+1901,24,Virginia Tech
+1901,25,California
+1902,1,Yale
+1902,2,Michigan
+1902,3,Harvard
+1902,4,Army
+1902,5,Princeton
+1902,6,Nebraska
+1902,7,Chicago
+1902,8,Minnesota
+1902,9,Wisconsin
+1902,10,Syracuse
+1902,11,Amherst
+1902,12,Dartmouth
+1902,13,Illinois
+1902,14,Brown
+1902,15,Carlisle
+1902,16,Pennsylvania
+1902,17,Cornell
+1902,18,Columbia
+1902,19,Knox
+1902,20,California
+1902,21,Notre Dame
+1902,22,Purdue
+1902,23,Geneva
+1902,24,Ohio Medical
+1902,25,Stanford
+1903,1,Princeton
+1903,2,Yale
+1903,3,Michigan
+1903,3,Minnesota
+1903,5,Dartmouth
+1903,6,Nebraska
+1903,7,Columbia
+1903,8,Harvard
+1903,9,Carlisle
+1903,10,Pennsylvania
+1903,11,Army
+1903,12,Chicago
+1903,13,Holy Cross
+1903,14,Amherst
+1903,15,Lehigh
+1903,16,Northwestern
+1903,17,Wisconsin
+1903,18,Cornell
+1903,19,Notre Dame
+1903,20,Georgetown
+1903,21,Case
+1903,22,Iowa State
+1903,23,Haskell
+1903,24,Iowa
+1903,25,Swarthmore
+1904,1,Pennsylvania
+1904,2,Yale
+1904,3,Michigan
+1904,4,Minnesota
+1904,5,Dartmouth
+1904,6,Harvard
+1904,7,Army
+1904,8,Princeton
+1904,9,Chicago
+1904,10,Pittsburgh
+1904,11,Amherst
+1904,12,Carlisle
+1904,13,Columbia
+1904,14,Lafayette
+1904,15,Swarthmore
+1904,16,Navy
+1904,17,Vanderbilt
+1904,18,Haskell
+1904,19,Georgetown
+1904,20,Northwestern
+1904,21,Illinois
+1904,22,Nebraska
+1904,23,Cornell
+1904,24,Wisconsin
+1904,25,Auburn
+1905,1,Yale
+1905,2,Chicago
+1905,3,Michigan
+1905,4,Pennsylvania
+1905,5,Harvard
+1905,6,Wisconsin
+1905,7,Minnesota
+1905,8,Swarthmore
+1905,9,Dartmouth
+1905,10,Princeton
+1905,11,Lafayette
+1905,12,Carlisle
+1905,13,Navy
+1905,14,Virginia Tech
+1905,15,Army
+1905,16,Vanderbilt
+1905,17,Nebraska
+1905,18,Brown
+1905,19,Colorado
+1905,20,Stanford
+1905,21,Indiana
+1905,21,Purdue
+1905,23,Penn State
+1905,24,Syracuse
+1905,25,Kansas
+1906,1,Yale
+1906,2,Princeton
+1906,3,Harvard
+1906,4,Penn State
+1906,5,Carlisle
+1906,6,Cornell
+1906,7,Navy
+1906,8,Swarthmore
+1906,9,Pennsylvania
+1906,10,Gettysburg
+1906,11,Michigan
+1906,12,Vanderbilt
+1906,13,Minnesota
+1906,14,Chicago
+1906,15,Lafayette
+1906,16,Brown
+1906,17,Syracuse
+1906,18,Wisconsin
+1906,19,Washington & Jefferson
+1906,20,St. Louis
+1906,21,Indiana
+1906,22,Iowa State
+1906,22,Sewanee
+1906,22,Texas
+1906,22,Washington State
+1907,1,Yale
+1907,2,Princeton
+1907,3,Carlisle
+1907,4,Pennsylvania
+1907,5,Michigan
+1907,6,Cornell
+1907,7,Dartmouth
+1907,8,Harvard
+1907,9,Swarthmore
+1907,10,Navy
+1907,11,Army
+1907,12,Vanderbilt
+1907,13,Chicago
+1907,14,Brown
+1907,15,Syracuse
+1907,15,Lafayette
+1907,17,Washington & Jefferson
+1907,18,Pittsburgh
+1907,19,Penn State
+1907,20,Minnesota
+1907,21,Sewanee
+1907,22,Oregon State
+1907,23,Washburn
+1907,24,Williams
+1907,25,Vermont
+1908,1,Harvard
+1908,2,Pennsylvania
+1908,3,Yale
+1908,4,Chicago
+1908,5,Cornell
+1908,6,Carlisle
+1908,7,Dartmouth
+1908,8,Navy
+1908,9,Wisconsin
+1908,10,Army
+1908,11,Louisiana State
+1908,12,Brown
+1908,13,Colgate
+1908,14,Syracuse
+1908,15,Princeton
+1908,16,Michigan
+1908,17,Kansas
+1908,18,Minnesota
+1908,19,Nebraska
+1908,20,Lafayette
+1908,21,Washington & Jefferson
+1908,22,Denver
+1908,23,Michigan State
+1908,24,Western Reserve
+1908,25,Washington
+1909,1,Yale
+1909,2,Harvard
+1909,3,Notre Dame
+1909,4,Michigan
+1909,5,Minnesota
+1909,6,Lafayette
+1909,7,Pennsylvania
+1909,8,Princeton
+1909,9,Dartmouth
+1909,10,Brown
+1909,11,Penn State
+1909,12,Army
+1909,13,Pittsburgh
+1909,14,Carlisle
+1909,15,Virginia Tech
+1909,16,Washington & Jefferson
+1909,17,Washington
+1909,18,Michigan State
+1909,19,Sewanee
+1909,20,Marquette
+1909,21,Arkansas
+1909,22,Colorado
+1909,23,North Carolina State
+1909,24,Kentucky
+1909,25,Missouri
+1909,25,Texas A&M
+1910,1,Harvard
+1910,2,Pennsylvania
+1910,3,Michigan
+1910,4,Minnesota
+1910,5,Brown
+1910,6,Navy
+1910,7,Army
+1910,8,Yale
+1910,9,Vanderbilt
+1910,10,Princeton
+1910,11,Illinois
+1910,12,Pittsburgh
+1910,13,Lafayette
+1910,14,Ursinus
+1910,15,Dartmouth
+1910,16,Washington
+1910,17,Michigan State
+1910,18,Colorado
+1910,19,Nebraska
+1910,20,Colorado College
+1910,21,Indiana
+1910,22,Centre
+1910,23,Kansas State
+1910,24,Trinity (Connecticut)
+1910,25,Colgate
+1911,1,Minnesota
+1911,2,Carlisle
+1911,3,Princeton
+1911,4,Navy
+1911,5,Penn State
+1911,6,Army
+1911,7,Yale
+1911,7,Harvard
+1911,9,Chicago
+1911,10,Wisconsin
+1911,11,Georgetown
+1911,12,Dartmouth
+1911,13,Brown
+1911,14,Pennsylvania
+1911,15,Cornell
+1911,16,Michigan
+1911,17,Vanderbilt
+1911,18,Lafayette
+1911,19,Nebraska
+1911,20,Syracuse
+1911,21,Washington
+1911,22,Iowa State
+1911,23,Colorado
+1911,24,Oklahoma
+1911,25,South Dakota
+1912,1,Harvard
+1912,2,Princeton
+1912,3,Wisconsin
+1912,4,Penn State
+1912,5,Yale
+1912,6,Carlisle
+1912,7,Dartmouth
+1912,8,Chicago
+1912,9,Georgetown
+1912,10,Lehigh
+1912,11,Williams
+1912,12,Wesleyan
+1912,13,Brown
+1912,14,Swarthmore
+1912,15,Pennsylvania
+1912,16,Michigan
+1912,17,Vanderbilt
+1912,18,Washington
+1912,19,South Dakota
+1912,20,Minnesota
+1912,21,Nebraska
+1912,22,Notre Dame
+1912,23,Washington & Jefferson
+1912,24,Michigan State
+1912,25,West Virginia Wesleyan
+1913,1,Harvard
+1913,2,Chicago
+1913,3,Notre Dame
+1913,4,Michigan State
+1913,5,Michigan
+1913,6,Army
+1913,7,Nebraska
+1913,8,Washington & Jefferson
+1913,9,Minnesota
+1913,10,Navy
+1913,11,Pittsburgh
+1913,12,Carlisle
+1913,13,Dartmouth
+1913,14,Colgate
+1913,15,Princeton
+1913,16,Yale
+1913,17,Cornell
+1913,18,Penn
+1913,19,Washington
+1913,20,Auburn
+1913,21,Purdue
+1913,21,Illinois
+1913,21,Wisconsin
+1913,24,Tufts
+1913,25,Iowa
+1914,1,Illinois
+1914,1,Army
+1914,3,Harvard
+1914,4,Washington & Jefferson
+1914,5,Yale
+1914,6,Princeton
+1914,6,Dartmouth
+1914,8,Minnesota
+1914,9,Notre Dame
+1914,10,Pittsburgh
+1914,11,Chicago
+1914,12,Wisconsin
+1914,13,Nebraska
+1914,14,Colgate
+1914,15,Cornell
+1914,16,Syracuse
+1914,17,Rutgers
+1914,18,Michigan
+1914,19,Texas
+1914,20,Virginia
+1914,21,Lehigh
+1914,22,Michigan State
+1914,23,Penn State
+1914,24,Williams
+1914,25,Washington
+1915,1,Cornell
+1915,2,Harvard
+1915,3,Nebraska
+1915,4,Pittsburgh
+1915,5,Minnesota
+1915,6,Illinois
+1915,7,Washington State
+1915,8,Princeton
+1915,9,Notre Dame
+1915,10,Syracuse
+1915,11,Dartmouth
+1915,12,Washington
+1915,13,Colgate
+1915,14,Virginia
+1915,15,Vanderbilt
+1915,16,Washington & Jefferson
+1915,17,Oklahoma
+1915,18,Chicago
+1915,19,Wisconsin
+1915,20,Ohio State
+1915,21,Georgia Tech
+1915,22,Rutgers
+1915,23,Colorado State
+1915,24,Oregon
+1915,25,Oregon State
+1916,1,Pittsburgh
+1916,2,Colgate
+1916,3,Army
+1916,4,Brown
+1916,5,Yale
+1916,6,Oregon
+1916,7,Washington
+1916,8,Ohio State
+1916,9,Minnesota
+1916,10,Harvard
+1916,11,Princeton
+1916,12,Notre Dame
+1916,13,Pennsylvania
+1916,14,Cornell
+1916,15,Michigan
+1916,16,Washington & Jefferson
+1916,17,Georgia Tech
+1916,18,Georgetown
+1916,19,Dartmouth
+1916,20,Penn State
+1916,21,Tennessee
+1916,22,Tulsa
+1916,23,Colorado State
+1916,24,Washington & Lee
+1916,25,Navy
+1917,1,Georgia Tech
+1917,2,Pittsburgh
+1917,3,Ohio State
+1917,4,Pennsylvania
+1917,5,Syracuse
+1917,6,Minnesota
+1917,6,Rutgers
+1917,8,Brown
+1917,9,Navy
+1917,10,Illinois
+1917,11,Wisconsin
+1917,12,Chicago
+1917,13,Northwestern
+1917,14,Michigan
+1917,15,Nebraska
+1917,16,Notre Dame
+1917,17,Army
+1917,18,West Virginia
+1917,19,Washington & Jefferson
+1917,20,Georgetown
+1917,21,Texas A&M
+1917,22,Washington State
+1917,23,Colgate
+1917,24,Denver
+1917,25,Boston College
+1918,1,Pittsburgh
+1918,2,Michigan
+1918,3,Navy
+1918,4,Syracuse
+1918,5,Georgia Tech
+1918,6,Illinois
+1918,7,Iowa
+1918,8,Minnesota
+1918,9,Princeton
+1918,10,Rutgers
+1918,11,Texas
+1918,12,Washington (Missouri)
+1918,13,Oklahoma
+1918,14,Virginia Tech
+1918,15,Wisconsin
+1918,16,Northwestern
+1918,17,Pennsylvania
+1918,18,Swarthmore
+1918,19,Texas A&M
+1918,20,Vanderbilt
+1918,21,Ohio State
+1918,22,Notre Dame
+1918,23,California
+1918,24,Colorado Mines
+1918,25,Columbia
+1918,25,Centre
+1919,1,Illinois
+1919,2,Penn State
+1919,3,Ohio State
+1919,4,Centre
+1919,5,Harvard
+1919,6,Wisconsin
+1919,7,Notre Dame
+1919,7,Dartmouth
+1919,9,Colgate
+1919,10,Pittsburgh
+1919,10,Pennsylvania
+1919,12,West Virginia
+1919,13,Chicago
+1919,13,Washington & Jefferson
+1919,15,Iowa
+1919,16,Princeton
+1919,17,Minnesota
+1919,18,Syracuse
+1919,19,Oregon
+1919,20,Navy
+1919,21,Army
+1919,22,Washington
+1919,23,Texas A&M
+1919,24,Auburn
+1919,25,Georgia Tech
+1920,1,California
+1920,2,Harvard
+1920,3,Princeton
+1920,4,Ohio State
+1920,5,Notre Dame
+1920,6,Wisconsin
+1920,7,Illinois
+1920,8,Penn State
+1920,9,Pittsburgh
+1920,10,Georgia Tech
+1920,11,Boston College
+1920,12,Centre
+1920,13,Michigan
+1920,14,Dartmouth
+1920,15,Virginia Military Institute
+1920,16,Yale
+1920,17,Navy
+1920,18,Army
+1920,19,Syracuse
+1920,20,Texas
+1920,21,Georgia
+1920,22,Holy Cross
+1920,23,Washington State
+1920,24,Auburn
+1920,25,Alabama
+1921,1,Iowa
+1921,2,Cornell
+1921,3,California
+1921,4,Washington & Jefferson
+1921,5,Notre Dame
+1921,6,Nebraska
+1921,7,Lafayette
+1921,8,Penn State
+1921,9,Pittsburgh
+1921,10,Navy
+1921,11,Centre
+1921,12,Harvard
+1921,13,Yale
+1921,14,Chicago
+1921,15,Wisconsin
+1921,16,Michigan
+1921,17,Ohio State
+1921,18,Princeton
+1921,19,Georgia Tech
+1921,20,Syracuse
+1921,21,Dartmouth
+1921,22,Vanderbilt
+1921,23,Georgia
+1921,24,Illinois
+1921,25,Oberlin
+1922,1,Princeton
+1922,2,California
+1922,2,Cornell
+1922,4,Michigan
+1922,5,Vanderbilt
+1922,6,Iowa
+1922,7,Army
+1922,8,Chicago
+1922,9,Harvard
+1922,10,Yale
+1922,11,West Virginia
+1922,12,Nebraska
+1922,13,Notre Dame
+1922,14,Pittsburgh
+1922,15,Southern Cal
+1922,16,Wisconsin
+1922,17,Pennsylvania
+1922,18,Navy
+1922,19,Georgia Tech
+1922,20,Syracuse
+1922,21,Penn State
+1922,22,Brown
+1922,23,Auburn
+1922,24,Centre
+1922,25,Colgate
+1923,1,Cornell
+1923,2,Illinois
+1923,3,Yale
+1923,4,Michigan
+1923,5,California
+1923,6,Chicago
+1923,7,Notre Dame
+1923,8,Syracuse
+1923,9,Dartmouth
+1923,10,Minnesota
+1923,11,Washington
+1923,12,Army
+1923,13,Navy
+1923,14,Colgate
+1923,15,Southern Cal
+1923,16,Penn State
+1923,17,West Virginia
+1923,18,Washington & Jefferson
+1923,19,Nebraska
+1923,20,Pittsburgh
+1923,21,Lafayette
+1923,22,Rutgers
+1923,23,Wisconsin
+1923,24,Stanford
+1923,25,Marquette
+1924,1,Notre Dame
+1924,2,California
+1924,3,Yale
+1924,4,Dartmouth
+1924,4,Stanford
+1924,6,St. Mary's (California)
+1924,7,Southern Cal
+1924,8,Army
+1924,9,Pennsylvania
+1924,10,West Virginia
+1924,11,Illinois
+1924,12,Iowa
+1924,13,Michigan
+1924,14,Washington
+1924,15,Lafayette
+1924,16,Centre
+1924,17,Alabama
+1924,18,Washington & Jefferson
+1924,19,Princeton
+1924,20,Nebraska
+1924,21,Missouri
+1924,22,Pittsburgh
+1924,23,Chicago
+1924,24,Syracuse
+1924,25,Columbia
+1925,1,Dartmouth
+1925,2,Michigan
+1925,3,Alabama
+1925,4,Pittsburgh
+1925,5,West Virginia
+1925,6,Washington
+1925,7,Stanford
+1925,8,Tulane
+1925,9,Wisconsin
+1925,10,Washington & Jefferson
+1925,11,Lafayette
+1925,12,Colgate
+1925,13,Princeton
+1925,14,Minnesota
+1925,15,California
+1925,16,Southern Cal
+1925,17,Iowa
+1925,18,Missouri
+1925,19,Nebraska
+1925,20,Illinois
+1925,21,Pennsylvania
+1925,22,Cornell
+1925,23,Yale
+1925,24,Army
+1925,25,Notre Dame
+1926,1,Navy
+1926,2,Michigan
+1926,3,Notre Dame
+1926,4,Army
+1926,5,Lafayette
+1926,6,Stanford
+1926,7,Alabama
+1926,8,Southern Cal
+1926,9,Ohio State
+1926,10,Northwestern
+1926,11,Washington & Jefferson
+1926,12,Carnegie
+1926,13,Pittsburgh
+1926,14,Georgetown
+1926,15,Syracuse
+1926,15,Colgate
+1926,15,Brown
+1926,18,Minnesota
+1926,19,Illinois
+1926,20,Pennsylvania
+1926,21,New York
+1926,22,Oregon State
+1926,23,Washington State
+1926,24,Washington
+1926,25,Nebraska
+1927,1,Yale
+1927,2,Army
+1927,3,Notre Dame
+1927,4,Minnesota
+1927,5,Georgia
+1927,6,Southern Cal
+1927,7,Texas A&M
+1927,8,Georgia Tech
+1927,9,Illinois
+1927,10,Michigan
+1927,11,Stanford
+1927,12,Pittsburgh
+1927,13,Princeton
+1927,13,Dartmouth
+1927,15,Washington & Jefferson
+1927,16,Washington
+1927,17,California
+1927,18,St. Mary's (California)
+1927,19,Centenary
+1927,20,Southern Methodist
+1927,21,Nebraska
+1927,22,Tennessee
+1927,23,Vanderbilt
+1927,24,Texas
+1927,25,Missouri
+1928,1,Georgia Tech
+1928,2,Southern Cal
+1928,3,California
+1928,4,Stanford
+1928,5,Oregon
+1928,6,Oregon State
+1928,7,Carnegie
+1928,8,Illinois
+1928,9,Detroit
+1928,10,Georgetown
+1928,11,New York
+1928,12,Tennessee
+1928,13,Wisconsin
+1928,14,Minnesota
+1928,15,Notre Dame
+1928,16,Army
+1928,17,Nebraska
+1928,18,Boston College
+1928,19,Vanderbilt
+1928,20,Iowa
+1928,21,Ohio State
+1928,22,Washington
+1928,23,Washington State
+1928,24,Pittsburgh
+1928,25,West Virginia
+1929,1,Notre Dame
+1929,2,Purdue
+1929,3,Southern Cal
+1929,4,California
+1929,5,St. Mary's (California)
+1929,6,Stanford
+1929,7,Pittsburgh
+1929,8,Illinois
+1929,9,Tennessee
+1929,10,Tulane
+1929,11,Iowa
+1929,12,Michigan
+1929,13,Minnesota
+1929,14,Santa Clara
+1929,15,Vanderbilt
+1929,16,Northwestern
+1929,17,Ohio State
+1929,18,Wisconsin
+1929,19,Colgate
+1929,20,Utah
+1929,21,Texas Christian
+1929,22,Pennsylvania
+1929,23,Navy
+1929,24,Dartmouth
+1929,25,Harvard
+1930,1,Notre Dame
+1930,2,Alabama
+1930,3,Northwestern
+1930,4,Southern Cal
+1930,5,Washington State
+1930,6,Tulane
+1930,7,Tennessee
+1930,8,Michigan
+1930,9,Stanford
+1930,10,St. Mary's (California)
+1930,11,Fordham
+1930,12,Army
+1930,13,Dartmouth
+1930,14,Ohio State
+1930,15,Wisconsin
+1930,16,Purdue
+1930,17,Georgia
+1930,18,Vanderbilt
+1930,19,Colgate
+1930,20,Utah
+1930,21,Yale
+1930,22,Oregon State
+1930,23,New York
+1930,24,Pittsburgh
+1930,25,Carnegie
+1931,1,Southern Cal
+1931,2,Tulane
+1931,3,Pittsburgh
+1931,4,Tennessee
+1931,5,Alabama
+1931,6,Harvard
+1931,7,Army
+1931,8,Notre Dame
+1931,9,Northwestern
+1931,10,Purdue
+1931,11,St. Mary's (California)
+1931,12,California
+1931,13,Georgia
+1931,14,Yale
+1931,15,Stanford
+1931,16,Dartmouth
+1931,17,Cornell
+1931,18,Columbia
+1931,19,Colgate
+1931,20,Syracuse
+1931,21,Vanderbilt
+1931,22,Minnesota
+1931,23,Ohio State
+1931,24,Michigan
+1931,25,Nebraska
+1932,1,Southern Cal
+1932,2,Michigan
+1932,3,Colgate
+1932,4,Purdue
+1932,5,Tennessee
+1932,6,Pittsburgh
+1932,7,Notre Dame
+1932,8,Army
+1932,9,Brown
+1932,10,Texas Christian
+1932,11,Wisconsin
+1932,12,Ohio State
+1932,13,Minnesota
+1932,14,Northwestern
+1932,15,Nebraska
+1932,16,Auburn
+1932,17,Alabama
+1932,18,Michigan State
+1932,19,Vanderbilt
+1932,20,Pennsylvania
+1932,21,Washington State
+1932,22,Columbia
+1932,23,Fordham
+1932,24,St. Mary's (California)
+1932,25,Centenary
+1933,1,Michigan
+1933,2,Princeton
+1933,3,Pittsburgh
+1933,4,Nebraska
+1933,5,Columbia
+1933,6,Southern Cal
+1933,7,Minnesota
+1933,8,Oregon
+1933,9,Iowa
+1933,10,Purdue
+1933,11,Ohio State
+1933,12,Stanford
+1933,13,Oregon State
+1933,14,Fordham
+1933,15,St. Mary's (California)
+1933,16,Duquesne
+1933,17,Detroit
+1933,18,Alabama
+1933,19,Army
+1933,20,Duke
+1933,21,Tennessee
+1933,22,Louisiana State
+1933,23,Boston College
+1933,24,Santa Clara
+1933,25,California
+1934,1,Minnesota
+1934,2,Alabama
+1934,3,Pittsburgh
+1934,4,Navy
+1934,5,Ohio State
+1934,6,Colgate
+1934,7,Tulane
+1934,8,Columbia
+1934,9,Stanford
+1934,10,Illinois
+1934,11,Notre Dame
+1934,12,Tennessee
+1934,13,Army
+1934,14,North Carolina
+1934,15,Rice
+1934,16,Georgia
+1934,17,Yale
+1934,18,Syracuse
+1934,19,Princeton
+1934,20,Louisiana State
+1934,21,Texas
+1934,22,Southern Methodist
+1934,23,Temple
+1934,24,Purdue
+1934,25,Fordham
+1935,1,Minnesota
+1935,2,Stanford
+1935,3,Southern Methodist
+1935,4,Princeton
+1935,5,Texas Christian
+1935,6,California
+1935,7,UCLA
+1935,8,Ohio State
+1935,9,Notre Dame
+1935,10,Louisiana State
+1935,11,Pittsburgh
+1935,12,St. Mary's (California)
+1935,13,Fordham
+1935,14,Auburn
+1935,15,Duke
+1935,16,North Carolina
+1935,17,Holy Cross
+1935,18,Northwestern
+1935,19,Army
+1935,20,Oregon
+1935,20,Rice
+1935,22,Iowa
+1935,23,Washington
+1935,24,Nebraska
+1935,25,Marquette
+1935,25,Ohio
+1936,1,Minnesota
+1936,1,Pittsburgh
+1936,3,Northwestern
+1936,4,Santa Clara
+1936,5,Louisiana State
+1936,6,Alabama
+1936,7,Notre Dame
+1936,8,Nebraska
+1936,9,Washington
+1936,10,Yale
+1936,11,Pennsylvania
+1936,12,Duke
+1936,13,Dartmouth
+1936,14,Duquesne
+1936,15,Fordham
+1936,16,Texas Christian
+1936,17,Mississippi State
+1936,18,Princeton
+1936,19,Navy
+1936,20,Ohio State
+1936,21,Arkansas
+1936,22,North Carolina
+1936,23,Tennessee
+1936,24,Marquette
+1936,25,Auburn
+1937,1,Pittsburgh
+1937,2,Fordham
+1937,3,California
+1937,4,Alabama
+1937,5,Santa Clara
+1937,6,Villanova
+1937,7,Dartmouth
+1937,8,Nebraska
+1937,9,Minnesota
+1937,10,Notre Dame
+1937,11,Yale
+1937,12,Vanderbilt
+1937,13,Louisiana State
+1937,14,North Carolina
+1937,15,Duke
+1937,16,Tennessee
+1937,17,Auburn
+1937,18,Georgia Tech
+1937,19,Indiana
+1937,20,Ohio State
+1937,21,Holy Cross
+1937,22,Rice
+1937,23,Georgia
+1937,24,Army
+1937,25,Harvard
+1938,1,Tennessee
+1938,1,Texas Christian
+1938,3,Alabama
+1938,4,Southern Cal
+1938,5,Notre Dame
+1938,6,Carnegie
+1938,7,Duke
+1938,8,Pittsburgh
+1938,9,Oklahoma
+1938,10,Holy Cross
+1938,11,Minnesota
+1938,12,California
+1938,13,Michigan
+1938,14,Northwestern
+1938,15,Fordham
+1938,16,St. Mary's (California)
+1938,17,Purdue
+1938,18,Wisconsin
+1938,19,Texas Tech
+1938,20,Villanova
+1938,21,Clemson
+1938,22,Tulane
+1938,23,North Carolina
+1938,24,Ohio State
+1938,25,Georgetown
+1939,1,Texas A&M
+1939,2,Southern Cal
+1939,3,Tennessee
+1939,4,Cornell
+1939,5,Tulane
+1939,6,Duke
+1939,7,North Carolina
+1939,8,Clemson
+1939,9,Ohio State
+1939,10,Duquesne
+1939,11,Boston College
+1939,12,Michigan
+1939,13,Iowa
+1939,14,Notre Dame
+1939,15,Georgia Tech
+1939,16,Missouri
+1939,17,UCLA
+1939,18,Oregon State
+1939,19,Alabama
+1939,20,Kentucky
+1939,21,Fordham
+1939,22,Santa Clara
+1939,23,Nebraska
+1939,24,Oklahoma
+1939,25,San Jose State
+1940,1,Minnesota
+1940,2,Stanford
+1940,3,Michigan
+1940,4,Boston College
+1940,5,Tennessee
+1940,6,Northwestern
+1940,7,Mississippi State
+1940,8,Texas A&M
+1940,9,Nebraska
+1940,10,Washington
+1940,11,Santa Clara
+1940,12,Fordham
+1940,13,Georgetown
+1940,14,Pennsylvania
+1940,15,Cornell
+1940,16,Southern Methodist
+1940,17,Texas
+1940,18,Rice
+1940,19,Hardin-Simmons
+1940,20,Duke
+1940,21,Lafayette
+1940,22,Alabama
+1940,23,Mississippi
+1940,24,Duquesne
+1940,25,Ohio State
+1941,1,Minnesota
+1941,2,Notre Dame
+1941,3,Michigan
+1941,4,Texas
+1941,5,Fordham
+1941,6,Duquesne
+1941,7,Northwestern
+1941,8,Ohio State
+1941,9,Navy
+1941,10,Duke
+1941,11,Missouri
+1941,12,Mississippi State
+1941,13,Alabama
+1941,14,Texas A&M
+1941,15,Georgia
+1941,16,Pennsylvania
+1941,17,Tennessee
+1941,18,Texas Christian
+1941,19,Oregon State
+1941,20,Mississippi
+1941,21,Harvard
+1941,22,Army
+1941,23,Rice
+1941,24,Louisiana State
+1941,25,Tulane
+1942,1,Ohio State
+1942,2,Georgia
+1942,3,Wisconsin
+1942,4,Georgia Tech
+1942,5,Notre Dame
+1942,6,Alabama
+1942,7,Tennessee
+1942,8,Tulsa
+1942,9,Michigan
+1942,10,Texas
+1942,11,Louisiana State
+1942,12,Mississippi State
+1942,13,Auburn
+1942,14,Tulane
+1942,15,Rice
+1942,16,Boston College
+1942,17,Texas Christian
+1942,18,UCLA
+1942,19,Santa Clara
+1942,20,Illinois
+1942,21,Minnesota
+1942,22,Iowa
+1942,23,Indiana
+1942,24,Stanford
+1942,25,Southern Cal
+1943,1,Notre Dame
+1943,2,Michigan
+1943,3,Navy
+1943,4,Purdue
+1943,5,Duke
+1943,6,Northwestern
+1943,7,Georgia Tech
+1943,8,Army
+1943,9,Tulsa
+1943,10,Southern Cal
+1943,11,Washington
+1943,12,Pacific
+1943,13,North Carolina
+1943,14,Penn
+1943,15,Dartmouth
+1943,16,Louisiana-Lafayette
+1943,17,Southwestern (Texas)
+1943,18,Arkansas A&M
+1943,19,Texas
+1943,20,Colorado College
+1943,21,Cornell
+1943,22,Holy Cross
+1943,23,Tulane
+1943,24,Louisiana State
+1943,25,Texas A&M
+1944,1,Army
+1944,2,Ohio State
+1944,3,Michigan
+1944,4,Navy
+1944,5,Notre Dame
+1944,6,Oklahoma State
+1944,7,Tulsa
+1944,8,Pennsylvania
+1944,9,Southern Cal
+1944,10,Duke
+1944,11,Georgia Tech
+1944,12,Tennessee
+1944,13,Illinois
+1944,14,Indiana
+1944,15,Purdue
+1944,16,Minnesota
+1944,17,Wake Forest
+1944,18,Georgia
+1944,19,Alabama
+1944,20,Tulane
+1944,21,Clemson
+1944,22,North Carolina State
+1944,23,Virginia
+1944,24,Yale
+1944,25,Colorado
+1945,1,Army
+1945,2,Alabama
+1945,3,Navy
+1945,4,Oklahoma State
+1945,5,Indiana
+1945,6,Michigan
+1945,7,Pennsylvania
+1945,8,Notre Dame
+1945,9,Duke
+1945,10,Tennessee
+1945,11,St. Mary's (California)
+1945,12,Louisiana State
+1945,13,Georgia
+1945,14,Tulsa
+1945,15,Purdue
+1945,16,Ohio State
+1945,17,Texas
+1945,18,Northwestern
+1945,19,Wake Forest
+1945,20,Miami (Florida)
+1945,21,Southern Cal
+1945,22,Columbia
+1945,23,Temple
+1945,24,Holy Cross
+1945,25,Clemson
+1946,1,Notre Dame
+1946,2,Army
+1946,3,Georgia
+1946,4,Illinois
+1946,5,Michigan
+1946,6,Georgia Tech
+1946,7,Louisiana State
+1946,8,Rice
+1946,9,Tennessee
+1946,10,UCLA
+1946,11,North Carolina
+1946,12,Pennsylvania
+1946,13,Texas
+1946,14,Oklahoma
+1946,15,Tulsa
+1946,16,Arkansas
+1946,17,Columbia
+1946,18,Yale
+1946,19,Cornell
+1946,20,Delaware
+1946,21,Alabama
+1946,22,Kentucky
+1946,23,Cincinnati
+1946,24,Indiana
+1946,25,Vanderbilt
+1946,25,Hardin-Simmons
+1947,1,Michigan
+1947,2,Notre Dame
+1947,3,Southern Methodist
+1947,4,Penn State
+1947,5,Texas
+1947,6,Pennsylvania
+1947,7,Southern Cal
+1947,8,North Carolina
+1947,9,Georgia Tech
+1947,10,Rice
+1947,11,Alabama
+1947,12,Army
+1947,13,Kansas
+1947,14,California
+1947,15,Arkansas
+1947,16,Mississippi
+1947,17,William & Mary
+1947,18,Columbia
+1947,19,Texas Christian
+1947,20,Oklahoma
+1947,21,Missouri
+1947,22,Duke
+1947,23,Tennessee
+1947,24,Kentucky
+1947,25,Michigan State
+1948,1,Michigan
+1948,2,Notre Dame
+1948,3,Northwestern
+1948,4,California
+1948,5,Oklahoma
+1948,6,North Carolina
+1948,7,Army
+1948,8,Clemson
+1948,9,Ohio State
+1948,10,Missouri
+1948,11,Southern Methodist
+1948,12,Oregon
+1948,13,Southern Cal
+1948,14,Santa Clara
+1948,15,Texas
+1948,16,Georgia
+1948,17,Michigan State
+1948,18,Tulane
+1948,19,Mississippi
+1948,20,Minnesota
+1948,21,Pittsburgh
+1948,22,Penn State
+1948,23,Cornell
+1948,24,Vanderbilt
+1948,25,Georgia Tech
+1949,1,Notre Dame
+1949,2,Oklahoma
+1949,3,Army
+1949,4,Rice
+1949,5,Michigan
+1949,6,Minnesota
+1949,7,Ohio State
+1949,8,California
+1949,9,Pacific
+1949,10,Santa Clara
+1949,11,Stanford
+1949,12,Southern Cal
+1949,13,UCLA
+1949,14,Baylor
+1949,15,Texas
+1949,16,Texas Christian
+1949,17,Southern Methodist
+1949,18,Kentucky
+1949,19,Louisiana State
+1949,20,Oregon State
+1949,21,Michigan State
+1949,22,Maryland
+1949,23,Wyoming
+1949,24,Tulane
+1949,25,Cornell
+1949,25,Wisconsin
+1950,1,Tennessee
+1950,2,Kentucky
+1950,3,Oklahoma
+1950,4,Texas
+1950,5,Princeton
+1950,6,Army
+1950,7,Michigan State
+1950,8,Michigan
+1950,9,California
+1950,10,Wyoming
+1950,11,Clemson
+1950,12,Illinois
+1950,13,Washington
+1950,14,Ohio State
+1950,15,Miami (Florida)
+1950,16,Alabama
+1950,17,Cornell
+1950,18,Pennsylvania
+1950,19,Wisconsin
+1950,20,Northwestern
+1950,21,UCLA
+1950,22,Stanford
+1950,23,Virginia
+1950,24,Washington & Lee
+1950,25,Tulane
+1951,1,Maryland
+1951,2,Tennessee
+1951,3,Michigan State
+1951,4,Illinois
+1951,5,Georgia Tech
+1951,6,Princeton
+1951,7,Wisconsin
+1951,8,Stanford
+1951,9,California
+1951,10,Baylor
+1951,11,Texas
+1951,12,Oklahoma
+1951,13,Kentucky
+1951,14,Virginia
+1951,15,San Francisco
+1951,16,UCLA
+1951,17,Southern Cal
+1951,18,Washington State
+1951,19,Notre Dame
+1951,20,Purdue
+1951,21,Ohio State
+1951,22,Northwestern
+1951,23,Colorado
+1951,24,Kansas
+1951,25,Texas Christian
+1952,1,Michigan State
+1952,2,Georgia Tech
+1952,3,Notre Dame
+1952,4,Oklahoma
+1952,5,Southern Cal
+1952,6,UCLA
+1952,7,Texas
+1952,8,Alabama
+1952,9,Tennessee
+1952,10,Mississippi
+1952,11,Maryland
+1952,12,Florida
+1952,13,Duke
+1952,14,Syracuse
+1952,15,Navy
+1952,16,Penn State
+1952,17,Pittsburgh
+1952,18,Georgia
+1952,19,Pennsylvania
+1952,20,Purdue
+1952,21,Ohio State
+1952,22,Wisconsin
+1952,23,Houston
+1952,24,Tulsa
+1952,25,Princeton
+1953,1,Notre Dame
+1953,2,Oklahoma
+1953,3,Maryland
+1953,4,Michigan State
+1953,5,UCLA
+1953,6,Georgia Tech
+1953,7,Wisconsin
+1953,8,Illinois
+1953,9,Iowa
+1953,10,Texas Tech
+1953,11,Michigan
+1953,12,Ohio State
+1953,13,Rice
+1953,14,Texas
+1953,15,Army
+1953,16,Duke
+1953,17,Alabama
+1953,18,Auburn
+1953,19,Mississippi
+1953,20,Mississippi State
+1953,21,Kentucky
+1953,22,Minnesota
+1953,23,Louisiana State
+1953,24,South Carolina
+1953,25,West Virginia
+1954,1,Ohio State
+1954,2,UCLA
+1954,3,Oklahoma
+1954,4,Notre Dame
+1954,5,Navy
+1954,6,Army
+1954,7,Wisconsin
+1954,8,Mississippi
+1954,9,Miami (Florida)
+1954,10,Maryland
+1954,11,Duke
+1954,12,Michigan
+1954,13,Minnesota
+1954,14,Iowa
+1954,15,Purdue
+1954,16,Kentucky
+1954,17,Georgia Tech
+1954,18,Auburn
+1954,19,Arkansas
+1954,20,Southern Methodist
+1954,21,Rice
+1954,22,Baylor
+1954,23,Texas
+1954,24,Texas Christian
+1954,25,Southern Cal
+1955,1,Oklahoma
+1955,2,Maryland
+1955,3,Michigan State
+1955,4,UCLA
+1955,5,Mississippi
+1955,6,Georgia Tech
+1955,7,Notre Dame
+1955,8,Texas Christian
+1955,9,Miami (Florida)
+1955,10,Pittsburgh
+1955,11,Duke
+1955,12,Navy
+1955,13,Ohio State
+1955,14,Michigan
+1955,15,Stanford
+1955,16,Southern Cal
+1955,17,Miami (Ohio)
+1955,18,Texas A&M
+1955,19,Tennessee
+1955,20,Vanderbilt
+1955,21,Auburn
+1955,22,Kentucky
+1955,23,Syracuse
+1955,24,West Virginia
+1955,25,Army
+1956,1,Oklahoma
+1956,2,Iowa
+1956,3,Texas A&M
+1956,4,Baylor
+1956,5,Tennessee
+1956,6,Georgia Tech
+1956,7,Minnesota
+1956,8,Michigan
+1956,9,Michigan State
+1956,10,Pittsburgh
+1956,11,Miami (Florida)
+1956,12,Texas Christian
+1956,13,Syracuse
+1956,14,Army
+1956,15,Penn State
+1956,16,Ohio State
+1956,17,Oregon State
+1956,18,Southern Cal
+1956,19,UCLA
+1956,20,Navy
+1956,21,Oregon
+1956,22,Colorado
+1956,23,Clemson
+1956,24,Florida
+1956,25,Auburn
+1957,1,Auburn
+1957,2,Ohio State
+1957,3,Michigan State
+1957,4,Iowa
+1957,5,Oklahoma
+1957,6,Navy
+1957,7,Notre Dame
+1957,8,Mississippi
+1957,9,Arizona State
+1957,10,Mississippi State
+1957,11,Tennessee
+1957,12,Wisconsin
+1957,13,North Carolina State
+1957,14,Duke
+1957,15,North Carolina
+1957,16,Clemson
+1957,17,Rice
+1957,18,Texas A&M
+1957,19,Texas
+1957,20,Army
+1957,21,Arkansas
+1957,22,Texas Christian
+1957,23,Purdue
+1957,24,Florida
+1957,25,Michigan
+1958,1,Louisiana State
+1958,2,Iowa
+1958,3,Army
+1958,4,Auburn
+1958,5,Oklahoma
+1958,6,Air Force
+1958,7,Wisconsin
+1958,8,Ohio State
+1958,9,Texas Christian
+1958,10,Purdue
+1958,11,Mississippi
+1958,12,Syracuse
+1958,13,Notre Dame
+1958,14,Rice
+1958,15,Southern Methodist
+1958,16,Texas
+1958,17,Florida
+1958,18,South Carolina
+1958,19,Clemson
+1958,20,Oklahoma State
+1958,21,Rutgers
+1958,22,Northwestern
+1958,23,Indiana
+1958,24,Vanderbilt
+1958,24,Kentucky
+1959,1,Syracuse
+1959,2,Mississippi
+1959,3,Louisiana State
+1959,4,Texas
+1959,5,Georgia
+1959,6,Washington
+1959,7,Arkansas
+1959,8,Texas Christian
+1959,9,Clemson
+1959,10,Penn State
+1959,11,Alabama
+1959,12,Southern Cal
+1959,13,Pittsburgh
+1959,14,Auburn
+1959,15,Georgia Tech
+1959,16,Wyoming
+1959,17,UCLA
+1959,18,Purdue
+1959,19,Wisconsin
+1959,20,Illinois
+1959,21,Northwestern
+1959,22,Notre Dame
+1959,23,Iowa
+1959,24,Oklahoma
+1959,25,Tennessee
+1960,1,Iowa
+1960,2,Washington
+1960,3,Minnesota
+1960,4,Missouri
+1960,5,Mississippi
+1960,6,Navy
+1960,7,Ohio State
+1960,8,Michigan State
+1960,9,Kansas
+1960,10,UCLA
+1960,11,Purdue
+1960,12,Michigan
+1960,13,Duke
+1960,14,Arkansas
+1960,15,Auburn
+1960,16,Florida
+1960,17,Alabama
+1960,18,Baylor
+1960,19,Yale
+1960,20,New Mexico State
+1960,21,Northwestern
+1960,22,Illinois
+1960,23,Penn State
+1960,24,Syracuse
+1960,25,Rice
+1961,1,Alabama
+1961,2,Ohio State
+1961,3,Texas
+1961,4,Louisiana State
+1961,5,Mississippi
+1961,6,Minnesota
+1961,7,Michigan State
+1961,8,Michigan
+1961,9,Arkansas
+1961,10,Purdue
+1961,11,Iowa
+1961,12,Wisconsin
+1961,13,Colorado
+1961,14,Missouri
+1961,15,Kansas
+1961,16,Georgia Tech
+1961,17,Rice
+1961,18,Penn State
+1961,19,Duke
+1961,20,Syracuse
+1961,21,Navy
+1961,22,Miami (Florida)
+1961,23,Notre Dame
+1961,24,Rutgers
+1961,25,UCLA
+1962,1,Southern Cal
+1962,1,Mississippi
+1962,3,Wisconsin
+1962,4,Alabama
+1962,5,Louisiana State
+1962,6,Texas
+1962,7,Arkansas
+1962,8,Oklahoma
+1962,9,Northwestern
+1962,10,Minnesota
+1962,11,Missouri
+1962,12,Georgia Tech
+1962,13,Nebraska
+1962,14,Duke
+1962,15,Ohio State
+1962,16,Miami (Florida)
+1962,17,Florida
+1962,18,Washington
+1962,19,Oregon
+1962,20,Oregon State
+1962,21,Texas Christian
+1962,22,Kansas
+1962,23,Penn State
+1962,24,Dartmouth
+1962,25,Memphis
+1963,1,Texas
+1963,2,Navy
+1963,3,Pittsburgh
+1963,4,Illinois
+1963,5,Nebraska
+1963,6,Auburn
+1963,7,Alabama
+1963,8,Memphis
+1963,9,Mississippi
+1963,10,Mississippi State
+1963,11,Oklahoma
+1963,12,Michigan State
+1963,13,Syracuse
+1963,14,Southern Cal
+1963,15,Army
+1963,16,Penn State
+1963,17,Ohio State
+1963,18,North Carolina
+1963,19,Baylor
+1963,20,Louisiana State
+1963,21,Georgia Tech
+1963,22,Florida
+1963,23,Michigan
+1963,24,Northwestern
+1963,25,Wisconsin
+1964,1,Arkansas
+1964,2,Texas
+1964,3,Alabama
+1964,4,Notre Dame
+1964,5,Michigan
+1964,6,Nebraska
+1964,7,Ohio State
+1964,8,Southern Cal
+1964,9,Florida State
+1964,10,Florida
+1964,11,Georgia
+1964,12,Louisiana State
+1964,13,Purdue
+1964,14,Illinois
+1964,15,Georgia Tech
+1964,16,Auburn
+1964,17,Oregon State
+1964,18,Princeton
+1964,19,Tulsa
+1964,20,Oklahoma
+1964,21,Missouri
+1964,22,Utah
+1964,23,Syracuse
+1964,24,Oregon
+1964,25,Penn State
+1965,1,Michigan State
+1965,1,Alabama
+1965,3,UCLA
+1965,4,Tennessee
+1965,5,Nebraska
+1965,6,Missouri
+1965,7,Arkansas
+1965,8,Louisiana State
+1965,9,Notre Dame
+1965,10,Southern Cal
+1965,11,Purdue
+1965,12,Ohio State
+1965,13,Kentucky
+1965,14,Mississippi
+1965,15,Florida
+1965,16,Auburn
+1965,17,Georgia
+1965,18,Georgia Tech
+1965,19,Minnesota
+1965,20,Illinois
+1965,21,Dartmouth
+1965,22,Texas Tech
+1965,23,Tulsa
+1965,24,Miami (Florida)
+1965,25,Syracuse
+1966,1,Notre Dame
+1966,2,Michigan State
+1966,3,Alabama
+1966,4,Georgia
+1966,5,Purdue
+1966,6,UCLA
+1966,7,Nebraska
+1966,8,Miami (Florida)
+1966,9,Florida
+1966,10,Southern Cal
+1966,11,Georgia Tech
+1966,12,Southern Methodist
+1966,13,Arkansas
+1966,14,Colorado
+1966,15,Oklahoma
+1966,16,Texas
+1966,17,Mississippi
+1966,18,Tennessee
+1966,19,Wyoming
+1966,20,Syracuse
+1966,21,Houston
+1966,22,Florida State
+1966,23,Army
+1966,24,Louisiana State
+1966,25,Tulane
+1967,1,Southern Cal
+1967,2,Oklahoma
+1967,3,Tennessee
+1967,4,UCLA
+1967,5,Oregon State
+1967,6,Purdue
+1967,7,Notre Dame
+1967,8,Indiana
+1967,9,Penn State
+1967,10,Syracuse
+1967,11,Colorado
+1967,12,Minnesota
+1967,13,North Carolina State
+1967,14,Florida State
+1967,15,Alabama
+1967,16,Miami (Florida)
+1967,17,Louisiana State
+1967,18,Wyoming
+1967,19,Texas A&M
+1967,20,Arizona State
+1967,21,Texas El Paso
+1967,22,Mississippi
+1967,23,Houston
+1967,24,Georgia
+1967,25,Auburn
+1968,1,Ohio State
+1968,2,Penn State
+1968,3,Texas
+1968,4,Arkansas
+1968,5,Southern Cal
+1968,6,Notre Dame
+1968,7,Georgia
+1968,8,Purdue
+1968,9,Southern Methodist
+1968,10,Oklahoma
+1968,11,Kansas
+1968,12,Tennessee
+1968,13,Missouri
+1968,14,Michigan
+1968,15,Auburn
+1968,16,Alabama
+1968,17,Houston
+1968,18,Mississippi
+1968,19,Oregon State
+1968,20,Miami (Florida)
+1968,21,Louisiana State
+1968,22,Arizona State
+1968,23,Florida
+1968,24,Florida State
+1968,25,Virginia Tech
+1969,1,Texas
+1969,2,Penn State
+1969,3,Southern Cal
+1969,4,Ohio State
+1969,5,Missouri
+1969,6,Michigan
+1969,7,Purdue
+1969,8,Notre Dame
+1969,9,Arkansas
+1969,10,Nebraska
+1969,11,Mississippi
+1969,12,Louisiana State
+1969,13,Houston
+1969,14,UCLA
+1969,15,Florida
+1969,16,Tennessee
+1969,17,Stanford
+1969,18,Auburn
+1969,19,Colorado
+1969,20,West Virginia
+1969,21,San Diego State
+1969,22,Toledo
+1969,23,Oklahoma
+1969,24,Oklahoma State
+1969,25,Kansas State
+1970,1,Nebraska
+1970,2,Notre Dame
+1970,3,Texas
+1970,4,Tennessee
+1970,5,Ohio State
+1970,6,Louisiana State
+1970,7,Auburn
+1970,8,Stanford
+1970,9,Arkansas
+1970,10,Michigan
+1970,11,Arizona State
+1970,12,Toledo
+1970,13,Georgia Tech
+1970,14,Dartmouth
+1970,15,Southern Cal
+1970,16,Air Force
+1970,17,Texas Tech
+1970,18,Tulane
+1970,19,Washington
+1970,20,UCLA
+1970,21,Alabama
+1970,22,Mississippi
+1970,23,Houston
+1970,24,Oregon State
+1970,25,Oklahoma
+1971,1,Nebraska
+1971,2,Oklahoma
+1971,3,Colorado
+1971,4,Alabama
+1971,5,Auburn
+1971,6,Georgia
+1971,7,Tennessee
+1971,8,Penn State
+1971,9,Mississippi
+1971,10,Louisiana State
+1971,11,Michigan
+1971,12,Arizona State
+1971,13,Notre Dame
+1971,14,Stanford
+1971,15,Houston
+1971,16,Toledo
+1971,17,Texas
+1971,18,Southern Cal
+1971,19,Washington
+1971,20,North Carolina
+1971,21,Arkansas
+1971,22,Iowa State
+1971,23,Northwestern
+1971,24,Georgia Tech
+1971,25,Florida State
+1972,1,Southern Cal
+1972,2,Oklahoma
+1972,3,Texas
+1972,4,Auburn
+1972,5,Alabama
+1972,6,Tennessee
+1972,7,Ohio State
+1972,8,Michigan
+1972,9,Penn State
+1972,10,Nebraska
+1972,11,Louisiana State
+1972,12,North Carolina
+1972,13,UCLA
+1972,14,Notre Dame
+1972,15,Colorado
+1972,16,Georgia
+1972,17,North Carolina State
+1972,18,Florida
+1972,19,Arizona State
+1972,20,Louisville
+1972,21,Washington State
+1972,22,Washington
+1972,23,Georgia Tech
+1972,24,Michigan State
+1972,25,San Diego State
+1973,1,Notre Dame
+1973,2,Ohio State
+1973,3,Alabama
+1973,4,Michigan
+1973,5,Oklahoma
+1973,6,Penn State
+1973,7,Southern Cal
+1973,8,Nebraska
+1973,9,UCLA
+1973,10,Texas
+1973,11,Texas Tech
+1973,12,Arizona State
+1973,12,Houston
+1973,14,Louisiana State
+1973,15,Miami-Ohio
+1973,16,North Carolina State
+1973,17,Kansas
+1973,18,Missouri
+1973,19,Tennessee
+1973,20,Georgia
+1973,21,Maryland
+1973,22,Tulane
+1973,23,Auburn
+1973,24,Mississippi
+1973,25,Florida
+1973,25,San Diego State
+1974,1,Oklahoma
+1974,2,Southern Cal
+1974,3,Ohio State
+1974,4,Michigan
+1974,5,Alabama
+1974,6,Notre Dame
+1974,7,Auburn
+1974,8,Michigan State
+1974,9,Wisconsin
+1974,10,Nebraska
+1974,11,Penn State
+1974,12,Miami-Ohio
+1974,13,Florida
+1974,14,Maryland
+1974,15,North Carolina State
+1974,16,Baylor
+1974,17,Texas
+1974,18,Texas A&M
+1974,19,Mississippi State
+1974,20,Missouri
+1974,21,Arkansas
+1974,22,Tennessee
+1974,23,Oklahoma State
+1974,24,Texas Tech
+1974,25,Vanderbilt
+1975,1,Oklahoma
+1975,2,Arizona State
+1975,3,Nebraska
+1975,4,Alabama
+1975,5,Ohio State
+1975,6,UCLA
+1975,7,Texas
+1975,8,Arkansas
+1975,9,Colorado
+1975,10,Michigan
+1975,11,Penn State
+1975,12,California
+1975,13,Washington
+1975,14,Stanford
+1975,15,Southern Cal
+1975,16,Texas A&M
+1975,17,Missouri
+1975,18,Oklahoma State
+1975,19,West Virginia
+1975,20,Pittsburgh
+1975,21,Kansas
+1975,22,San Jose State
+1975,23,Miami-Ohio
+1975,24,Maryland
+1975,25,Arizona
+1976,1,Pittsburgh
+1976,2,Southern Cal
+1976,3,Michigan
+1976,4,Houston
+1976,5,Texas A&M
+1976,6,Maryland
+1976,7,Georgia
+1976,8,Texas Tech
+1976,9,Ohio State
+1976,10,Colorado
+1976,11,Oklahoma
+1976,12,Nebraska
+1976,13,Oklahoma State
+1976,14,Alabama
+1976,15,Notre Dame
+1976,16,UCLA
+1976,17,Iowa State
+1976,18,Missouri
+1976,19,Kansas
+1976,20,Kentucky
+1976,21,Mississippi State
+1976,22,Florida
+1976,23,Louisiana State
+1976,24,Rutgers
+1976,25,North Carolina
+1977,1,Notre Dame
+1977,2,Texas
+1977,3,Alabama
+1977,4,Arkansas
+1977,5,Kentucky
+1977,6,Penn State
+1977,7,Oklahoma
+1977,8,Pittsburgh
+1977,9,Michigan
+1977,10,Ohio State
+1977,11,Nebraska
+1977,12,Washington
+1977,13,Southern Cal
+1977,14,Texas A&M
+1977,15,Stanford
+1977,16,San Diego State
+1977,17,Florida State
+1977,18,Houston
+1977,19,UCLA
+1977,20,Washington State
+1977,21,Texas Tech
+1977,22,North Carolina
+1977,23,California
+1977,24,Clemson
+1977,25,North Carolina State
+1978,1,Southern Cal
+1978,2,Alabama
+1978,3,Oklahoma
+1978,4,Penn State
+1978,5,Michigan
+1978,6,Notre Dame
+1978,7,Clemson
+1978,8,Nebraska
+1978,9,Houston
+1978,10,Texas
+1978,11,Arkansas
+1978,12,Michigan State
+1978,13,Purdue
+1978,14,Missouri
+1978,15,UCLA
+1978,16,Washington
+1978,17,Stanford
+1978,18,Maryland
+1978,19,North Carolina State
+1978,20,Arizona State
+1978,21,Texas Tech
+1978,22,Georgia
+1978,23,Texas A&M
+1978,24,Pittsburgh
+1978,25,Florida State
+1979,1,Alabama
+1979,2,Southern Cal
+1979,3,Oklahoma
+1979,4,Ohio State
+1979,5,Houston
+1979,6,Arkansas
+1979,7,Nebraska
+1979,8,Pittsburgh
+1979,9,Florida State
+1979,10,Texas
+1979,11,Purdue
+1979,12,Washington
+1979,13,Baylor
+1979,14,Brigham Young
+1979,15,Texas A&M
+1979,16,Penn State
+1979,17,North Carolina
+1979,18,Temple
+1979,19,Rutgers
+1979,20,Tennessee
+1979,21,Auburn
+1979,22,Notre Dame
+1979,23,Michigan
+1979,24,Indiana
+1979,25,Missouri
+1980,1,Georgia
+1980,2,Oklahoma
+1980,3,Florida State
+1980,4,Nebraska
+1980,5,Pittsburgh
+1980,6,Penn State
+1980,7,Notre Dame
+1980,8,Michigan
+1980,9,Alabama
+1980,10,Southern Cal
+1980,11,UCLA
+1980,12,Miami-Florida
+1980,13,North Carolina
+1980,14,Ohio State
+1980,15,Brigham Young
+1980,16,Baylor
+1980,17,Washington
+1980,18,Purdue
+1980,19,Mississippi State
+1980,20,Florida
+1980,21,Arizona State
+1980,22,South Carolina
+1980,23,Oregon
+1980,24,Southern Methodist
+1980,25,Stanford
+1981,1,Clemson
+1981,2,Texas
+1981,3,Penn State
+1981,4,Pittsburgh
+1981,5,Southern Methodist
+1981,6,Georgia
+1981,7,Alabama
+1981,8,Miami-Florida
+1981,9,Nebraska
+1981,10,Washington
+1981,11,Southern Cal
+1981,12,North Carolina
+1981,13,Iowa
+1981,14,Michigan
+1981,15,UCLA
+1981,16,Arizona State
+1981,17,Washington State
+1981,18,Brigham Young
+1981,19,Oklahoma
+1981,20,Ohio State
+1981,21,West Virginia
+1981,22,Missouri
+1981,23,Southern Miss
+1981,24,Mississippi State
+1981,25,Houston
+1982,1,Penn State
+1982,2,Nebraska
+1982,3,Georgia
+1982,4,Southern Methodist
+1982,5,UCLA
+1982,6,Washington
+1982,7,Arizona State
+1982,8,Clemson
+1982,9,Pittsburgh
+1982,10,Southern Cal
+1982,11,Auburn
+1982,12,Arkansas
+1982,13,Florida
+1982,14,Louisiana State
+1982,15,Florida State
+1982,16,West Virginia
+1982,17,Maryland
+1982,18,Oklahoma
+1982,19,Texas
+1982,20,North Carolina
+1982,21,Arizona
+1982,22,Notre Dame
+1982,23,Michigan
+1982,24,Alabama
+1982,25,Ohio State
+1983,1,Miami-Florida
+1983,2,Nebraska
+1983,3,Auburn
+1983,4,Georgia
+1983,5,Texas
+1983,6,Florida
+1983,7,Clemson
+1983,8,Brigham Young
+1983,9,Michigan
+1983,10,Illinois
+1983,11,Iowa
+1983,12,Ohio State
+1983,13,West Virginia
+1983,14,UCLA
+1983,15,Pittsburgh
+1983,16,Penn State
+1983,17,Boston College
+1983,18,Tennessee
+1983,19,Alabama
+1983,20,Maryland
+1983,21,Southern Methodist
+1983,22,Air Force
+1983,23,Florida State
+1983,24,East Carolina
+1983,25,Notre Dame
+1984,1,Washington
+1984,1,Florida
+1984,3,Brigham Young
+1984,4,Oklahoma
+1984,5,Nebraska
+1984,6,Boston College
+1984,7,Oklahoma State
+1984,8,South Carolina
+1984,9,Louisiana State
+1984,10,Southern Cal
+1984,11,UCLA
+1984,12,Southern Methodist
+1984,13,Maryland
+1984,14,Miami-Florida
+1984,15,Notre Dame
+1984,16,Auburn
+1984,17,Ohio State
+1984,18,Florida State
+1984,19,Georgia
+1984,20,Kentucky
+1984,21,Tennessee
+1984,22,Clemson
+1984,23,Virginia
+1984,24,Georgia Tech
+1984,25,Rutgers
+1985,1,Oklahoma
+1985,2,Penn State
+1985,3,Michigan
+1985,4,Florida
+1985,5,Tennessee
+1985,6,Miami-Florida
+1985,7,Alabama
+1985,8,Texas A&M
+1985,9,Auburn
+1985,10,UCLA
+1985,11,Iowa
+1985,12,Florida State
+1985,13,Nebraska
+1985,14,Arkansas
+1985,15,Ohio State
+1985,16,Brigham Young
+1985,17,Air Force
+1985,18,Maryland
+1985,19,Georgia Tech
+1985,20,Georgia
+1985,21,Texas
+1985,22,Baylor
+1985,23,Louisiana State
+1985,24,Fresno State
+1985,25,Oklahoma State
+1986,1,Penn State
+1986,2,Miami-Florida
+1986,3,Oklahoma
+1986,4,Arizona State
+1986,5,Nebraska
+1986,6,Auburn
+1986,7,Alabama
+1986,8,Michigan
+1986,9,Louisiana State
+1986,10,UCLA
+1986,11,Washington
+1986,12,Ohio State
+1986,13,Arizona
+1986,14,Texas A&M
+1986,15,Southern Cal
+1986,16,Baylor
+1986,17,Arkansas
+1986,18,Stanford
+1986,19,Florida
+1986,20,Iowa
+1986,21,Clemson
+1986,22,Georgia
+1986,23,Boston College
+1986,24,Florida State
+1986,25,Mississippi
+1987,1,Miami-Florida
+1987,2,Florida State
+1987,3,Oklahoma
+1987,4,Nebraska
+1987,5,Syracuse
+1987,6,Auburn
+1987,7,Louisiana State
+1987,8,Michigan State
+1987,9,UCLA
+1987,10,Texas A&M
+1987,11,Georgia
+1987,12,South Carolina
+1987,13,Oklahoma State
+1987,14,Clemson
+1987,15,Notre Dame
+1987,16,Southern Cal
+1987,17,Florida
+1987,18,Tennessee
+1987,19,Iowa
+1987,20,Michigan
+1987,21,Alabama
+1987,22,Indiana
+1987,23,Ohio State
+1987,24,Penn State
+1987,25,Washington
+1987,25,Wyoming
+1988,1,Notre Dame
+1988,2,Miami-Florida
+1988,3,Florida State
+1988,4,Michigan
+1988,5,West Virginia
+1988,6,Southern Cal
+1988,7,UCLA
+1988,8,Nebraska
+1988,9,Auburn
+1988,10,Clemson
+1988,11,Oklahoma
+1988,12,Oklahoma State
+1988,13,Arkansas
+1988,14,Syracuse
+1988,15,Arizona
+1988,16,Washington State
+1988,17,Louisiana State
+1988,18,Alabama
+1988,19,Texas A&M
+1988,20,Houston
+1988,21,Wyoming
+1988,22,Washington
+1988,23,Georgia
+1988,24,Southern Miss
+1988,25,Michigan State
+1989,1,Miami-Florida
+1989,2,Notre Dame
+1989,3,Florida State
+1989,4,Colorado
+1989,5,Auburn
+1989,6,Alabama
+1989,7,Tennessee
+1989,8,Michigan
+1989,9,Illinois
+1989,10,Southern Cal
+1989,11,Nebraska
+1989,12,Clemson
+1989,13,Arkansas
+1989,14,Houston
+1989,15,Michigan State
+1989,16,Virginia
+1989,17,Penn State
+1989,18,Pittsburgh
+1989,19,Texas Tech
+1989,20,Texas A&M
+1989,21,Duke
+1989,22,West Virginia
+1989,23,Washington
+1989,24,Ohio State
+1989,25,Arizona
+1990,1,Colorado
+1990,2,Georgia Tech
+1990,3,Miami-Florida
+1990,4,Florida State
+1990,5,Texas
+1990,6,Washington
+1990,7,Notre Dame
+1990,8,Penn State
+1990,9,Tennessee
+1990,10,Florida
+1990,11,Clemson
+1990,12,Houston
+1990,13,Iowa
+1990,14,Michigan
+1990,15,Illinois
+1990,16,Michigan State
+1990,17,Oklahoma
+1990,18,Auburn
+1990,19,Southern Cal
+1990,20,Virginia
+1990,21,Louisville
+1990,22,Nebraska
+1990,23,Alabama
+1990,24,San Jose State
+1990,25,Mississippi
+1991,1,Washington
+1991,2,Miami-Florida
+1991,3,Florida State
+1991,4,Penn State
+1991,4,Michigan
+1991,6,Notre Dame
+1991,7,Florida
+1991,8,Alabama
+1991,9,Tennessee
+1991,10,California
+1991,11,East Carolina
+1991,12,Syracuse
+1991,13,Nebraska
+1991,14,Texas A&M
+1991,15,Georgia
+1991,16,Clemson
+1991,17,Stanford
+1991,18,Colorado
+1991,19,Oklahoma
+1991,20,Iowa
+1991,20,UCLA
+1991,22,Brigham Young
+1991,23,Tulsa
+1991,24,North Carolina State
+1991,25,Georgia Tech
+1992,1,Alabama
+1992,2,Florida State
+1992,3,Miami-Florida
+1992,4,Notre Dame
+1992,5,Michigan
+1992,6,Syracuse
+1992,6,Texas A&M
+1992,8,Stanford
+1992,9,Tennessee
+1992,10,Florida
+1992,11,Georgia
+1992,12,Washington
+1992,13,Nebraska
+1992,14,Colorado
+1992,15,Ohio State
+1992,16,Washington State
+1992,17,Mississippi
+1992,18,North Carolina State
+1992,19,North Carolina
+1992,20,Hawaii
+1992,21,Boston College
+1992,22,Kansas
+1992,23,Mississippi State
+1992,24,Brigham Young
+1992,25,Fresno State
+1993,1,Florida State
+1993,2,Notre Dame
+1993,3,Nebraska
+1993,4,Auburn
+1993,5,Florida
+1993,6,West Virginia
+1993,7,Wisconsin
+1993,8,Ohio State
+1993,9,Texas A&M
+1993,10,Michigan
+1993,11,Penn State
+1993,12,Tennessee
+1993,13,UCLA
+1993,14,Arizona
+1993,15,Miami-Florida
+1993,16,Boston College
+1993,17,Alabama
+1993,18,Colorado
+1993,19,Oklahoma
+1993,20,Kansas State
+1993,21,Virginia Tech
+1993,22,North Carolina
+1993,23,Southern Cal
+1993,24,Louisville
+1993,25,Washington
+1994,1,Nebraska
+1994,2,Penn State
+1994,3,Colorado
+1994,4,Miami-Florida
+1994,5,Florida State
+1994,6,Florida
+1994,7,Alabama
+1994,8,Auburn
+1994,9,Texas A&M
+1994,10,Utah
+1994,11,Oregon
+1994,12,Southern Cal
+1994,13,Ohio State
+1994,14,Michigan
+1994,15,Colorado State
+1994,16,Arizona
+1994,17,Washington State
+1994,18,Washington
+1994,19,Virginia
+1994,20,Tennessee
+1994,21,North Carolina State
+1994,22,Mississippi State
+1994,23,Brigham Young
+1994,24,Kansas State
+1994,25,Virginia Tech
+1995,1,Nebraska
+1995,2,Florida
+1995,3,Tennessee
+1995,4,Florida State
+1995,5,Colorado
+1995,6,Ohio State
+1995,7,Kansas State
+1995,8,Kansas
+1995,9,Notre Dame
+1995,10,Northwestern
+1995,11,Southern Cal
+1995,12,Penn State
+1995,13,Virginia Tech
+1995,14,Texas
+1995,15,Texas Tech
+1995,16,Texas A&M
+1995,17,Michigan
+1995,18,Virginia
+1995,19,Iowa
+1995,20,Washington
+1995,21,Oregon
+1995,22,UCLA
+1995,23,Miami-Florida
+1995,24,Toledo
+1995,25,Miami-Ohio
+1996,1,Florida
+1996,2,Ohio State
+1996,2,Florida State
+1996,4,Arizona State
+1996,5,Nebraska
+1996,6,Penn State
+1996,7,Colorado
+1996,8,Tennessee
+1996,9,North Carolina
+1996,10,Alabama
+1996,11,Louisiana State
+1996,12,Virginia Tech
+1996,13,Washington
+1996,14,Brigham Young
+1996,15,Miami-Florida
+1996,16,Syracuse
+1996,17,Kansas State
+1996,18,Michigan
+1996,19,Northwestern
+1996,20,Iowa
+1996,21,Notre Dame
+1996,22,Auburn
+1996,23,Army
+1996,24,West Virginia
+1996,25,East Carolina
+1997,1,Nebraska
+1997,2,Michigan
+1997,3,Florida State
+1997,4,Florida
+1997,5,Tennessee
+1997,6,UCLA
+1997,7,North Carolina
+1997,8,Kansas State
+1997,9,Washington State
+1997,10,Georgia
+1997,11,Auburn
+1997,12,Washington
+1997,13,Ohio State
+1997,14,Louisiana State
+1997,15,Arizona State
+1997,16,Penn State
+1997,17,Mississippi
+1997,18,Southern Cal
+1997,19,Oregon
+1997,20,Colorado State
+1997,21,Arizona
+1997,22,Southern Miss
+1997,23,Texas A&M
+1997,24,Missouri
+1997,25,Michigan State
+1998,1,Tennessee
+1998,2,Ohio State
+1998,3,Florida State
+1998,4,Florida
+1998,5,Wisconsin
+1998,6,UCLA
+1998,7,Arizona
+1998,8,Tulane
+1998,9,Georgia Tech
+1998,10,Texas A&M
+1998,11,Kansas State
+1998,12,Michigan
+1998,13,Texas
+1998,14,Georgia
+1998,15,Penn State
+1998,16,Virginia
+1998,17,Nebraska
+1998,18,Missouri
+1998,19,Syracuse
+1998,20,Miami-Florida
+1998,21,Virginia Tech
+1998,22,Arkansas
+1998,23,West Virginia
+1998,24,Air Force
+1998,25,Notre Dame
+1999,1,Florida State
+1999,2,Virginia Tech
+1999,3,Nebraska
+1999,4,Wisconsin
+1999,5,Michigan State
+1999,6,Michigan
+1999,7,Kansas State
+1999,8,Alabama
+1999,9,Florida
+1999,10,Tennessee
+1999,11,Penn State
+1999,12,Marshall
+1999,13,Mississippi State
+1999,14,Miami-Florida
+1999,15,Georgia
+1999,16,Mississippi
+1999,17,Arkansas
+1999,18,Purdue
+1999,19,Ohio State
+1999,20,Minnesota
+1999,21,Illinois
+1999,22,Oregon
+1999,23,Georgia Tech
+1999,24,Texas
+1999,25,Texas A&M
+2000,1,Oklahoma
+2000,2,Miami-Florida
+2000,3,Florida State
+2000,4,Washington
+2000,5,Oregon State
+2000,6,Florida
+2000,7,Virginia Tech
+2000,8,Oregon
+2000,9,Kansas State
+2000,10,Nebraska
+2000,11,Texas
+2000,12,Notre Dame
+2000,13,Purdue
+2000,14,Michigan
+2000,15,Auburn
+2000,16,Louisiana State
+2000,17,Georgia Tech
+2000,18,Clemson
+2000,19,Georgia
+2000,20,Tennessee
+2000,21,South Carolina
+2000,22,Mississippi State
+2000,23,Texas A&M
+2000,24,Ohio State
+2000,25,Wisconsin
+2001,1,Miami-Florida
+2001,2,Florida
+2001,3,Tennessee
+2001,4,Oregon
+2001,5,Texas
+2001,6,Louisiana State
+2001,7,Colorado
+2001,8,Nebraska
+2001,9,Oklahoma
+2001,10,Washington State
+2001,11,Maryland
+2001,12,Syracuse
+2001,13,Florida State
+2001,14,South Carolina
+2001,15,Stanford
+2001,16,Virginia Tech
+2001,17,Boston College
+2001,18,Georgia
+2001,19,Georgia Tech
+2001,20,Washington
+2001,21,UCLA
+2001,22,Illinois
+2001,23,Michigan
+2001,24,North Carolina
+2001,25,Arkansas
+2002,1,Ohio State
+2002,2,Miami-Florida
+2002,3,Georgia
+2002,4,Southern Cal
+2002,5,Oklahoma
+2002,6,Texas
+2002,7,Kansas State
+2002,8,Iowa
+2002,9,Michigan
+2002,10,Washington State
+2002,11,Alabama
+2002,12,Auburn
+2002,13,Penn State
+2002,14,Notre Dame
+2002,15,North Carolina State
+2002,16,Florida State
+2002,17,Maryland
+2002,18,Boise State
+2002,19,Colorado
+2002,20,Virginia
+2002,21,Wisconsin
+2002,22,West Virginia
+2002,23,Pittsburgh
+2002,24,Virginia Tech
+2002,25,Boston College
+2003,1,Southern Cal
+2003,1,Louisiana State
+2003,3,Oklahoma
+2003,4,Michigan
+2003,5,Ohio State
+2003,6,Georgia
+2003,7,Iowa
+2003,8,Miami-Ohio
+2003,9,Miami-Florida
+2003,10,Florida State
+2003,11,Purdue
+2003,12,Bowling Green
+2003,13,Florida
+2003,14,Tennessee
+2003,15,Washington State
+2003,16,Texas
+2003,17,Mississippi
+2003,18,Kansas State
+2003,19,Oklahoma State
+2003,20,Auburn
+2003,21,Arkansas
+2003,22,Nebraska
+2003,23,Boise State
+2003,24,Clemson
+2003,25,Maryland
+2004,1,Southern Cal
+2004,2,Auburn
+2004,3,Oklahoma
+2004,4,Utah
+2004,5,Texas
+2004,6,Louisville
+2004,7,Georgia
+2004,8,Iowa
+2004,9,California
+2004,10,Virginia Tech
+2004,11,Miami-Florida
+2004,12,Boise State
+2004,13,Louisiana State
+2004,14,Arizona State
+2004,15,Tennessee
+2004,16,Michigan
+2004,17,Wisconsin
+2004,18,Texas Tech
+2004,19,Purdue
+2004,20,Ohio State
+2004,21,Florida
+2004,22,Texas A&M
+2004,23,Florida State
+2004,24,Oregon State
+2004,25,Oklahoma State
+2005,1,Texas
+2005,2,Southern Cal
+2005,3,Penn State
+2005,4,Ohio State
+2005,5,West Virginia
+2005,6,Louisiana State
+2005,7,Virginia Tech
+2005,8,Alabama
+2005,9,Georgia
+2005,10,Florida
+2005,11,Auburn
+2005,12,Notre Dame
+2005,13,Wisconsin
+2005,14,Texas Christian
+2005,15,UCLA
+2005,16,Miami-Florida
+2005,17,Texas Tech
+2005,18,Oklahoma
+2005,19,Oregon
+2005,20,Florida State
+2005,21,Boston College
+2005,22,Louisville
+2005,23,Clemson
+2005,24,Michigan
+2005,25,Nebraska
+2006,1,Florida
+2006,2,Ohio State
+2006,3,Louisiana State
+2006,4,Southern Cal
+2006,5,Michigan
+2006,6,Boise State
+2006,7,Louisville
+2006,8,Wisconsin
+2006,9,Arkansas
+2006,10,Auburn
+2006,11,West Virginia
+2006,12,Rutgers
+2006,13,Notre Dame
+2006,14,Penn State
+2006,15,Tennessee
+2006,16,California
+2006,17,Georgia
+2006,18,South Carolina
+2006,19,Kentucky
+2006,19,Brigham Young
+2006,21,Oklahoma
+2006,22,Texas
+2006,23,Virginia Tech
+2006,24,Wake Forest
+2006,25,Boston College
+2007,1,Louisiana State
+2007,2,Georgia
+2007,3,Southern Cal
+2007,4,Ohio State
+2007,5,West Virginia
+2007,6,Oklahoma
+2007,7,Missouri
+2007,8,Kansas
+2007,9,Virginia Tech
+2007,10,Boston College
+2007,11,Auburn
+2007,12,Florida
+2007,13,Tennessee
+2007,14,Texas
+2007,15,Arizona State
+2007,16,Cincinnati
+2007,17,Hawaii
+2007,18,Clemson
+2007,19,Oregon State
+2007,20,Oregon
+2007,21,Michigan
+2007,22,Illinois
+2007,23,Texas Tech
+2007,24,Wisconsin
+2007,25,Penn State
+2008,1,Florida
+2008,2,Utah
+2008,3,Southern Cal
+2008,4,Texas
+2008,5,Oklahoma
+2008,6,Alabama
+2008,7,Texas Christian
+2008,8,Penn State
+2008,9,Ohio State
+2008,10,Boise State
+2008,11,Texas Tech
+2008,12,Oregon
+2008,13,Georgia
+2008,14,Mississippi
+2008,15,Oklahoma State
+2008,16,Oregon State
+2008,17,Missouri
+2008,18,Louisiana State
+2008,19,Georgia Tech
+2008,20,Florida State
+2008,21,Virginia Tech
+2008,22,Cincinnati
+2008,23,California
+2008,24,Michigan State
+2008,25,Nebraska
+2009,1,Alabama
+2009,2,Texas
+2009,3,Florida
+2009,4,Boise State
+2009,5,Texas Christian
+2009,6,Ohio State
+2009,7,Iowa
+2009,8,Cincinnati
+2009,9,Penn State
+2009,10,Oregon
+2009,11,Brigham Young
+2009,12,Georgia Tech
+2009,13,Virginia Tech
+2009,14,Nebraska
+2009,15,Pittsburgh
+2009,16,Wisconsin
+2009,17,Louisiana State
+2009,18,Utah
+2009,19,Miami-Florida
+2009,20,Oklahoma
+2009,21,Mississippi
+2009,22,Oklahoma State
+2009,23,Texas Tech
+2009,24,Arizona
+2009,25,Southern Cal
+2010,1,Auburn
+2010,2,Texas Christian
+2010,3,Oregon
+2010,4,Stanford
+2010,5,Wisconsin
+2010,6,Ohio State
+2010,7,Boise State
+2010,8,Arkansas
+2010,9,Louisiana State
+2010,10,Alabama
+2010,11,Oklahoma
+2010,12,Nevada
+2010,13,Oklahoma State
+2010,14,Michigan State
+2010,15,Mississippi State
+2010,16,Virginia Tech
+2010,17,Florida State
+2010,18,Texas A&M
+2010,19,South Carolina
+2010,20,Missouri
+2010,21,Nebraska
+2010,22,North Carolina State
+2010,23,Utah
+2010,24,Iowa
+2010,25,Florida
+2011,1,Alabama
+2011,2,Louisiana State
+2011,3,Oklahoma State
+2011,4,Oregon
+2011,5,Arkansas
+2011,6,Stanford
+2011,7,Southern Cal
+2011,8,Boise State
+2011,9,South Carolina
+2011,10,Wisconsin
+2011,11,Michigan State
+2011,12,Michigan
+2011,13,Baylor
+2011,14,Texas Christian
+2011,15,Kansas State
+2011,16,Oklahoma
+2011,17,Georgia
+2011,18,Auburn
+2011,19,Houston
+2011,20,Nebraska
+2011,21,Missouri
+2011,22,Texas
+2011,23,Texas A&M
+2011,24,West Virginia
+2011,25,Southern Miss
+2012,1,Alabama
+2012,2,Oregon
+2012,3,Notre Dame
+2012,4,Ohio State
+2012,5,Georgia
+2012,5,Texas A&M
+2012,7,Stanford
+2012,8,Florida
+2012,9,South Carolina
+2012,10,Louisiana State
+2012,11,Clemson
+2012,12,Florida State
+2012,13,Kansas State
+2012,14,Oklahoma
+2012,15,Louisville
+2012,16,Texas
+2012,17,Oregon State
+2012,18,Michigan
+2012,19,Baylor
+2012,20,UCLA
+2012,21,Nebraska
+2012,22,Northwestern
+2012,23,Vanderbilt
+2012,24,Penn State
+2012,25,Wisconsin
+2013,1,Florida State
+2013,2,Auburn
+2013,3,Michigan State
+2013,4,Missouri
+2013,5,South Carolina
+2013,6,Alabama
+2013,7,Oklahoma
+2013,8,Clemson
+2013,9,Central Florida
+2013,10,Stanford
+2013,11,Oregon
+2013,12,Ohio State
+2013,13,Baylor
+2013,14,Louisiana State
+2013,15,Louisville
+2013,16,UCLA
+2013,17,Oklahoma State
+2013,18,Texas A&M
+2013,19,Notre Dame
+2013,20,Arizona State
+2013,21,Washington
+2013,22,Southern Cal
+2013,23,Mississippi
+2013,24,Wisconsin
+2013,25,Vanderbilt
+2014,1,Ohio State
+2014,2,Oregon
+2014,3,Texas Christian
+2014,4,Alabama
+2014,5,Michigan State
+2014,5,Florida State
+2014,7,Baylor
+2014,8,Georgia Tech
+2014,9,Georgia
+2014,10,UCLA
+2014,11,Mississippi State
+2014,12,Clemson
+2014,13,Wisconsin
+2014,14,Auburn
+2014,15,Mississippi
+2014,16,Boise State
+2014,17,Arizona
+2014,18,Arizona State
+2014,19,Utah
+2014,20,Southern Cal
+2014,21,Stanford
+2014,22,Missouri
+2014,23,Kansas State
+2014,24,Louisville
+2014,25,Notre Dame
+2015,1,Alabama
+2015,2,Clemson
+2015,3,Michigan State
+2015,4,Ohio State
+2015,5,Oklahoma
+2015,6,Stanford
+2015,7,Iowa
+2015,8,Notre Dame
+2015,9,Michigan
+2015,10,Texas Christian
+2015,11,Baylor
+2015,12,Houston
+2015,13,Florida State
+2015,14,Mississippi
+2015,15,Oklahoma State
+2015,16,Louisiana State
+2015,17,Oregon
+2015,18,Florida
+2015,19,Tennessee
+2015,20,Northwestern
+2015,21,Wisconsin
+2015,22,Navy
+2015,23,Southern Cal
+2015,24,Utah
+2015,25,Georgia
+2016,1,Clemson
+2016,2,Alabama
+2016,3,Washington
+2016,4,Southern Cal
+2016,5,Ohio State
+2016,6,Oklahoma
+2016,7,Florida State
+2016,8,Michigan
+2016,9,Penn State
+2016,10,Wisconsin
+2016,11,Oklahoma State
+2016,12,Colorado
+2016,13,Stanford
+2016,14,Florida
+2016,15,Louisiana State
+2016,16,Western Michigan
+2016,17,West Virginia
+2016,18,Tennessee
+2016,19,Virginia Tech
+2016,20,Miami (Florida)
+2016,21,Kansas State
+2016,22,Pittsburgh
+2016,23,North Carolina
+2016,24,Georgia Tech
+2016,25,South Florida
+2017,1,Alabama
+2017,2,Georgia
+2017,3,Oklahoma
+2017,4,Clemson
+2017,5,Ohio State
+2017,6,Wisconsin
+2017,7,Central Florida
+2017,8,Auburn
+2017,9,Penn State
+2017,10,Texas Christian
+2017,11,Miami (Florida)
+2017,12,Notre Dame
+2017,13,Michigan State
+2017,14,Southern Cal
+2017,15,Oklahoma State
+2017,16,Northwestern
+2017,17,Stanford
+2017,18,Washington
+2017,19,Mississippi State
+2017,20,Louisiana State
+2017,21,Iowa
+2017,22,Washington State
+2017,23,Boise State
+2017,24,Virginia Tech
+2017,25,South Carolina
+2018,1,Clemson
+2018,2,Alabama
+2018,3,Notre Dame
+2018,4,Oklahoma
+2018,5,Ohio State
+2018,6,Louisiana State
+2018,7,Georgia
+2018,8,Florida
+2018,9,Texas
+2018,10,Central Florida
+2018,11,Michigan
+2018,12,Texas A&M
+2018,13,Kentucky
+2018,14,Mississippi State
+2018,15,Auburn
+2018,16,Washington
+2018,17,Washington State
+2018,18,Syracuse
+2018,19,Penn State
+2018,20,Fresno State
+2018,21,Army
+2018,22,West Virginia
+2018,23,Northwestern
+2018,24,Boise State
+2018,25,Iowa
+2019,1,Louisiana State
+2019,2,Clemson
+2019,3,Ohio State
+2019,4,Georgia
+2019,5,Florida
+2019,6,Alabama
+2019,7,Penn State
+2019,8,Auburn
+2019,9,Oregon
+2019,10,Minnesota
+2019,11,Wisconsin
+2019,12,Michigan
+2019,13,Notre Dame
+2019,14,Iowa
+2019,15,Oklahoma
+2019,16,Baylor
+2019,17,Memphis
+2019,18,Navy
+2019,19,Appalachian State
+2019,20,Texas
+2019,21,Utah
+2019,22,Cincinnati
+2019,23,Southern Cal
+2019,24,Washington
+2019,25,Boise State
+2020,1,Alabama
+2020,2,Ohio State
+2020,3,Clemson
+2020,4,Notre Dame
+2020,5,Texas A&M
+2020,6,Oklahoma
+2020,7,Iowa State
+2020,8,Florida
+2020,9,Georgia
+2020,10,Cincinnati
+2020,11,Coastal Carolina
+2020,12,Brigham Young
+2020,13,Louisiana
+2020,14,Northwestern
+2020,15,Liberty
+2020,16,Iowa
+2020,17,Texas
+2020,18,Oklahoma State
+2020,19,Indiana
+2020,20,Miami (Florida)
+2020,21,North Carolina
+2020,22,Southern Cal
+2020,23,Ball State
+2020,24,San Jose State
+2020,25,Buffalo
+2021,1,Georgia
+2021,2,Alabama
+2021,3,Michigan
+2021,4,Cincinnati
+2021,5,Ohio State
+2021,6,Baylor
+2021,7,Oklahoma State
+2021,8,Notre Dame
+2021,9,Michigan State
+2021,10,Oklahoma
+2021,11,Mississippi
+2021,12,Pittsburgh
+2021,13,Clemson
+2021,14,Wake Forest
+2021,15,Brigham Young
+2021,16,Utah
+2021,17,Arkansas
+2021,18,Oregon
+2021,19,Purdue
+2021,20,San Diego State
+2021,21,Utah State
+2021,22,Wisconsin
+2021,23,Tennessee
+2021,24,Kentucky
+2021,25,Iowa
+2022,1,Georgia
+2022,2,Texas Christian
+2022,3,Michigan
+2022,4,Ohio State
+2022,5,Tennessee
+2022,6,Alabama
+2022,7,Penn State
+2022,8,Washington
+2022,9,Tulane
+2022,10,Utah
+2022,11,Southern Cal
+2022,12,Kansas State
+2022,13,Oregon State
+2022,14,Oregon
+2022,15,Louisiana State
+2022,16,Notre Dame
+2022,17,Clemson
+2022,18,Florida State
+2022,19,UCLA
+2022,20,Mississippi State
+2022,21,South Carolina
+2022,22,Texas
+2022,23,Troy
+2022,24,Pittsburgh
+2022,25,Fresno State
+2023,1,Michigan
+2023,2,Washington
+2023,3,Texas
+2023,4,Alabama
+2023,5,Georgia
+2023,6,Oregon
+2023,6,Florida State
+2023,8,Missouri
+2023,9,Ohio State
+2023,10,Mississippi
+2023,11,Louisiana State
+2023,12,Penn State
+2023,13,Arizona
+2023,14,Oklahoma
+2023,15,Notre Dame
+2023,16,Oklahoma State
+2023,17,Kansas State
+2023,18,Tennessee
+2023,19,Southern Cal
+2023,20,Louisville
+2023,21,North Carolina State
+2023,22,Clemson
+2023,23,Kansas
+2023,24,Liberty
+2023,25,Duke
+2024,1,Ohio State
+2024,2,Oregon
+2024,3,Notre Dame
+2024,4,Penn State
+2024,5,Georgia
+2024,6,Texas
+2024,7,Boise State
+2024,8,Tennessee
+2024,9,Indiana
+2024,10,Arizona State
+2024,11,Brigham Young
+2024,12,Mississippi
+2024,13,Illinois
+2024,14,Michigan
+2024,15,Alabama
+2024,16,South Carolina
+2024,17,Clemson
+2024,18,Southern Methodist
+2024,19,Louisville
+2024,20,Iowa State
+2024,21,Miami (Florida)
+2024,22,Florida
+2024,23,Louisiana State
+2024,24,Syracuse
+2024,25,UNLV
+2025,1,Indiana
+2025,2,Miami (Florida)
+2025,3,Ohio State
+2025,4,Mississippi
+2025,5,Oregon
+2025,6,Georgia
+2025,7,Texas Tech
+2025,8,Texas
+2025,9,Texas A&M
+2025,10,Notre Dame
+2025,11,Alabama
+2025,12,Oklahoma
+2025,13,Brigham Young
+2025,14,Utah
+2025,15,Vanderbilt
+2025,16,Iowa
+2025,17,Tulane
+2025,18,Southern Cal
+2025,19,Michigan
+2025,20,North Texas
+2025,21,Navy
+2025,22,Washington
+2025,23,Illinois
+2025,24,Texas Christian
+2025,25,Houston

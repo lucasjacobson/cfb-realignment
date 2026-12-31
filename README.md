@@ -22,4 +22,10 @@ In the repository, go to **Settings → Pages**, choose **Deploy from a branch**
 
     python scripts/build_teams.py 2026
 
+## Importance score
+
+`data/importance.csv` rates every team from 0 to 100 on how much it matters to conference realignment. It isn't shown on the site yet. See [data/README.md](data/README.md) for the formula, the sources and how to rebuild it.
+
+## Credits
+
 Logos load from ESPN's servers and are trademarks of their schools. This project is not affiliated with ESPN, the NCAA, or any school or conference.

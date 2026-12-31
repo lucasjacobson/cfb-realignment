@@ -1,0 +1,53 @@
+# Importance score data
+
+`importance.csv` has a 0–100 importance score for each FBS team, with the 0–100 value of every part. The formula and weights are in `scripts/importance/score.py`.
+
+| Part | Weight | Measured by |
+|---|---|---|
+| Football program value | 20% | The Athletic's 2026 estimates |
+| Athletic department value | 10% | CNBC's 2025 estimates |
+| Polls | 15% | TipTop25 season-ending top 25s, 1901–2025 |
+| Fans | 10% | Modeled, see below |
+| Attendance | 10% | Average home crowd since 2002, excluding 2020 |
+| TV | 5% | Networks a team's games were on since 2016, credit shared with the opponent |
+| Strength | 10% | Sagarin ratings since 1998 (7%) and a rating from game scores since 2002 (3%) |
+| NFL draft | 10% | Picks since 1970, early picks worth more |
+| Academics | 5% | US News national rank blended with four global rankings |
+| Research | 5% | Total R&D spending, 2010–2025 |
+
+Older seasons count less. A season's weight halves every 25 years for polls and the draft, every 10 for attendance, strength and research, and every 5 for TV.
+
+## Files
+
+| File | Source | Collected by |
+|---|---|---|
+| `schools.csv` | Names each source uses for our schools | By hand |
+| `raw/games.csv` | ESPN | `fetch_games.py` |
+| `raw/draft_picks.csv` | Wikipedia | `fetch_draft.py` |
+| `raw/academic_rankings.csv`, `raw/campus_locations.csv` | Wikipedia | `fetch_schools.py` |
+| `raw/counties.csv` | [US Census Bureau](https://www2.census.gov/geo/docs/reference/cenpop2020/county/CenPop2020_Mean_CO.txt), 2020 | `fetch_counties.py` |
+| `raw/research_spending.csv` | [NSF HERD survey](https://ncses.nsf.gov/surveys/higher-education-research-development), Table 13, FY 2025 | `import_research.py` |
+| `raw/metro_interest.csv` | [Google Trends](https://trends.google.com/trends/explore?date=today%205-y&geo=US&q=college%20football), "college football", US, past 5 years, by metro; collected 30 December 2026. City coordinates from Wikipedia | By hand |
+| `raw/silver_2011_fans.csv` | Fan counts quoted in [Nate Silver's 2011 article](https://archive.nytimes.com/thequad.blogs.nytimes.com/2011/09/19/the-geography-of-college-football-fans-and-realignment-chaos/) | By hand |
+| `raw/polls.csv` | TipTop25: [1936 on](https://www.tiptop25.com/fixedpolls.html), [1901–1935](https://www.tiptop25.com/top25s_1901_1935.html) | By hand |
+| `raw/valuations.csv` | $ millions. [The Athletic, via On3](https://www.on3.com/news/the-athletic-ranks-most-valuable-college-football-programs-top-10-conference-breakdown-entering-2026-season/); [CNBC](https://www.cnbc.com/2025/12/19/cnbc-official-college-sports-valuations-2025-top-75-athletic-programs.html) | By hand |
+| `raw/sagarin.csv` | Jeff Sagarin's ratings, 1998–2025, from a compiled workbook | `import_sagarin.py` |
+| `raw/pageviews.csv` | Wikipedia page views, 2016–2026. Not used in the score: they didn't improve the fan estimate | `fetch_pageviews.py` |
+| `fans.csv`, `fans_by_metro.csv` | Modeled | `fans.py` |
+| `importance.csv` | | `score.py` |
+
+## Rebuild
+
+    pip install -r scripts/importance/requirements.txt
+    python scripts/importance/fans.py
+    python scripts/importance/score.py
+
+Run `fans.py` first: `score.py` reads its output. Add `--test` to either to check how reliable the results are. To refresh the raw data, run the `fetch_` and `import_` scripts first. ESPN, Wikipedia and Google Trends change over time, so new downloads won't match these files exactly.
+
+## Known limits
+
+- **Fans are modeled, not surveyed.** When a team Silver counted is hidden from the model, the prediction is typically off by about 1.7x. Team strength alone does slightly better on totals; the model's use is showing where fans are.
+- **Valuations cover 68 football programs and 75 departments.** The rest are predicted and capped at the lowest published value. The `_estimated` columns mark them.
+- **TV uses assumed audiences per network,** not ratings.
+- **Service academies' academic rank is set to 50 by judgment.** US News ranks them with liberal arts colleges. Seven other schools without a usable rank are estimated.
+- **NSF counts some medical schools with their university and others separately.** Jacksonville State isn't listed and gets the minimum.

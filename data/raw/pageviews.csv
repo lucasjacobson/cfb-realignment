@@ -1,0 +1,1512 @@
+school,year,views
+Air Force,2016,72262
+Air Force,2017,72699
+Air Force,2018,94739
+Air Force,2019,89093
+Air Force,2020,64063
+Air Force,2021,75826
+Air Force,2022,75293
+Air Force,2023,94657
+Air Force,2024,90314
+Air Force,2025,71519
+Air Force,2026,62421
+Akron,2016,36497
+Akron,2017,58459
+Akron,2018,92729
+Akron,2019,46463
+Akron,2020,38832
+Akron,2021,48924
+Akron,2022,47967
+Akron,2023,42009
+Akron,2024,61673
+Akron,2025,60914
+Akron,2026,49415
+Alabama,2016,845706
+Alabama,2017,737736
+Alabama,2018,999221
+Alabama,2019,716574
+Alabama,2020,477862
+Alabama,2021,826374
+Alabama,2022,711880
+Alabama,2023,639467
+Alabama,2024,743623
+Alabama,2025,648277
+Alabama,2026,468309
+App State,2016,99228
+App State,2017,62862
+App State,2018,154239
+App State,2019,140580
+App State,2020,87093
+App State,2021,107722
+App State,2022,172889
+App State,2023,87903
+App State,2024,92945
+App State,2025,103168
+App State,2026,64453
+Arizona,2016,85043
+Arizona,2017,77271
+Arizona,2018,154513
+Arizona,2019,127895
+Arizona,2020,85445
+Arizona,2021,117287
+Arizona,2022,87022
+Arizona,2023,110701
+Arizona,2024,139228
+Arizona,2025,114210
+Arizona,2026,84376
+Arizona State,2016,78988
+Arizona State,2017,96429
+Arizona State,2018,174723
+Arizona State,2019,139759
+Arizona State,2020,89520
+Arizona State,2021,98538
+Arizona State,2022,113152
+Arizona State,2023,115783
+Arizona State,2024,190212
+Arizona State,2025,182362
+Arizona State,2026,97992
+Arkansas,2016,137154
+Arkansas,2017,157673
+Arkansas,2018,195680
+Arkansas,2019,209760
+Arkansas,2020,190345
+Arkansas,2021,206674
+Arkansas,2022,166719
+Arkansas,2023,172586
+Arkansas,2024,195220
+Arkansas,2025,213400
+Arkansas,2026,141845
+Arkansas State,2016,36941
+Arkansas State,2017,45191
+Arkansas State,2018,85554
+Arkansas State,2019,68234
+Arkansas State,2020,72636
+Arkansas State,2021,60842
+Arkansas State,2022,58651
+Arkansas State,2023,60272
+Arkansas State,2024,65961
+Arkansas State,2025,65578
+Arkansas State,2026,39404
+Army,2016,154657
+Army,2017,160932
+Army,2018,209113
+Army,2019,196344
+Army,2020,143441
+Army,2021,131242
+Army,2022,111917
+Army,2023,136956
+Army,2024,228222
+Army,2025,151561
+Army,2026,99668
+Auburn,2016,263403
+Auburn,2017,321660
+Auburn,2018,334555
+Auburn,2019,293234
+Auburn,2020,244135
+Auburn,2021,247523
+Auburn,2022,242931
+Auburn,2023,255240
+Auburn,2024,241352
+Auburn,2025,335412
+Auburn,2026,251672
+Ball State,2016,28679
+Ball State,2017,26022
+Ball State,2018,66219
+Ball State,2019,35784
+Ball State,2020,40205
+Ball State,2021,45427
+Ball State,2022,38445
+Ball State,2023,37903
+Ball State,2024,59260
+Ball State,2025,43832
+Ball State,2026,55149
+Baylor,2016,103048
+Baylor,2017,86616
+Baylor,2018,115557
+Baylor,2019,124917
+Baylor,2020,119210
+Baylor,2021,124917
+Baylor,2022,124746
+Baylor,2023,92926
+Baylor,2024,96440
+Baylor,2025,101136
+Baylor,2026,94773
+Boise State,2016,137639
+Boise State,2017,123420
+Boise State,2018,220433
+Boise State,2019,152642
+Boise State,2020,131464
+Boise State,2021,128597
+Boise State,2022,111699
+Boise State,2023,115023
+Boise State,2024,208883
+Boise State,2025,156741
+Boise State,2026,105253
+Boston College,2016,90559
+Boston College,2017,95974
+Boston College,2018,122594
+Boston College,2019,88437
+Boston College,2020,92669
+Boston College,2021,82237
+Boston College,2022,92706
+Boston College,2023,96248
+Boston College,2024,144198
+Boston College,2025,112071
+Boston College,2026,92523
+Bowling Green,2016,54592
+Bowling Green,2017,51888
+Bowling Green,2018,111029
+Bowling Green,2019,69961
+Bowling Green,2020,46871
+Bowling Green,2021,82346
+Bowling Green,2022,62359
+Bowling Green,2023,78210
+Bowling Green,2024,84592
+Bowling Green,2025,134892
+Bowling Green,2026,95625
+Buffalo,2016,49541
+Buffalo,2017,50350
+Buffalo,2018,127547
+Buffalo,2019,80138
+Buffalo,2020,60211
+Buffalo,2021,67255
+Buffalo,2022,60625
+Buffalo,2023,59178
+Buffalo,2024,74450
+Buffalo,2025,74375
+Buffalo,2026,57562
+BYU,2016,105332
+BYU,2017,99337
+BYU,2018,127697
+BYU,2019,138520
+BYU,2020,159908
+BYU,2021,185002
+BYU,2022,126628
+BYU,2023,165569
+BYU,2024,184088
+BYU,2025,191014
+BYU,2026,168300
+California,2016,264100
+California,2017,241015
+California,2018,267022
+California,2019,238568
+California,2020,155222
+California,2021,195070
+California,2022,256790
+California,2023,328743
+California,2024,296202
+California,2025,274932
+California,2026,275341
+Central Michigan,2016,68918
+Central Michigan,2017,63059
+Central Michigan,2018,98990
+Central Michigan,2019,96780
+Central Michigan,2020,47870
+Central Michigan,2021,69481
+Central Michigan,2022,72726
+Central Michigan,2023,55608
+Central Michigan,2024,63453
+Central Michigan,2025,72859
+Central Michigan,2026,43242
+Charlotte,2016,41741
+Charlotte,2017,35114
+Charlotte,2018,67388
+Charlotte,2019,59924
+Charlotte,2020,37219
+Charlotte,2021,43532
+Charlotte,2022,48417
+Charlotte,2023,69793
+Charlotte,2024,79072
+Charlotte,2025,91430
+Charlotte,2026,49482
+Cincinnati,2016,89296
+Cincinnati,2017,83697
+Cincinnati,2018,128154
+Cincinnati,2019,105916
+Cincinnati,2020,107861
+Cincinnati,2021,251184
+Cincinnati,2022,176554
+Cincinnati,2023,239972
+Cincinnati,2024,209686
+Cincinnati,2025,179574
+Cincinnati,2026,112814
+Clemson,2016,522945
+Clemson,2017,725756
+Clemson,2018,479314
+Clemson,2019,778447
+Clemson,2020,543976
+Clemson,2021,367530
+Clemson,2022,289350
+Clemson,2023,299879
+Clemson,2024,280686
+Clemson,2025,280143
+Clemson,2026,240558
+Coastal Carolina,2016,66632
+Coastal Carolina,2017,52290
+Coastal Carolina,2018,66245
+Coastal Carolina,2019,39834
+Coastal Carolina,2020,172895
+Coastal Carolina,2021,110500
+Coastal Carolina,2022,83832
+Coastal Carolina,2023,69053
+Coastal Carolina,2024,74969
+Coastal Carolina,2025,70572
+Coastal Carolina,2026,51040
+Colorado,2016,188627
+Colorado,2017,105747
+Colorado,2018,160256
+Colorado,2019,144023
+Colorado,2020,121935
+Colorado,2021,119177
+Colorado,2022,275461
+Colorado,2023,620145
+Colorado,2024,406783
+Colorado,2025,371092
+Colorado,2026,179860
+Colorado State,2016,62857
+Colorado State,2017,65586
+Colorado State,2018,158315
+Colorado State,2019,69158
+Colorado State,2020,48789
+Colorado State,2021,60860
+Colorado State,2022,70634
+Colorado State,2023,120150
+Colorado State,2024,84448
+Colorado State,2025,82853
+Colorado State,2026,72753
+Duke,2016,54059
+Duke,2017,59406
+Duke,2018,249562
+Duke,2019,89995
+Duke,2020,46661
+Duke,2021,51933
+Duke,2022,64937
+Duke,2023,103341
+Duke,2024,90251
+Duke,2025,109704
+Duke,2026,68915
+East Carolina,2016,54044
+East Carolina,2017,55274
+East Carolina,2018,124414
+East Carolina,2019,61782
+East Carolina,2020,47251
+East Carolina,2021,59296
+East Carolina,2022,65514
+East Carolina,2023,66689
+East Carolina,2024,87762
+East Carolina,2025,84302
+East Carolina,2026,64604
+Eastern Michigan,2016,39759
+Eastern Michigan,2017,25425
+Eastern Michigan,2018,75914
+Eastern Michigan,2019,43445
+Eastern Michigan,2020,23321
+Eastern Michigan,2021,34051
+Eastern Michigan,2022,41014
+Eastern Michigan,2023,49145
+Eastern Michigan,2024,58525
+Eastern Michigan,2025,64126
+Eastern Michigan,2026,57774
+Florida,2016,289584
+Florida,2017,290960
+Florida,2018,379736
+Florida,2019,362590
+Florida,2020,314916
+Florida,2021,303632
+Florida,2022,292501
+Florida,2023,543434
+Florida,2024,398191
+Florida,2025,386412
+Florida,2026,278881
+Florida Atlantic,2016,80413
+Florida Atlantic,2017,211214
+Florida Atlantic,2018,165311
+Florida Atlantic,2019,125879
+Florida Atlantic,2020,86860
+Florida Atlantic,2021,79771
+Florida Atlantic,2022,82598
+Florida Atlantic,2023,95534
+Florida Atlantic,2024,97734
+Florida Atlantic,2025,103448
+Florida Atlantic,2026,71718
+Florida International,2016,38437
+Florida International,2017,59905
+Florida International,2018,92721
+Florida International,2019,63727
+Florida International,2020,40515
+Florida International,2021,51520
+Florida International,2022,52410
+Florida International,2023,53612
+Florida International,2024,64508
+Florida International,2025,74894
+Florida International,2026,47390
+Florida State,2016,306259
+Florida State,2017,302425
+Florida State,2018,478111
+Florida State,2019,371878
+Florida State,2020,246514
+Florida State,2021,259678
+Florida State,2022,284392
+Florida State,2023,378022
+Florida State,2024,293004
+Florida State,2025,272552
+Florida State,2026,199829
+Fresno State,2016,65938
+Fresno State,2017,71962
+Fresno State,2018,116499
+Fresno State,2019,57272
+Fresno State,2020,51075
+Fresno State,2021,81184
+Fresno State,2022,93102
+Fresno State,2023,87420
+Fresno State,2024,128725
+Fresno State,2025,96858
+Fresno State,2026,65655
+Georgia,2016,224382
+Georgia,2017,341791
+Georgia,2018,625306
+Georgia,2019,440395
+Georgia,2020,286482
+Georgia,2021,337540
+Georgia,2022,566472
+Georgia,2023,557045
+Georgia,2024,384797
+Georgia,2025,372618
+Georgia,2026,271356
+Georgia Southern,2016,50721
+Georgia Southern,2017,61360
+Georgia Southern,2018,103247
+Georgia Southern,2019,75790
+Georgia Southern,2020,53200
+Georgia Southern,2021,58972
+Georgia Southern,2022,81258
+Georgia Southern,2023,61484
+Georgia Southern,2024,69849
+Georgia Southern,2025,64450
+Georgia Southern,2026,47646
+Georgia State,2016,48818
+Georgia State,2017,59778
+Georgia State,2018,99839
+Georgia State,2019,76702
+Georgia State,2020,35598
+Georgia State,2021,41669
+Georgia State,2022,38870
+Georgia State,2023,39347
+Georgia State,2024,60485
+Georgia State,2025,52747
+Georgia State,2026,44275
+Georgia Tech,2016,114060
+Georgia Tech,2017,118384
+Georgia Tech,2018,170834
+Georgia Tech,2019,128900
+Georgia Tech,2020,113676
+Georgia Tech,2021,117980
+Georgia Tech,2022,147916
+Georgia Tech,2023,150531
+Georgia Tech,2024,184011
+Georgia Tech,2025,174668
+Georgia Tech,2026,119203
+Hawai'i,2016,96660
+Hawai'i,2017,75032
+Hawai'i,2018,121126
+Hawai'i,2019,110610
+Hawai'i,2020,90247
+Hawai'i,2021,112338
+Hawai'i,2022,120235
+Hawai'i,2023,111643
+Hawai'i,2024,147194
+Hawai'i,2025,149095
+Hawai'i,2026,99155
+Houston,2016,219564
+Houston,2017,117845
+Houston,2018,166564
+Houston,2019,139718
+Houston,2020,77865
+Houston,2021,101435
+Houston,2022,87101
+Houston,2023,109591
+Houston,2024,118568
+Houston,2025,114678
+Houston,2026,89031
+Illinois,2016,104703
+Illinois,2017,93148
+Illinois,2018,156816
+Illinois,2019,127109
+Illinois,2020,86176
+Illinois,2021,108333
+Illinois,2022,125038
+Illinois,2023,121809
+Illinois,2024,140249
+Illinois,2025,148339
+Illinois,2026,101462
+Indiana,2016,74327
+Indiana,2017,73633
+Indiana,2018,107942
+Indiana,2019,100052
+Indiana,2020,98600
+Indiana,2021,73210
+Indiana,2022,70833
+Indiana,2023,88349
+Indiana,2024,224213
+Indiana,2025,344692
+Indiana,2026,715251
+Iowa,2016,145426
+Iowa,2017,152275
+Iowa,2018,256657
+Iowa,2019,208946
+Iowa,2020,165278
+Iowa,2021,183600
+Iowa,2022,140278
+Iowa,2023,174315
+Iowa,2024,168318
+Iowa,2025,187845
+Iowa,2026,140262
+Iowa State,2016,70833
+Iowa State,2017,105800
+Iowa State,2018,236348
+Iowa State,2019,114746
+Iowa State,2020,138349
+Iowa State,2021,112114
+Iowa State,2022,84671
+Iowa State,2023,116429
+Iowa State,2024,147512
+Iowa State,2025,135778
+Iowa State,2026,92506
+Jacksonville State,2016,31898
+Jacksonville State,2017,22990
+Jacksonville State,2018,33574
+Jacksonville State,2019,20548
+Jacksonville State,2020,31059
+Jacksonville State,2021,85586
+Jacksonville State,2022,73167
+Jacksonville State,2023,108080
+Jacksonville State,2024,110592
+Jacksonville State,2025,87917
+Jacksonville State,2026,61238
+James Madison,2016,49068
+James Madison,2017,82746
+James Madison,2018,100430
+James Madison,2019,74474
+James Madison,2020,88994
+James Madison,2021,71948
+James Madison,2022,99922
+James Madison,2023,151000
+James Madison,2024,176958
+James Madison,2025,362960
+James Madison,2026,265144
+Kansas,2016,100641
+Kansas,2017,97918
+Kansas,2018,157054
+Kansas,2019,114346
+Kansas,2020,81246
+Kansas,2021,128082
+Kansas,2022,160705
+Kansas,2023,100910
+Kansas,2024,106995
+Kansas,2025,94795
+Kansas,2026,80872
+Kansas State,2016,75063
+Kansas State,2017,79635
+Kansas State,2018,155774
+Kansas State,2019,108964
+Kansas State,2020,69000
+Kansas State,2021,70227
+Kansas State,2022,116746
+Kansas State,2023,103735
+Kansas State,2024,101272
+Kansas State,2025,103180
+Kansas State,2026,65205
+Kennesaw State,2016,14009
+Kennesaw State,2017,22216
+Kennesaw State,2018,36423
+Kennesaw State,2019,21417
+Kennesaw State,2020,9975
+Kennesaw State,2021,19095
+Kennesaw State,2022,21622
+Kennesaw State,2023,35513
+Kennesaw State,2024,118883
+Kennesaw State,2025,99970
+Kennesaw State,2026,53299
+Kent State,2016,59299
+Kent State,2017,71476
+Kent State,2018,104744
+Kent State,2019,105574
+Kent State,2020,51752
+Kent State,2021,70654
+Kent State,2022,66212
+Kent State,2023,68869
+Kent State,2024,110388
+Kent State,2025,103328
+Kent State,2026,66521
+Kentucky,2016,97597
+Kentucky,2017,84618
+Kentucky,2018,210494
+Kentucky,2019,141438
+Kentucky,2020,87549
+Kentucky,2021,110872
+Kentucky,2022,125300
+Kentucky,2023,110223
+Kentucky,2024,113154
+Kentucky,2025,122035
+Kentucky,2026,125589
+Liberty,2016,26785
+Liberty,2017,76621
+Liberty,2018,115849
+Liberty,2019,94712
+Liberty,2020,155898
+Liberty,2021,90664
+Liberty,2022,154189
+Liberty,2023,128864
+Liberty,2024,138749
+Liberty,2025,91397
+Liberty,2026,72261
+Louisiana,2016,143
+Louisiana,2017,756
+Louisiana,2018,67650
+Louisiana,2019,44232
+Louisiana,2020,72080
+Louisiana,2021,118135
+Louisiana,2022,106505
+Louisiana,2023,77969
+Louisiana,2024,83529
+Louisiana,2025,123605
+Louisiana,2026,60700
+Louisiana Tech,2016,47095
+Louisiana Tech,2017,46937
+Louisiana Tech,2018,88631
+Louisiana Tech,2019,82621
+Louisiana Tech,2020,55011
+Louisiana Tech,2021,52729
+Louisiana Tech,2022,51938
+Louisiana Tech,2023,62931
+Louisiana Tech,2024,70203
+Louisiana Tech,2025,71765
+Louisiana Tech,2026,54330
+Louisville,2016,166207
+Louisville,2017,102667
+Louisville,2018,108116
+Louisville,2019,137957
+Louisville,2020,93289
+Louisville,2021,103727
+Louisville,2022,99186
+Louisville,2023,145432
+Louisville,2024,126667
+Louisville,2025,132793
+Louisville,2026,93829
+LSU,2016,293918
+LSU,2017,243582
+LSU,2018,392850
+LSU,2019,492385
+LSU,2020,540100
+LSU,2021,326248
+LSU,2022,363695
+LSU,2023,313787
+LSU,2024,322184
+LSU,2025,410204
+LSU,2026,287887
+Marshall,2016,193728
+Marshall,2017,161093
+Marshall,2018,196158
+Marshall,2019,150352
+Marshall,2020,159389
+Marshall,2021,156468
+Marshall,2022,248521
+Marshall,2023,145592
+Marshall,2024,212549
+Marshall,2025,150427
+Marshall,2026,119047
+Maryland,2016,82846
+Maryland,2017,79593
+Maryland,2018,145269
+Maryland,2019,116292
+Maryland,2020,97909
+Maryland,2021,106003
+Maryland,2022,108711
+Maryland,2023,123890
+Maryland,2024,112863
+Maryland,2025,123628
+Maryland,2026,97632
+Massachusetts,2016,70968
+Massachusetts,2017,59315
+Massachusetts,2018,88028
+Massachusetts,2019,63696
+Massachusetts,2020,45056
+Massachusetts,2021,59544
+Massachusetts,2022,54226
+Massachusetts,2023,66917
+Massachusetts,2024,90368
+Massachusetts,2025,100476
+Massachusetts,2026,90930
+Memphis,2016,59654
+Memphis,2017,71448
+Memphis,2018,221468
+Memphis,2019,121809
+Memphis,2020,60112
+Memphis,2021,59006
+Memphis,2022,56879
+Memphis,2023,68038
+Memphis,2024,89404
+Memphis,2025,86516
+Memphis,2026,64654
+Miami,2016,383518
+Miami,2017,428595
+Miami,2018,452684
+Miami,2019,431913
+Miami,2020,305626
+Miami,2021,310727
+Miami,2022,307679
+Miami,2023,325570
+Miami,2024,395162
+Miami,2025,422764
+Miami,2026,509946
+Miami (OH),2016,85303
+Miami (OH),2017,79345
+Miami (OH),2018,118605
+Miami (OH),2019,86645
+Miami (OH),2020,71047
+Miami (OH),2021,79437
+Miami (OH),2022,90835
+Miami (OH),2023,72337
+Miami (OH),2024,81615
+Miami (OH),2025,80161
+Miami (OH),2026,70239
+Michigan,2016,422994
+Michigan,2017,371106
+Michigan,2018,585814
+Michigan,2019,468617
+Michigan,2020,345415
+Michigan,2021,519675
+Michigan,2022,512198
+Michigan,2023,540485
+Michigan,2024,897196
+Michigan,2025,518354
+Michigan,2026,369445
+Michigan State,2016,219479
+Michigan State,2017,174589
+Michigan State,2018,282860
+Michigan State,2019,177437
+Michigan State,2020,161761
+Michigan State,2021,203897
+Michigan State,2022,164882
+Michigan State,2023,197457
+Michigan State,2024,197548
+Michigan State,2025,192769
+Michigan State,2026,148171
+Middle Tennessee,2016,23733
+Middle Tennessee,2017,26805
+Middle Tennessee,2018,64938
+Middle Tennessee,2019,35754
+Middle Tennessee,2020,26444
+Middle Tennessee,2021,35788
+Middle Tennessee,2022,44014
+Middle Tennessee,2023,43961
+Middle Tennessee,2024,44449
+Middle Tennessee,2025,48535
+Middle Tennessee,2026,36129
+Minnesota,2016,99741
+Minnesota,2017,139705
+Minnesota,2018,207512
+Minnesota,2019,280535
+Minnesota,2020,123560
+Minnesota,2021,121312
+Minnesota,2022,125728
+Minnesota,2023,134629
+Minnesota,2024,142559
+Minnesota,2025,158518
+Minnesota,2026,117934
+Mississippi State,2016,118138
+Mississippi State,2017,129517
+Mississippi State,2018,228102
+Mississippi State,2019,119179
+Mississippi State,2020,127558
+Mississippi State,2021,122358
+Mississippi State,2022,141170
+Mississippi State,2023,133001
+Mississippi State,2024,130014
+Mississippi State,2025,151882
+Mississippi State,2026,116187
+Missouri,2016,91616
+Missouri,2017,103372
+Missouri,2018,235877
+Missouri,2019,166360
+Missouri,2020,102433
+Missouri,2021,105546
+Missouri,2022,118993
+Missouri,2023,166583
+Missouri,2024,152461
+Missouri,2025,150068
+Missouri,2026,115646
+Missouri State,2016,13840
+Missouri State,2017,14568
+Missouri State,2018,38987
+Missouri State,2019,18030
+Missouri State,2020,34432
+Missouri State,2021,34671
+Missouri State,2022,34297
+Missouri State,2023,29308
+Missouri State,2024,37032
+Missouri State,2025,79282
+Missouri State,2026,44891
+Navy,2016,155509
+Navy,2017,132062
+Navy,2018,169276
+Navy,2019,130588
+Navy,2020,99270
+Navy,2021,103884
+Navy,2022,104410
+Navy,2023,131489
+Navy,2024,170032
+Navy,2025,134235
+Navy,2026,103410
+NC State,2016,91752
+NC State,2017,99792
+NC State,2018,225979
+NC State,2019,138652
+NC State,2020,78263
+NC State,2021,86211
+NC State,2022,104818
+NC State,2023,100637
+NC State,2024,100822
+NC State,2025,107439
+NC State,2026,93605
+Nebraska,2016,215707
+Nebraska,2017,248628
+Nebraska,2018,333160
+Nebraska,2019,433436
+Nebraska,2020,209752
+Nebraska,2021,244386
+Nebraska,2022,306731
+Nebraska,2023,280371
+Nebraska,2024,277128
+Nebraska,2025,260902
+Nebraska,2026,193152
+Nevada,2016,54621
+Nevada,2017,52438
+Nevada,2018,133666
+Nevada,2019,73589
+Nevada,2020,48260
+Nevada,2021,71926
+Nevada,2022,58596
+Nevada,2023,60652
+Nevada,2024,72506
+Nevada,2025,64403
+Nevada,2026,49193
+New Mexico,2016,42580
+New Mexico,2017,39935
+New Mexico,2018,65746
+New Mexico,2019,45261
+New Mexico,2020,38437
+New Mexico,2021,41172
+New Mexico,2022,44252
+New Mexico,2023,48904
+New Mexico,2024,75060
+New Mexico,2025,92794
+New Mexico,2026,69076
+New Mexico State,2016,35396
+New Mexico State,2017,53287
+New Mexico State,2018,111976
+New Mexico State,2019,46111
+New Mexico State,2020,31941
+New Mexico State,2021,50009
+New Mexico State,2022,65627
+New Mexico State,2023,67134
+New Mexico State,2024,62008
+New Mexico State,2025,60507
+New Mexico State,2026,54272
+North Carolina,2016,84288
+North Carolina,2017,96868
+North Carolina,2018,183239
+North Carolina,2019,117075
+North Carolina,2020,101545
+North Carolina,2021,103738
+North Carolina,2022,115313
+North Carolina,2023,132301
+North Carolina,2024,206195
+North Carolina,2025,327641
+North Carolina,2026,208723
+North Dakota State,2016,301384
+North Dakota State,2017,136586
+North Dakota State,2018,235317
+North Dakota State,2019,214681
+North Dakota State,2020,171524
+North Dakota State,2021,214880
+North Dakota State,2022,202106
+North Dakota State,2023,161006
+North Dakota State,2024,202464
+North Dakota State,2025,187368
+North Dakota State,2026,222891
+North Texas,2016,58283
+North Texas,2017,56800
+North Texas,2018,113015
+North Texas,2019,54137
+North Texas,2020,45388
+North Texas,2021,55218
+North Texas,2022,53708
+North Texas,2023,54158
+North Texas,2024,73057
+North Texas,2025,151640
+North Texas,2026,85626
+Northern Illinois,2016,41125
+Northern Illinois,2017,54045
+Northern Illinois,2018,72804
+Northern Illinois,2019,48598
+Northern Illinois,2020,31701
+Northern Illinois,2021,54659
+Northern Illinois,2022,35508
+Northern Illinois,2023,44834
+Northern Illinois,2024,100757
+Northern Illinois,2025,65756
+Northern Illinois,2026,61960
+Northwestern,2016,119105
+Northwestern,2017,100471
+Northwestern,2018,225309
+Northwestern,2019,133687
+Northwestern,2020,150415
+Northwestern,2021,104567
+Northwestern,2022,89792
+Northwestern,2023,110608
+Northwestern,2024,105996
+Northwestern,2025,145254
+Northwestern,2026,198742
+Notre Dame,2016,405565
+Notre Dame,2017,402974
+Notre Dame,2018,919775
+Notre Dame,2019,528893
+Notre Dame,2020,663235
+Notre Dame,2021,548624
+Notre Dame,2022,521832
+Notre Dame,2023,451633
+Notre Dame,2024,546488
+Notre Dame,2025,874170
+Notre Dame,2026,433488
+Ohio,2016,39756
+Ohio,2017,38247
+Ohio,2018,66183
+Ohio,2019,50452
+Ohio,2020,46898
+Ohio,2021,38493
+Ohio,2022,65048
+Ohio,2023,57892
+Ohio,2024,72057
+Ohio,2025,83973
+Ohio,2026,51176
+Ohio State,2016,463192
+Ohio State,2017,409466
+Ohio State,2018,649760
+Ohio State,2019,563696
+Ohio State,2020,344224
+Ohio State,2021,455273
+Ohio State,2022,417054
+Ohio State,2023,472775
+Ohio State,2024,493129
+Ohio State,2025,825268
+Ohio State,2026,376918
+Oklahoma,2016,191159
+Oklahoma,2017,260241
+Oklahoma,2018,456968
+Oklahoma,2019,403442
+Oklahoma,2020,237732
+Oklahoma,2021,334580
+Oklahoma,2022,297204
+Oklahoma,2023,307506
+Oklahoma,2024,342444
+Oklahoma,2025,336435
+Oklahoma,2026,204545
+Oklahoma State,2016,105253
+Oklahoma State,2017,135506
+Oklahoma State,2018,173583
+Oklahoma State,2019,128010
+Oklahoma State,2020,92255
+Oklahoma State,2021,115938
+Oklahoma State,2022,108422
+Oklahoma State,2023,131630
+Oklahoma State,2024,143446
+Oklahoma State,2025,146213
+Oklahoma State,2026,126560
+Old Dominion,2016,45595
+Old Dominion,2017,38491
+Old Dominion,2018,89520
+Old Dominion,2019,48220
+Old Dominion,2020,37251
+Old Dominion,2021,107292
+Old Dominion,2022,84408
+Old Dominion,2023,60641
+Old Dominion,2024,67459
+Old Dominion,2025,88160
+Old Dominion,2026,52216
+Ole Miss,2016,223333
+Ole Miss,2017,182398
+Ole Miss,2018,243312
+Ole Miss,2019,224315
+Ole Miss,2020,222054
+Ole Miss,2021,252676
+Ole Miss,2022,252580
+Ole Miss,2023,244916
+Ole Miss,2024,244621
+Ole Miss,2025,392252
+Ole Miss,2026,355058
+Oregon,2016,179692
+Oregon,2017,188145
+Oregon,2018,223333
+Oregon,2019,230911
+Oregon,2020,187497
+Oregon,2021,199572
+Oregon,2022,189996
+Oregon,2023,238555
+Oregon,2024,334062
+Oregon,2025,310942
+Oregon,2026,248050
+Oregon State,2016,70598
+Oregon State,2017,78544
+Oregon State,2018,126237
+Oregon State,2019,73454
+Oregon State,2020,70597
+Oregon State,2021,70178
+Oregon State,2022,85376
+Oregon State,2023,106031
+Oregon State,2024,102935
+Oregon State,2025,99435
+Oregon State,2026,81605
+Penn State,2016,269604
+Penn State,2017,303411
+Penn State,2018,312516
+Penn State,2019,269673
+Penn State,2020,187661
+Penn State,2021,232715
+Penn State,2022,242463
+Penn State,2023,290327
+Penn State,2024,327255
+Penn State,2025,462213
+Penn State,2026,208833
+Pittsburgh,2016,164898
+Pittsburgh,2017,168296
+Pittsburgh,2018,226637
+Pittsburgh,2019,164935
+Pittsburgh,2020,138717
+Pittsburgh,2021,184036
+Pittsburgh,2022,196969
+Pittsburgh,2023,194886
+Pittsburgh,2024,206941
+Pittsburgh,2025,206273
+Pittsburgh,2026,168585
+Purdue,2016,92255
+Purdue,2017,107031
+Purdue,2018,199534
+Purdue,2019,133753
+Purdue,2020,85215
+Purdue,2021,115970
+Purdue,2022,134523
+Purdue,2023,126071
+Purdue,2024,137565
+Purdue,2025,138618
+Purdue,2026,119807
+Rice,2016,46744
+Rice,2017,47743
+Rice,2018,80612
+Rice,2019,56015
+Rice,2020,46911
+Rice,2021,52755
+Rice,2022,61315
+Rice,2023,87567
+Rice,2024,99180
+Rice,2025,85852
+Rice,2026,81072
+Rutgers,2016,95413
+Rutgers,2017,122999
+Rutgers,2018,167519
+Rutgers,2019,151685
+Rutgers,2020,110245
+Rutgers,2021,105487
+Rutgers,2022,103273
+Rutgers,2023,144543
+Rutgers,2024,151686
+Rutgers,2025,137708
+Rutgers,2026,116808
+Sacramento State,2016,12869
+Sacramento State,2017,11817
+Sacramento State,2018,37315
+Sacramento State,2019,19248
+Sacramento State,2020,10769
+Sacramento State,2021,14538
+Sacramento State,2022,23223
+Sacramento State,2023,25950
+Sacramento State,2024,34571
+Sacramento State,2025,88179
+Sacramento State,2026,87632
+Sam Houston,2023,47975
+Sam Houston,2024,65680
+Sam Houston,2025,70281
+Sam Houston,2026,43768
+San Diego State,2016,68777
+San Diego State,2017,73294
+San Diego State,2018,126051
+San Diego State,2019,78182
+San Diego State,2020,61012
+San Diego State,2021,90636
+San Diego State,2022,82770
+San Diego State,2023,80276
+San Diego State,2024,84981
+San Diego State,2025,77626
+San Diego State,2026,55300
+San José State,2016,35703
+San José State,2017,37161
+San José State,2018,74481
+San José State,2019,39342
+San José State,2020,48745
+San José State,2021,37172
+San José State,2022,40793
+San José State,2023,43585
+San José State,2024,75351
+San José State,2025,53252
+San José State,2026,38194
+SMU,2016,139436
+SMU,2017,161047
+SMU,2018,211531
+SMU,2019,232824
+SMU,2020,140427
+SMU,2021,155803
+SMU,2022,137070
+SMU,2023,193506
+SMU,2024,401551
+SMU,2025,196453
+SMU,2026,194447
+South Alabama,2016,34056
+South Alabama,2017,30016
+South Alabama,2018,52553
+South Alabama,2019,39829
+South Alabama,2020,32017
+South Alabama,2021,36815
+South Alabama,2022,43818
+South Alabama,2023,38835
+South Alabama,2024,59780
+South Alabama,2025,43214
+South Alabama,2026,30970
+South Carolina,2016,135219
+South Carolina,2017,162335
+South Carolina,2018,505606
+South Carolina,2019,256383
+South Carolina,2020,204986
+South Carolina,2021,190195
+South Carolina,2022,199679
+South Carolina,2023,162388
+South Carolina,2024,206304
+South Carolina,2025,206693
+South Carolina,2026,142217
+South Florida,2016,103329
+South Florida,2017,176474
+South Florida,2018,175271
+South Florida,2019,110341
+South Florida,2020,80463
+South Florida,2021,95651
+South Florida,2022,98539
+South Florida,2023,101378
+South Florida,2024,104493
+South Florida,2025,170249
+South Florida,2026,85517
+Southern Miss,2016,67306
+Southern Miss,2017,59998
+Southern Miss,2018,129589
+Southern Miss,2019,62343
+Southern Miss,2020,68502
+Southern Miss,2021,63225
+Southern Miss,2022,66322
+Southern Miss,2023,62613
+Southern Miss,2024,76838
+Southern Miss,2025,80264
+Southern Miss,2026,61742
+Stanford,2016,154903
+Stanford,2017,135753
+Stanford,2018,170198
+Stanford,2019,140389
+Stanford,2020,100802
+Stanford,2021,115504
+Stanford,2022,131223
+Stanford,2023,154151
+Stanford,2024,201337
+Stanford,2025,224238
+Stanford,2026,151383
+Syracuse,2016,102085
+Syracuse,2017,107521
+Syracuse,2018,167241
+Syracuse,2019,93759
+Syracuse,2020,84973
+Syracuse,2021,94137
+Syracuse,2022,119859
+Syracuse,2023,125404
+Syracuse,2024,143001
+Syracuse,2025,126242
+Syracuse,2026,88152
+TCU,2016,129615
+TCU,2017,148249
+TCU,2018,246363
+TCU,2019,153697
+TCU,2020,111062
+TCU,2021,110060
+TCU,2022,275950
+TCU,2023,327588
+TCU,2024,139777
+TCU,2025,173963
+TCU,2026,129138
+Temple,2016,85677
+Temple,2017,82629
+Temple,2018,122835
+Temple,2019,96853
+Temple,2020,78920
+Temple,2021,79002
+Temple,2022,88575
+Temple,2023,96512
+Temple,2024,118070
+Temple,2025,112047
+Temple,2026,74970
+Tennessee,2016,301602
+Tennessee,2017,316440
+Tennessee,2018,326224
+Tennessee,2019,341774
+Tennessee,2020,264206
+Tennessee,2021,297539
+Tennessee,2022,394839
+Tennessee,2023,287337
+Tennessee,2024,347618
+Tennessee,2025,305813
+Tennessee,2026,218617
+Texas,2016,291375
+Texas,2017,248211
+Texas,2018,328882
+Texas,2019,319867
+Texas,2020,256700
+Texas,2021,350864
+Texas,2022,334499
+Texas,2023,398718
+Texas,2024,537944
+Texas,2025,461361
+Texas,2026,345272
+Texas A&M,2016,195341
+Texas A&M,2017,190910
+Texas A&M,2018,296292
+Texas A&M,2019,224502
+Texas A&M,2020,177384
+Texas A&M,2021,247404
+Texas A&M,2022,237478
+Texas A&M,2023,280228
+Texas A&M,2024,303637
+Texas A&M,2025,336065
+Texas A&M,2026,180014
+Texas State,2016,48622
+Texas State,2017,34606
+Texas State,2018,71112
+Texas State,2019,53047
+Texas State,2020,45910
+Texas State,2021,36940
+Texas State,2022,39900
+Texas State,2023,76762
+Texas State,2024,87655
+Texas State,2025,82913
+Texas State,2026,75565
+Texas Tech,2016,82232
+Texas Tech,2017,110917
+Texas Tech,2018,198239
+Texas Tech,2019,153364
+Texas Tech,2020,126197
+Texas Tech,2021,135968
+Texas Tech,2022,141184
+Texas Tech,2023,164782
+Texas Tech,2024,171018
+Texas Tech,2025,232776
+Texas Tech,2026,153893
+Toledo,2016,40578
+Toledo,2017,61420
+Toledo,2018,81719
+Toledo,2019,49930
+Toledo,2020,39478
+Toledo,2021,52827
+Toledo,2022,53385
+Toledo,2023,54509
+Toledo,2024,77935
+Toledo,2025,66619
+Toledo,2026,51567
+Troy,2016,67258
+Troy,2017,76939
+Troy,2018,102814
+Troy,2019,66363
+Troy,2020,49826
+Troy,2021,44935
+Troy,2022,67256
+Troy,2023,78693
+Troy,2024,76948
+Troy,2025,107651
+Troy,2026,65408
+Tulane,2016,51734
+Tulane,2017,56294
+Tulane,2018,151038
+Tulane,2019,85627
+Tulane,2020,71588
+Tulane,2021,74403
+Tulane,2022,103938
+Tulane,2023,166643
+Tulane,2024,131924
+Tulane,2025,205291
+Tulane,2026,89053
+Tulsa,2016,45796
+Tulsa,2017,37475
+Tulsa,2018,66282
+Tulsa,2019,45343
+Tulsa,2020,46117
+Tulsa,2021,48568
+Tulsa,2022,46539
+Tulsa,2023,48269
+Tulsa,2024,62360
+Tulsa,2025,66545
+Tulsa,2026,48191
+UAB,2016,103238
+UAB,2017,150146
+UAB,2018,157550
+UAB,2019,87360
+UAB,2020,98140
+UAB,2021,96039
+UAB,2022,87659
+UAB,2023,89902
+UAB,2024,95524
+UAB,2025,108297
+UAB,2026,79617
+UCF,2016,103983
+UCF,2017,215177
+UCF,2018,556713
+UCF,2019,253383
+UCF,2020,133641
+UCF,2021,229408
+UCF,2022,192014
+UCF,2023,196087
+UCF,2024,214368
+UCF,2025,197006
+UCF,2026,141560
+UCLA,2016,129985
+UCLA,2017,165881
+UCLA,2018,246903
+UCLA,2019,150160
+UCLA,2020,120361
+UCLA,2021,144334
+UCLA,2022,156949
+UCLA,2023,136901
+UCLA,2024,189090
+UCLA,2025,227167
+UCLA,2026,168873
+UConn,2016,823
+UConn,2017,1466
+UConn,2018,1568
+UConn,2019,48619
+UConn,2020,57885
+UConn,2021,91165
+UConn,2022,84291
+UConn,2023,76105
+UConn,2024,114317
+UConn,2025,104478
+UConn,2026,79662
+UL Monroe,2016,20532
+UL Monroe,2017,22904
+UL Monroe,2018,73144
+UL Monroe,2019,34356
+UL Monroe,2020,25364
+UL Monroe,2021,54749
+UL Monroe,2022,37547
+UL Monroe,2023,40239
+UL Monroe,2024,75563
+UL Monroe,2025,52916
+UL Monroe,2026,38503
+UNLV,2016,48339
+UNLV,2017,67348
+UNLV,2018,138039
+UNLV,2019,68602
+UNLV,2020,62857
+UNLV,2021,68930
+UNLV,2022,65908
+UNLV,2023,91384
+UNLV,2024,114370
+UNLV,2025,105326
+UNLV,2026,69545
+USC,2016,349488
+USC,2017,352570
+USC,2018,351729
+USC,2019,317692
+USC,2020,246420
+USC,2021,324830
+USC,2022,341054
+USC,2023,327402
+USC,2024,366544
+USC,2025,321984
+USC,2026,255099
+Utah,2016,77623
+Utah,2017,85620
+Utah,2018,140129
+Utah,2019,128261
+Utah,2020,79599
+Utah,2021,138940
+Utah,2022,150316
+Utah,2023,149570
+Utah,2024,137502
+Utah,2025,146870
+Utah,2026,138109
+Utah State,2016,29014
+Utah State,2017,36823
+Utah State,2018,88940
+Utah State,2019,73349
+Utah State,2020,56720
+Utah State,2021,65043
+Utah State,2022,54800
+Utah State,2023,67144
+Utah State,2024,90089
+Utah State,2025,75581
+Utah State,2026,49467
+UTEP,2016,39018
+UTEP,2017,145869
+UTEP,2018,483870
+UTEP,2019,138604
+UTEP,2020,58038
+UTEP,2021,59118
+UTEP,2022,48850
+UTEP,2023,56163
+UTEP,2024,97520
+UTEP,2025,70989
+UTEP,2026,71258
+UTSA,2016,63581
+UTSA,2017,52470
+UTSA,2018,100804
+UTSA,2019,51361
+UTSA,2020,49985
+UTSA,2021,103853
+UTSA,2022,88954
+UTSA,2023,88359
+UTSA,2024,75280
+UTSA,2025,86993
+UTSA,2026,74990
+Vanderbilt,2016,88844
+Vanderbilt,2017,86871
+Vanderbilt,2018,147847
+Vanderbilt,2019,104076
+Vanderbilt,2020,124471
+Vanderbilt,2021,101587
+Vanderbilt,2022,103431
+Vanderbilt,2023,94935
+Vanderbilt,2024,217658
+Vanderbilt,2025,255813
+Vanderbilt,2026,105103
+Virginia,2016,67884
+Virginia,2017,71631
+Virginia,2018,105702
+Virginia,2019,106746
+Virginia,2020,51045
+Virginia,2021,68723
+Virginia,2022,80609
+Virginia,2023,81353
+Virginia,2024,80855
+Virginia,2025,132784
+Virginia,2026,71577
+Virginia Tech,2016,100002
+Virginia Tech,2017,101653
+Virginia Tech,2018,156998
+Virginia Tech,2019,100048
+Virginia Tech,2020,83468
+Virginia Tech,2021,99053
+Virginia Tech,2022,102836
+Virginia Tech,2023,112617
+Virginia Tech,2024,125071
+Virginia Tech,2025,173859
+Virginia Tech,2026,108880
+Wake Forest,2016,55311
+Wake Forest,2017,65028
+Wake Forest,2018,121890
+Wake Forest,2019,106483
+Wake Forest,2020,72350
+Wake Forest,2021,106132
+Wake Forest,2022,83482
+Wake Forest,2023,69148
+Wake Forest,2024,75435
+Wake Forest,2025,88536
+Wake Forest,2026,139242
+Washington,2016,225136
+Washington,2017,143946
+Washington,2018,232293
+Washington,2019,161660
+Washington,2020,122878
+Washington,2021,165588
+Washington,2022,164852
+Washington,2023,300565
+Washington,2024,513932
+Washington,2025,239942
+Washington,2026,174623
+Washington State,2016,87387
+Washington State,2017,101503
+Washington State,2018,214857
+Washington State,2019,116581
+Washington State,2020,83783
+Washington State,2021,83566
+Washington State,2022,102102
+Washington State,2023,101225
+Washington State,2024,143555
+Washington State,2025,143445
+Washington State,2026,93787
+West Virginia,2016,128178
+West Virginia,2017,113441
+West Virginia,2018,205424
+West Virginia,2019,189945
+West Virginia,2020,105955
+West Virginia,2021,119018
+West Virginia,2022,135359
+West Virginia,2023,141743
+West Virginia,2024,200598
+West Virginia,2025,155586
+West Virginia,2026,126751
+Western Kentucky,2016,55262
+Western Kentucky,2017,43748
+Western Kentucky,2018,79080
+Western Kentucky,2019,50278
+Western Kentucky,2020,35797
+Western Kentucky,2021,55996
+Western Kentucky,2022,86020
+Western Kentucky,2023,61360
+Western Kentucky,2024,97314
+Western Kentucky,2025,66050
+Western Kentucky,2026,48317
+Western Michigan,2016,86612
+Western Michigan,2017,78684
+Western Michigan,2018,89033
+Western Michigan,2019,62868
+Western Michigan,2020,38181
+Western Michigan,2021,45369
+Western Michigan,2022,47088
+Western Michigan,2023,47112
+Western Michigan,2024,70836
+Western Michigan,2025,72213
+Western Michigan,2026,84605
+Wisconsin,2016,174040
+Wisconsin,2017,206287
+Wisconsin,2018,196729
+Wisconsin,2019,263106
+Wisconsin,2020,154052
+Wisconsin,2021,138144
+Wisconsin,2022,162981
+Wisconsin,2023,144413
+Wisconsin,2024,158784
+Wisconsin,2025,156401
+Wisconsin,2026,114695
+Wyoming,2016,67886
+Wyoming,2017,67032
+Wyoming,2018,100625
+Wyoming,2019,74222
+Wyoming,2020,68922
+Wyoming,2021,83305
+Wyoming,2022,105997
+Wyoming,2023,110847
+Wyoming,2024,125622
+Wyoming,2025,136195
+Wyoming,2026,100125
+Delaware,2016,43171
+Delaware,2017,40969
+Delaware,2018,70303
+Delaware,2019,49012
+Delaware,2020,36719
+Delaware,2021,44402
+Delaware,2022,37035
+Delaware,2023,58361
+Delaware,2024,72877
+Delaware,2025,129208
+Delaware,2026,54180
