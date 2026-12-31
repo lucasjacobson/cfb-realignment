@@ -468,7 +468,9 @@ function conferenceCard(conf, teamIds) {
   return card;
 }
 
-const NEARBY = 3; // places over which a pair's pull on the order drops to about a third
+// Places over which a pair's pull on the order drops to about a third. With 3, a school at the edge of a big group
+// could get crowded out of it: Houston ended up with Cincinnati instead of the other Texas schools.
+const NEARBY = 6;
 
 /**
  * Order teams so the darkest cells sit near the diagonal, which puts teams that fit together side by side.
