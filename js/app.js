@@ -408,6 +408,8 @@ function render() {
   const scroll = board.scrollTop;
   $("pool-teams").replaceChildren(...unplaced.map((id) => tiles.get(id)));
   board.replaceChildren(...state.conferences.map((c) => conferenceCard(c, members.get(c.id))));
+  // A roughly square layout: 4 conferences make 2 rows of 2, up to 9 make rows of 3
+  board.style.setProperty("--columns", Math.ceil(Math.sqrt(state.conferences.length)));
   board.scrollTop = scroll;
 
   for (const group in GROUPS) {
