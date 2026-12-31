@@ -134,6 +134,21 @@ _ALIASES = {
 }
 _NAMES = {plain(s): i for s, i in INDEX.items()} | {plain(k): INDEX[v] for k, v in _ALIASES.items()}
 _FULL = {plain(f"{t['school']} {t['mascot']}"): i for i, t in enumerate(TEAMS)}
+_FULL |= {plain(k): INDEX[v] for k, v in {
+    "Utah Redskins": "Utah", "UMass Minutemen": "Massachusetts", "WVU Mountaineers": "West Virginia",
+    "UNC Tar Heels": "North Carolina", "VPI Gobblers": "Virginia Tech", "ECU Pirates": "East Carolina",
+    "FSU Seminoles": "Florida State",
+}.items()}
+# Schools outside FBS whose names start with an FBS school's name
+_NOT_FBS = {plain(name) for name in (
+    "Texas A&I Javelinas", "Nebraska–Omaha Mavericks", "Wisconsin–Stevens Point Pointers", "Wisconsin–La Crosse Eagles",
+    "Wisconsin–La Crosse Indians", "Minnesota Duluth Bulldogs", "New Mexico Highlands Cowboys",
+    "Northwestern Oklahoma State Rangers", "Northwestern Red Raiders", "Missouri Valley Vikings",
+    "Missouri–Rolla Miners", "Washington University Bears", "Washington Bears", "Colorado Mines Orediggers",
+    "Colorado Mesa Mavericks", "California Vulcans",
+)}
+for _s in read_csv(DATA / "fcs_schools.csv"):
+    _NOT_FBS |= {plain(name) for name in (f'{_s["school"]} {_s["mascot"]}', *_s["other_names"].split(";")) if name}
 _LONGEST_FIRST = sorted(_NAMES.items(), key=lambda x: -len(x[0]))
 # Words that mean a longer name is a different school ("Tennessee State Tigers" is not Tennessee)
 _OTHER_SCHOOL = set(
@@ -152,6 +167,8 @@ def find_team(name):
     p = plain(name)
     if p in _FULL:
         return _FULL[p]
+    if p in _NOT_FBS:
+        return None
     if "redskins" in p or "redhawks" in p:
         return INDEX["Miami (OH)"]
     for key, i in _LONGEST_FIRST:
