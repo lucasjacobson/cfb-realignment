@@ -9,7 +9,8 @@ const board = $("board");
 const pool = $("pool");
 const teamById = new Map(TEAMS.map((t) => [t.id, t]));
 const scoreOf = (id) => SCORES[id] ?? 0;
-const rankOf = new Map([...TEAMS].sort((a, b) => scoreOf(b.id) - scoreOf(a.id)).map((t, i) => [t.id, i + 1]));
+const ranked = [...TEAMS].sort((a, b) => scoreOf(b.id) - scoreOf(a.id));
+const rankOf = new Map(ranked.map((t, i) => [t.id, i + 1]));
 
 // ---------- State ----------
 // conferences: [{ id, name }], in board order
@@ -187,8 +188,8 @@ const teamCount = (n) => `${n} ${n === 1 ? "team" : "teams"}`;
 function render() {
   const members = new Map(state.conferences.map((c) => [c.id, []]));
   const unplaced = [];
-  // TEAMS is alphabetical, so every group comes out alphabetical too.
-  for (const t of TEAMS) (members.get(state.placement[t.id]) ?? unplaced).push(t.id);
+  // Going through teams best first leaves every group sorted by score.
+  for (const t of ranked) (members.get(state.placement[t.id]) ?? unplaced).push(t.id);
 
   const scroll = board.scrollTop;
   $("pool-teams").replaceChildren(...unplaced.map((id) => tiles.get(id)));
