@@ -311,6 +311,24 @@ function tint(node, score) {
 
 const explanations = new WeakMap(); // element -> what its pop-up says
 
+// The Bars view splits each score into groups of parts. Same order as --group-1 to --group-4 in the CSS.
+const PART_GROUPS = ["Football", "Money", "Fans", "Academics"];
+const groupColor = (group) => `var(--group-${PART_GROUPS.indexOf(group) + 1})`;
+
+/** Points each group of parts gives a team. They add up to its score plus BASE. */
+function groupPoints(id) {
+  return PART_GROUPS.map((group) => [group, PARTS.reduce((sum, part, i) => sum + (part.group === group ? (DETAILS[id][i][1] * part.worth) / 100 : 0), 0)]);
+}
+
+function scoreBar(id) {
+  return el("span", { className: "parts" }, ...groupPoints(id).filter(([, points]) => points > 0).map(([group, points]) => {
+    const segment = el("i");
+    segment.style.width = `${(100 * points) / (100 + BASE)}%`;
+    segment.style.background = groupColor(group);
+    return segment;
+  }));
+}
+
 // Team tiles are created once and moved between conferences, so logos never reload.
 // Logos outside FBS wait until they are first scrolled into view.
 const tiles = new Map(
@@ -321,13 +339,20 @@ const tiles = new Map(
     img.src = logoUrl(t.id);
     const tile = el(
       "button",
-      { type: "button", className: "team", title: `${t.school} ${t.mascot}\n${about}` },
+      { type: "button", className: "team" },
       img,
       el("span", { className: shortName(t).length > 12 ? "name long" : "name", textContent: shortName(t) }),
       el("span", { className: "score", textContent: scoreText(scoreOf(t.id)) }),
-      el("span", { className: "rank", textContent: rank ? `#${rank}` : t.status === "FCS" ? "FCS" : "" })
+      el("span", { className: "rank", textContent: rank ? `#${rank}` : t.status === "FCS" ? "FCS" : "" }),
+      scoreBar(t.id)
     );
+    explanations.set(tile, {
+      title: `${t.school} ${t.mascot}`,
+      points: groupPoints(t.id),
+      share: `${about}. The bar is ${BASE.toFixed(1)} points longer than the score, because 0 is set at the lowest FBS school's total.`,
+    });
     tile.dataset.team = t.id;
+    tile.dataset.about = `${t.school} ${t.mascot}\n${about}`;
     tint(tile, scoreOf(t.id));
     return [t.id, tile];
   })
@@ -396,6 +421,15 @@ function pairStats(conf, teamIds) {
   );
 }
 
+// Shown above the conferences in the Bars view
+const legend = el("div", { className: "legend" }, ...PART_GROUPS.map((group) => {
+  const swatch = el("i");
+  swatch.style.background = groupColor(group);
+  const parts = PARTS.filter((p) => p.group === group);
+  const weight = parts.reduce((sum, p) => sum + p.weight, 0);
+  return el("span", { title: parts.map((p) => `${p.title} (${p.weight}%)`).join("\n") }, swatch, `${group} (${weight}%)`);
+}));
+
 const teamCount = (n) => `${n} ${n === 1 ? "team" : "teams"}`;
 
 function render() {
@@ -407,7 +441,7 @@ function render() {
 
   const scroll = board.scrollTop;
   $("pool-teams").replaceChildren(...unplaced.map((id) => tiles.get(id)));
-  board.replaceChildren(...state.conferences.map((c) => conferenceCard(c, members.get(c.id))));
+  board.replaceChildren(legend, ...state.conferences.map((c) => conferenceCard(c, members.get(c.id))));
   // A roughly square layout: 4 conferences make 2 rows of 2, up to 9 make rows of 3
   board.style.setProperty("--columns", Math.ceil(Math.sqrt(state.conferences.length)));
   board.scrollTop = scroll;
@@ -422,9 +456,16 @@ function render() {
   $("fewer").disabled = state.conferences.length <= 1;
   $("more").disabled = state.conferences.length >= MAX_CONFERENCES;
   $("undo").disabled = !undoStack.length;
+  renderTitles();
   renderSelection();
   renderSearch();
   renderDetails();
+}
+
+/** The browser's own tooltip, except where the Bars view has a pop-up. */
+function renderTitles() {
+  const bars = document.body.classList.contains("bars");
+  for (const tile of tiles.values()) tile.title = bars && tile.closest(".conf") ? "" : tile.dataset.about;
 }
 
 function renderSelection() {
@@ -455,11 +496,12 @@ function renderDetails() {
   const rows = PARTS.map((part, i) => {
     const [figure, value, rank, detail] = DETAILS[viewed]?.[i] ?? ["–", 0, null];
     const bar = el("i");
+    bar.style.setProperty("--part", groupColor(part.group));
     bar.style.width = `${Math.min(Math.max(value, 0), 100)}%`;
     const row = el(
       "tr",
       { tabIndex: 0 },
-      el("th", { scope: "row", textContent: part.label }),
+      el("th", { scope: "row" }, part.label, ...(part.source ? [el("small", { textContent: part.source })] : [])),
       el("td", { className: "weight", textContent: `${part.weight}%` }),
       el("td", { textContent: figure }),
       el("td", { className: "value" }, el("span", { className: "bar" }, bar)),
@@ -481,24 +523,32 @@ function renderDetails() {
   hideTip();
 }
 
-/** Pop up an element's explanation: beside a row of the details box if there's room, else above or below it. */
+/** Pop up an element's explanation: beside a table row or a team's bar if there's room, else above or below it. */
 function showTip(target) {
-  const { title, about, note, share } = explanations.get(target);
+  const { title, about, points, note, share } = explanations.get(target);
   const tip = $("tip");
   tip.replaceChildren(
     el("h3", { textContent: title }),
-    el("p", { textContent: about }),
+    ...(about ? [el("p", { textContent: about })] : []),
+    ...(points ? [el("ul", {}, ...points.map(([group, value]) => {
+      const swatch = el("i");
+      swatch.style.background = groupColor(group);
+      return el("li", {}, swatch, group, el("b", { textContent: scoreText(value) }));
+    }))] : []),
     ...(note ? [el("p", { className: "note", textContent: note })] : []),
     el("p", { className: "share", textContent: share })
   );
   tip.hidden = false;
   const box = target.getBoundingClientRect();
   const { offsetWidth: width, offsetHeight: height } = tip;
-  const isRow = target.matches("tr");
+  const isRow = target.matches("tr, .team");
   let left = isRow ? (innerWidth - width) / 2 : box.left;
   let top = isRow || box.bottom + 6 + height > innerHeight ? box.top - height - 6 : box.bottom + 6;
   if (isRow && box.right + 24 + width <= innerWidth) {
     left = box.right + 24;
+    top = box.top + box.height / 2 - height / 2;
+  } else if (isRow && box.left - 24 - width >= 0) {
+    left = box.left - 24 - width;
     top = box.top + box.height / 2 - height / 2;
   }
   tip.style.left = `${Math.max(8, Math.min(left, innerWidth - width - 8))}px`;
@@ -543,6 +593,7 @@ let suppressClick = false;
 function startDrag() {
   clearTimeout(drag.timer);
   drag.active = true;
+  hideTip();
   suppressClick = true;
   // Dragging a selected team brings the whole selection along.
   drag.teams = selected.has(drag.team) ? [...selected] : [drag.team];
@@ -704,7 +755,7 @@ $("search").value = ""; // some browsers restore it on refresh
 
 // Hovering with a mouse, tabbing to an element or tapping it (which focuses it) shows its explanation.
 const explained = (e) => {
-  const target = e.target.closest("#details tbody tr, .pair-stat");
+  const target = e.target.closest("#details tbody tr, .pair-stat, .bars .conf .team");
   return explanations.has(target) ? target : null;
 };
 for (const pane of [$("details"), board]) {
@@ -714,9 +765,32 @@ for (const pane of [$("details"), board]) {
     else hideTip();
   });
   pane.addEventListener("pointerleave", (e) => e.pointerType === "mouse" && hideTip());
-  pane.addEventListener("focusin", (e) => explained(e) && showTip(explained(e)));
+  pane.addEventListener("focusin", (e) => explained(e) && !e.target.matches(".team") && showTip(explained(e)));
   pane.addEventListener("focusout", hideTip);
   pane.addEventListener("scroll", hideTip);
 }
+
+const VIEW_KEY = "cfb-realignment:view";
+
+function setView(name) {
+  document.body.classList.toggle("bars", name === "bars");
+  for (const button of document.querySelectorAll("[data-view]")) button.setAttribute("aria-pressed", button.dataset.view === name);
+  renderTitles();
+  hideTip();
+}
+for (const button of document.querySelectorAll("[data-view]")) {
+  button.addEventListener("click", () => {
+    setView(button.dataset.view);
+    board.scrollTop = 0;
+    try {
+      localStorage.setItem(VIEW_KEY, button.dataset.view);
+    } catch {} // not remembered, but still works
+  });
+}
+let savedView = null;
+try {
+  savedView = localStorage.getItem(VIEW_KEY);
+} catch {}
+setView(savedView === "bars" ? "bars" : "tiles");
 
 render();

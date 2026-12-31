@@ -2,72 +2,98 @@
 // The parts of the importance score, and each team's [figure, 0-100 value, rank, optional note] for every part
 const PARTS = [
   {
-    "label": "Football (Athletic)",
+    "label": "Football value",
+    "source": "The Athletic",
     "title": "Football program value",
     "about": "The Athletic's 2026 estimate of what the football program is worth. It covers 68 schools. The rest count as its lowest value, shown with a ≤. CNBC values athletic departments by a different method, so the two dollar figures can't be compared.",
-    "weight": 15.0
+    "weight": 15.0,
+    "group": "Money",
+    "worth": 12.7222
   },
   {
-    "label": "Athletics (CNBC)",
+    "label": "Athletics value",
+    "source": "CNBC",
     "title": "Athletic department value",
     "about": "CNBC's 2025 estimate of what the whole athletic department is worth. It covers 75 schools. The rest count as its lowest value, shown with a ≤. The Athletic values football by a different method, so this can come out lower than football alone.",
-    "weight": 10.0
+    "weight": 10.0,
+    "group": "Money",
+    "worth": 10.4171
   },
   {
     "label": "Top 25 finishes",
     "title": "Final top 25 finishes",
     "about": "Seasons finished in TipTop25's top 25, 1901–2025. For the score, a #1 finish earns 25 points, down to 1 point for #25, and a season's points halve in value every 25 years.",
-    "weight": 15.0
+    "weight": 15.0,
+    "group": "Football",
+    "worth": 14.8405
   },
   {
     "label": "Estimated fans",
     "title": "Estimated number of fans",
     "about": "A model, not a survey. It takes each county's population and local interest in college football (from Google Trends), then splits those fans between teams by strength, distance and home state.",
-    "weight": 10.0
+    "weight": 10.0,
+    "group": "Fans",
+    "worth": 11.3375
   },
   {
     "label": "Avg. attendance",
     "title": "Average home attendance",
     "about": "Average crowd at regular-season home games since 2002, leaving out 2020 and neutral sites. A season's weight halves every 10 years. Source: ESPN.",
-    "weight": 10.0
+    "weight": 10.0,
+    "group": "Fans",
+    "worth": 9.6738
   },
   {
     "label": "On major TV",
     "title": "Television draw",
     "about": "The figure is the share of regular-season games since 2016 on ABC, CBS, NBC, Fox or ESPN. The score uses an assumed audience for every network and splits the credit with the opponent. A season's weight halves every 5 years.",
-    "weight": 5.0
+    "weight": 5.0,
+    "group": "Fans",
+    "worth": 5.1936
   },
   {
     "label": "Sagarin rating",
     "title": "Sagarin rating",
     "about": "Average of Jeff Sagarin's computer ratings, 1998–2025, which measure how strong a team was each season. A season's weight halves every 10 years.",
-    "weight": 10.0
+    "weight": 10.0,
+    "group": "Football",
+    "worth": 14.7818
   },
   {
     "label": "Game rating",
     "title": "Rating from game scores",
     "about": "Our own rating from the score of every game since 1869, adjusted for opponent and home field, with blowouts counting a little less. Higher is better. A season's weight halves every 25 years. Source: CollegeFootballData.",
-    "weight": 5.0
+    "weight": 5.0,
+    "group": "Football",
+    "worth": 7.1833
   },
   {
     "label": "NFL draft picks",
     "title": "NFL draft picks",
     "about": "Players drafted since 1970. For the score, early picks are worth more, and a draft's weight halves every 25 years. Source: Wikipedia.",
-    "weight": 10.0
+    "weight": 10.0,
+    "group": "Football",
+    "worth": 11.5297
   },
   {
     "label": "Academic rank",
     "title": "Academic ranking",
     "about": "A blend of up to five rankings, on the scale of US News national ranks: half US News national, half the average of four global rankings. US News counts for more when a school is on fewer than three global lists.",
-    "weight": 5.0
+    "weight": 5.0,
+    "group": "Academics",
+    "worth": 6.0495
   },
   {
     "label": "Research spending",
     "title": "Research spending",
     "about": "Average yearly research and development spending, 2010–2025. A year's weight halves every 10 years. A dash means the National Science Foundation doesn't list the school, so it gets the lowest score.",
-    "weight": 5.0
+    "weight": 5.0,
+    "group": "Academics",
+    "worth": 7.1686
   }
 ];
+// A 100 in a part is worth that many points. A score is all the points minus BASE, which the lowest FBS team has.
+const BASE = 4.2779;
 const DETAILS = {
   "2005": [["≤$100M", 0.0, 68], ["≤$190M", 0.0, 75], ["5", 13.7, 82], ["226K", 12.1, 90], ["28,532", 20.0, 76], ["10%", 21.4, 54], ["69.3", 45.8, 64], ["+0.09", 52.6, 59], ["6", 2.6, 136], ["#50", 43.8, 26, "Set to #50 by judgment: US News ranks the service academies with liberal arts colleges."], ["$45M", 44.5, 106]], // Air Force
   "2006": [["≤$100M", 0.0, 68], ["≤$190M", 0.0, 75], ["0", 0.0, 110], ["179K", 9.0, 115], ["11,656", 3.5, 133], ["3%", 4.7, 119], ["52.5", 8.3, 130], ["-0.64", 10.4, 131], ["9", 9.9, 120], ["#343", 3.9, 127, "US News national #373, US News Global #1226."], ["$37M", 41.4, 109]], // Akron

@@ -9,6 +9,11 @@
   --flag: #ffc82e;
   --high: #86b0e6;
   --low: #f28b7d;
+  /* Parts of the score in the Bars view, distinct with color blindness in this order */
+  --group-1: #257de0;
+  --group-2: #f47230;
+  --group-3: #00b894;
+  --group-4: #f2a600;
   --display: "Barlow Condensed", "Arial Narrow", sans-serif;
 }
 
@@ -47,8 +52,8 @@ button:disabled { opacity: .45; cursor: default; }
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px 16px;
-  padding: 12px 20px;
+  gap: 10px 14px;
+  padding: 12px 16px;
   color: #fff;
   background: var(--turf-dark);
 }
@@ -60,7 +65,7 @@ button:disabled { opacity: .45; cursor: default; }
   border-radius: 6px;
   background: transparent;
 }
-.toolbar button { padding: 0 14px; }
+.toolbar button { padding: 0 11px; }
 .toolbar select { padding: 0 8px; cursor: pointer; }
 .toolbar option { color: var(--ink); background: #fff; }
 .toolbar select:hover, .toolbar button:hover:enabled { background: rgb(255 255 255 / 12%); }
@@ -88,6 +93,11 @@ button:disabled { opacity: .45; cursor: default; }
   background: #fff;
 }
 #search::placeholder { color: var(--muted); opacity: 1; }
+
+.views { display: flex; }
+.views button:first-child { border-radius: 6px 0 0 6px; }
+.views button:last-child { border-left: 0; border-radius: 0 6px 6px 0; }
+.toolbar .views button[aria-pressed="true"] { color: var(--ink); background: #fff; }
 
 .actions { display: flex; gap: 8px; margin-left: auto; }
 .about { color: inherit; font-size: 14px; text-underline-offset: 3px; white-space: nowrap; }
@@ -144,6 +154,7 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
 .tip .note, .tip .share { margin-top: 8px; }
 .tip .share { color: var(--flag); }
 
+.details th small { display: block; margin-top: -3px; color: var(--muted); font-size: 11px; line-height: 13px; }
 .bar { display: block; height: 6px; border-radius: 3px; background: var(--rule); overflow: hidden; }
 .bar i { display: block; height: 100%; background: #4a7fc4; }
 
@@ -257,6 +268,46 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
 .team.miss { opacity: .15; }
 .team[hidden] { display: none; }
 
+.parts, .legend { display: none; }
+
+/* Bars view: one row per team on the board, with its score split into groups of parts */
+
+.bars .conf .teams { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 4px 6px; place-content: start stretch; }
+.bars .conf .team {
+  display: grid;
+  grid-template-columns: 27px 24px 76px minmax(0, 1fr) 36px;
+  grid-template-areas: "rank logo name parts score";
+  gap: 0 6px;
+  height: 28px;
+  padding: 0 5px;
+  border-radius: 4px;
+  background: none;
+  text-align: left;
+}
+.bars .conf .team[aria-pressed="true"] { background: var(--flag); }
+.bars .conf .team img { grid-area: logo; width: 24px; height: 24px; }
+.bars .conf .team .name { grid-area: name; font-size: 14px; }
+.bars .conf .team .rank, .bars .conf .team .score { position: static; font-size: 13px; text-align: right; }
+.bars .conf .team .rank { grid-area: rank; color: var(--muted); font-size: 12px; }
+.bars .conf .team .score { grid-area: score; }
+.bars .conf .parts { grid-area: parts; display: flex; width: 100%; height: 14px; pointer-events: none; }
+.parts i { flex: none; border-right: 2px solid transparent; background-clip: padding-box !important; }
+.parts i:last-child { border-right: 0; border-radius: 0 4px 4px 0; }
+.bars .legend {
+  grid-column: 1 / -1;
+  justify-self: start;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 16px;
+  padding: 5px 12px;
+  border-radius: 6px;
+  background: var(--card);
+}
+.legend i, .tip li i { display: inline-block; width: 11px; height: 11px; margin-right: 6px; border-radius: 2px; }
+.bars .details .bar i { background: var(--part); }
+.tip ul { margin: 6px 0; padding: 0; list-style: none; }
+.tip li b { float: right; font-variant-numeric: tabular-nums; }
+
 /* Dragging */
 
 .dragging, .dragging * { cursor: grabbing !important; }
@@ -274,12 +325,24 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
   text-align: center;
 }
 
+/* Narrower letters keep the toolbar on one row */
+@media (min-width: 761px) and (max-width: 1140px) {
+  .toolbar { column-gap: 10px; padding-inline: 12px; }
+  .toolbar button, .toolbar select { font: 600 17px/1 var(--display); }
+  .toolbar .actions button { padding: 0 7px; }
+  .toolbar select { padding: 0 4px; }
+  .actions { gap: 5px; }
+}
+
 @media (max-width: 760px) {
   .toolbar { gap: 10px; padding: 10px 12px; }
   .toolbar h1 { font-size: 23px; }
   .brand { flex-direction: row; align-items: center; justify-content: space-between; width: 100%; }
   .count label { margin-right: 2px; }
-  .actions { display: grid; grid-template-columns: 1fr 1fr; margin-left: 0; width: 100%; }
+  .actions { display: grid; grid-template-columns: repeat(6, 1fr); margin-left: 0; width: 100%; }
+  .actions > * { grid-column: span 2; }
+  .views, #sort { order: 1; grid-column: span 3; }
+  .views button { flex: 1; }
 
   main { grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr 36%; }
   .board { grid-row: 1; padding: 10px; gap: 10px; }
