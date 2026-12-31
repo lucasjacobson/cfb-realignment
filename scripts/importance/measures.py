@@ -3,7 +3,7 @@ from collections import defaultdict
 
 import numpy as np
 
-from common import BY_ID, INDEX, LATEST, RAW, SCHOOLS, find_school, find_team, read_csv
+from common import BY_ID, DATA, INDEX, LATEST, RAW, SCHOOLS, find_school, find_team, read_csv
 
 N = len(SCHOOLS)
 
@@ -62,11 +62,22 @@ def tv_draw(games):
 
 
 def score_rating(games, half_life):
-    """SRS-style rating: margin adjusted for opponent and home field, capped at 28 points."""
+    """SRS-style rating: margin adjusted for opponent and home field.
+
+    Blowouts are shrunk by a function that changes smoothly over time (see fit_margins.py), and each
+    season is put on the same scale so that high-scoring years don't count extra.
+    """
+    curve = {r["season"]: (float(r["power"]), float(r["typical_size"])) for r in read_csv(DATA / "margin_curve.csv")}
+
+    def transformed(g):
+        margin = int(g["home_score"]) - int(g["away_score"])
+        power, typical = curve[g["season"]]
+        return np.sign(margin) * ((1 + abs(margin)) ** power - 1) / power / typical
+
     return ridge(
         [[(team_index(g["home_id"]), 1), (team_index(g["away_id"]), -1), (N + 1, 1 - int(g["neutral_site"]))]
          for g in games],
-        [max(-28, min(28, int(g["home_score"]) - int(g["away_score"]))) for g in games],
+        [transformed(g) for g in games],
         [fade(g["season"], half_life) for g in games], 1)
 
 

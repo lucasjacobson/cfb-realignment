@@ -19,6 +19,8 @@ Older seasons count less. A season's weight halves every 25 years for polls, the
 
 These were chosen by judgment, then checked. Against The Athletic's valuations, polls fit best at about 25 years, the draft at about 15 and game scores at about 25, but nearby values do almost as well. For predicting future results alone, 3 to 5 years works best.
 
+The game-score rating gives each team a number so that the difference between two teams, plus home field, matches the scoring margin as closely as possible. Blowouts are shrunk first: a margin m becomes ((1 + m)^p − 1) / p. `fit_margins.py` picks p for each season from the data. It drifts from about 0.7 in the 1910s to about 0.97 now, so modern blowouts count almost in full and early ones count less.
+
 ## Files
 
 | File | Source | Collected by |
@@ -36,6 +38,7 @@ These were chosen by judgment, then checked. Against The Athletic's valuations, 
 | `raw/valuations.csv` | $ millions. [The Athletic, via On3](https://www.on3.com/news/the-athletic-ranks-most-valuable-college-football-programs-top-10-conference-breakdown-entering-2026-season/); [CNBC](https://www.cnbc.com/2025/12/19/cnbc-official-college-sports-valuations-2025-top-75-athletic-programs.html) | By hand |
 | `raw/sagarin.csv` | Jeff Sagarin's ratings, 1998–2025, from a compiled workbook | `import_sagarin.py` |
 | `raw/pageviews.csv` | Wikipedia page views, 2016–2026. Not used in the score: they didn't improve the fan estimate | `fetch_pageviews.py` |
+| `margin_curve.csv` | Fitted from the game scores | `fit_margins.py` |
 | `fans.csv`, `fans_by_metro.csv` | Modeled | `fans.py` |
 | `importance.csv` | | `score.py` |
 
@@ -49,7 +52,7 @@ These were chosen by judgment, then checked. Against The Athletic's valuations, 
 
 On Mac or Linux, activate with `source .venv/bin/activate`.
 
-Run `fans.py` first: `score.py` reads its output. Add `--test` to either to check how reliable the results are. To refresh the raw data, run the `fetch_` and `import_` scripts first. ESPN, Wikipedia and Google Trends change over time, so new downloads won't match these files exactly.
+If `raw/game_history.csv` changes, run `fit_margins.py` before the others. Run `fans.py` before `score.py`: `score.py` reads its output. Add `--test` to either to check how reliable the results are. To refresh the raw data, run the `fetch_` and `import_` scripts first. ESPN, Wikipedia and Google Trends change over time, so new downloads won't match these files exactly.
 
 ## Known limits
 
