@@ -44,6 +44,10 @@ The site also scores each conference from 0 to 100 on two things, using every pa
 
 The 25 games and 750 miles are where each score reaches 50. They were chosen by judgment, to spread out today's conferences. `matchups.py` prepares the data, and the formulas are in `js/app.js`.
 
+## Best team seasons
+
+`season_ratings.py` applies the game-score rating to each season on its own, with no recency weighting, and lists the best team seasons. Ratings are points against that year's average team, so they compare teams with their own era. `season_ratings.py 1989 Houston` breaks one season down by game. It isn't part of the importance score.
+
 ## How Sagarin's ratings work
 
 `sagarin_rebuild.py` rebuilds Jeff Sagarin's ratings from game scores. It isn't part of the importance score. Its settings were tuned on odd seasons and tested on the others, where an FBS team is typically off by about 1 point and 2 to 5 places.
