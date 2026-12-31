@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="css/style.css?v=b063c170">
+  <link rel="stylesheet" href="css/style.css?v=95782af2">
 </head>
 <body>
   <header class="toolbar">
@@ -17,25 +17,27 @@
       <h1>CFB Realignment</h1>
       <a class="about" href="https://github.com/lucasjacobson/cfb-realignment/blob/main/data/README.md" target="_blank" rel="noopener">About the scores</a>
     </div>
-    <div class="count" role="group" aria-label="Number of conferences">
-      <label for="count">Conferences</label>
-      <button type="button" id="fewer" aria-label="Remove last conference">−</button>
-      <input id="count" type="number" min="1" max="40" inputmode="numeric">
-      <button type="button" id="more" aria-label="Add a conference">+</button>
+    <div class="views" role="group" aria-label="View">
+      <button type="button" data-view="tiles" title="Each team as a tile">Tiles</button>
+      <button type="button" data-view="bars" title="What makes up each team's score">Scores</button>
+      <button type="button" data-view="games" title="Games each pair of teams has played">Games</button>
+      <button type="button" data-view="miles" title="Miles between each pair of campuses">Distance</button>
+    </div>
+    <div class="setup">
+      <select id="reset" aria-label="Load a season's real conferences" title="Set up the real conferences of any season"><option value="">Season…</option></select>
+      <div class="count" role="group" aria-label="Number of conferences">
+        <label for="count">Conferences</label>
+        <button type="button" id="fewer" aria-label="Remove last conference">−</button>
+        <input id="count" type="number" min="1" max="40" inputmode="numeric">
+        <button type="button" id="more" aria-label="Add a conference">+</button>
+      </div>
+    </div>
+    <div class="actions">
+      <button type="button" id="sort" title="Put the conferences with the highest average score first">Sort by score</button>
+      <button type="button" id="clear" title="Take every team out of its conference">Clear board</button>
+      <button type="button" id="undo">Undo</button>
     </div>
     <input type="search" id="search" autocomplete="off" placeholder="Find a team" aria-label="Find a team">
-    <div class="actions">
-      <div class="views" role="group" aria-label="View">
-        <button type="button" data-view="tiles">Tiles</button>
-        <button type="button" data-view="bars">Bars</button>
-        <button type="button" data-view="games">Games</button>
-        <button type="button" data-view="miles">Miles</button>
-      </div>
-      <button type="button" id="undo">Undo</button>
-      <button type="button" id="sort">Sort by average</button>
-      <button type="button" id="clear">Clear board</button>
-      <select id="reset" aria-label="Reset to a season's real conferences"><option value="">Reset to…</option></select>
-    </div>
   </header>
 
   <main>
@@ -83,6 +85,6 @@
   <script src="js/fcs.js?v=e00dc844"></script>
   <script src="js/matchups.js?v=d7c743bd"></script>
   <script src="js/seasons.js?v=d8dc1fc4"></script>
-  <script src="js/app.js?v=8f0816e0"></script>
+  <script src="js/app.js?v=a187625d"></script>
 </body>
 </html>

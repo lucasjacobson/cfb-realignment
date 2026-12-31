@@ -105,11 +105,24 @@ const shortName = (t) => SHORT_NAMES[t.school] ?? t.school;
 // ---------- Conference scores ----------
 // Both run from 0 to 100 and look at every pair of teams in a conference.
 
-// The grid views: what each cell shows for a pair of teams, and the value that gets the darkest shade
+// The grid views: what each cell shows for a pair of teams, how strongly to color it from 0 to 1, and the
+// values to show in the legend. Color marks a good fit: many games, or few miles.
 const GRIDS = {
-  games: { value: (a, b) => meetings(a, b), darkest: 100, title: "Games played since 1869" },
-  miles: { value: (a, b) => Math.round(miles(a, b)), darkest: 2500, title: "Miles between campuses" },
+  games: {
+    title: "Games played since 1869",
+    value: (a, b) => meetings(a, b),
+    shade: (games) => Math.min(games / 100, 1),
+    steps: ["0", "25", "50", "75", "100+"],
+  },
+  miles: {
+    title: "Miles between campuses",
+    value: (a, b) => Math.round(miles(a, b)),
+    // Halves every 400 miles, because most pairs are close and an even fade would make them look alike
+    shade: (distance) => 0.5 ** (distance / 400),
+    steps: ["0", "200", "400", "800", "1600"],
+  },
 };
+const shadePercent = (grid, value) => `${grid.shade(value) * 100}%`;
 const HISTORY_HALF = 25; // average meetings per pair that score 50; each further 25 halves the gap to 100
 const COMPACT_HALF = 750; // average miles between campuses that score 50; each further 750 halves the score
 
@@ -331,7 +344,7 @@ function tint(node, score) {
 
 const explanations = new WeakMap(); // element -> what its pop-up says
 
-// The Bars view splits each score into groups of parts. Same order as --group-1 to --group-4 in the CSS.
+// The Scores view ("bars" in the code) splits each score into groups of parts. Same order as --group-1 to --group-4 in the CSS.
 const PART_GROUPS = ["Football", "Money", "Fans", "Academics"];
 const groupColor = (group) => `var(--group-${PART_GROUPS.indexOf(group) + 1})`;
 
@@ -417,7 +430,7 @@ function conferenceCard(conf, teamIds) {
 }
 
 /** A row and a column for every team, with a number for each pair. */
-function pairGrid({ value, darkest }, teamIds) {
+function pairGrid(grid, teamIds) {
   const corner = el("span");
   const columns = teamIds.map((id) => {
     const { school } = teamById.get(id);
@@ -427,10 +440,10 @@ function pairGrid({ value, darkest }, teamIds) {
     tiles.get(a),
     ...teamIds.map((b) => {
       if (a === b) return el("span", { className: "cell self" });
-      const shown = value(a, b);
+      const shown = grid.value(a, b);
       const games = meetings(a, b);
       const cell = el("span", { className: shown ? "cell" : "cell zero", textContent: shown });
-      cell.style.setProperty("--shade", `${Math.min(shown / darkest, 1) * 100}%`);
+      cell.style.setProperty("--shade", shadePercent(grid, shown));
       explanations.set(cell, {
         title: `${teamById.get(a).school} and ${teamById.get(b).school}`,
         about: games ? series(a, b) : "No games on record",
@@ -479,8 +492,14 @@ const legend = el("div", { className: "legend" }, ...PART_GROUPS.map((group) => 
   return el("span", { title: parts.map((p) => `${p.title} (${p.weight}%)`).join("\n") }, swatch, `${group} (${weight}%)`);
 }));
 
-const gridLegend = ({ title, darkest }) => el("div", { className: "legend" }, el("span", { textContent: title }),
-  el("span", {}, "0", el("i", { className: "ramp" }), `${darkest.toLocaleString("en-US")}+`));
+function gridLegend(grid) {
+  const steps = grid.steps.map((step) => {
+    const sample = el("b", { className: "step", textContent: step });
+    sample.style.setProperty("--shade", shadePercent(grid, parseInt(step)));
+    return sample;
+  });
+  return el("div", { className: "legend" }, el("span", { textContent: grid.title }), el("span", { className: "steps" }, ...steps));
+}
 
 const teamCount = (n) => `${n} ${n === 1 ? "team" : "teams"}`;
 
@@ -514,7 +533,7 @@ function render() {
   renderDetails();
 }
 
-/** The browser's own tooltip, except where the Bars view has a pop-up. */
+/** The browser's own tooltip, except where the Scores view has a pop-up. */
 function renderTitles() {
   for (const tile of tiles.values()) tile.title = boardView === "bars" && tile.closest(".conf") ? "" : tile.dataset.about;
 }
@@ -790,7 +809,7 @@ $("sort").addEventListener("click", () => {
 $("clear").addEventListener("click", () => change((s) => {
   for (const [team, conf] of Object.entries(s.placement)) if (!(conf in GROUPS)) release(s, team);
 }, "All teams removed from conferences"));
-// Picking a year resets the board right away, then the menu goes back to saying "Reset to…".
+// Picking a year resets the board right away, then the menu goes back to saying "Season…".
 for (const year of [SEASON, ...Object.keys(PAST_SEASONS).map(Number).sort((a, b) => b - a)]) {
   $("reset").append(el("option", { value: year, textContent: year }));
 }
@@ -798,7 +817,7 @@ $("reset").addEventListener("change", () => {
   const year = Number($("reset").value);
   $("reset").value = "";
   if (!year) return;
-  change((s) => Object.assign(s, defaultState(year)), `Reset to ${year} conferences`);
+  change((s) => Object.assign(s, defaultState(year)), `Loaded the ${year} conferences`);
   board.scrollTop = 0;
 });
 $("search").addEventListener("input", renderSearch);
