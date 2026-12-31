@@ -28,7 +28,7 @@ body {
 
 h1, h2 { margin: 0; font-family: var(--display); font-weight: 700; line-height: 1.1; }
 
-button, input { font: inherit; color: inherit; }
+button, input, select { font: inherit; color: inherit; }
 button { cursor: pointer; }
 button:disabled { opacity: .45; cursor: default; }
 :focus-visible { outline: 3px solid var(--flag); outline-offset: 2px; }
@@ -54,14 +54,16 @@ button:disabled { opacity: .45; cursor: default; }
 }
 .brand { display: flex; flex-direction: column; gap: 2px; }
 .toolbar h1 { font-size: 26px; }
-.toolbar button, .count input {
+.toolbar button, .toolbar select, .count input {
   height: 38px;
   border: 1px solid rgb(255 255 255 / 28%);
   border-radius: 6px;
   background: transparent;
 }
 .toolbar button { padding: 0 14px; }
-.toolbar button:hover:enabled { background: rgb(255 255 255 / 12%); }
+.toolbar select { padding: 0 8px; cursor: pointer; }
+.toolbar option { color: var(--ink); background: #fff; }
+.toolbar select:hover, .toolbar button:hover:enabled { background: rgb(255 255 255 / 12%); }
 
 .count { display: flex; align-items: center; gap: 6px; }
 .count label { margin-right: 6px; }

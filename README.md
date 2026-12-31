@@ -8,6 +8,7 @@ Build your own college football conferences. Pick how many conferences there are
 - **Scores:** the bold number on each team is its importance score, from 0 to 100, and the other number is its national rank. Each conference shows its average and total, which update as teams move. **Sort by average** puts the strongest conferences first.
 - **Shared history and compactness:** each conference also gets a 0–100 score for how often its teams have played each other, and one for how close together their campuses are. Hover over either (or tap it) for the details.
 - **Conferences:** set the number at the top, click a name to rename it, or press × to remove one. Teams from removed conferences go to **No conference**.
+- **Reset to…** restores the real conferences of any season since 1978. Schools that have since left FBS, like Idaho, come back for the seasons they were in it. They have no score and don't count in averages. Teams that were independent, or not yet in FBS, go to **No conference**. Undo brings your board back.
 
 The board is saved in your browser.
 

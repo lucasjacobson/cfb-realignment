@@ -7,23 +7,36 @@ const MAX_UNDO = 100;
 const $ = (id) => document.getElementById(id);
 const board = $("board");
 const pool = $("pool");
-const teamById = new Map(TEAMS.map((t) => [t.id, t]));
-const scoreOf = (id) => SCORES[id] ?? 0;
+// TEAMS are in FBS today and have scores. FORMER_TEAMS have left it, have no score, and only
+// appear after resetting to a season they were in FBS.
+const teamById = new Map([...TEAMS, ...FORMER_TEAMS].map((t) => [t.id, t]));
+const isFormer = (id) => !(id in SCORES);
+const scoreOf = (id) => SCORES[id];
 const ranked = [...TEAMS].sort((a, b) => scoreOf(b.id) - scoreOf(a.id));
 const rankOf = new Map(ranked.map((t, i) => [t.id, i + 1]));
+
+/** Average score of the teams that have one, or null if none do. */
+function averageScore(teamIds) {
+  const scores = teamIds.filter((id) => !isFormer(id)).map(scoreOf);
+  return scores.length ? scores.reduce((sum, x) => sum + x, 0) / scores.length : null;
+}
 
 // Names too long for one line of a tile. The full name still shows on hover and works in search.
 const SHORT_NAMES = {
   "Arkansas State": "Arkansas St.",
+  "Cal State Fullerton": "CS Fullerton",
   "Central Michigan": "C. Michigan",
   "Coastal Carolina": "Coastal Caro.",
   "Eastern Michigan": "E. Michigan",
   "Florida Atlantic": "FAU",
   "Florida International": "FIU",
   "Georgia Southern": "Ga. Southern",
+  "Illinois State": "Illinois St.",
+  "Indiana State": "Indiana St.",
   "Jacksonville State": "Jax State",
   "James Madison": "JMU",
   "Kennesaw State": "Kennesaw St.",
+  "Long Beach State": "Long Beach St.",
   "Louisiana Tech": "La. Tech",
   "Massachusetts": "UMass",
   "Middle Tennessee": "Middle Tenn.",
@@ -36,9 +49,15 @@ const SHORT_NAMES = {
   "San Diego State": "San Diego St.",
   "San José State": "San José St.",
   "South Alabama": "S. Alabama",
+  "Southern Illinois": "S. Illinois",
+  "Tennessee State": "Tenn. State",
+  "Texas-Arlington": "UT Arlington",
   "Washington State": "Wash. State",
+  "Western Carolina": "W. Carolina",
   "Western Kentucky": "W. Kentucky",
   "Western Michigan": "W. Michigan",
+  "Wichita State": "Wichita St.",
+  "William & Mary": "Wm. & Mary",
 };
 const shortName = (t) => SHORT_NAMES[t.school] ?? t.school;
 
@@ -85,16 +104,30 @@ function pairScores(teamIds) {
 // ---------- State ----------
 // conferences: [{ id, name }], in board order
 // placement:   { teamId: conferenceId }; a team with no entry has no conference
+// former:      [teamId] of the former FBS teams on the board
 
 let state = load() ?? defaultState();
 const undoStack = [];
 const selected = new Set();
 let viewed = null; // id of the team in the details box
 
-function defaultState() {
+/** The real conferences of a season, strongest first. */
+function defaultState(season = SEASON) {
   const placement = {};
-  for (const t of TEAMS) if (t.conference) placement[t.id] = t.conference;
-  const start = { conferences: DEFAULT_CONFERENCES.map((c) => ({ ...c })), placement };
+  let former = [];
+  let conferences;
+  if (season === SEASON) {
+    conferences = DEFAULT_CONFERENCES.map((c) => ({ ...c }));
+    for (const t of TEAMS) if (t.conference) placement[t.id] = t.conference;
+  } else {
+    former = Object.values(PAST_SEASONS[season]).flat().filter(isFormer);
+    conferences = Object.entries(PAST_SEASONS[season]).filter(([name]) => name).map(([name, teamIds]) => {
+      const id = `${season} ${name}`;
+      for (const team of teamIds) placement[team] = id;
+      return { id, name };
+    });
+  }
+  const start = { conferences, placement, former };
   sortByAverage(start);
   return start;
 }
@@ -102,8 +135,8 @@ function defaultState() {
 /** Order conferences from highest to lowest average score, with empty ones last. */
 function sortByAverage(s) {
   const average = new Map(s.conferences.map((c) => {
-    const scores = TEAMS.filter((t) => s.placement[t.id] === c.id).map((t) => scoreOf(t.id));
-    return [c.id, scores.length ? scores.reduce((sum, x) => sum + x, 0) / scores.length : -1];
+    const members = Object.keys(s.placement).filter((id) => s.placement[id] === c.id);
+    return [c.id, averageScore(members) ?? (members.length ? -1 : -2)];
   }));
   s.conferences.sort((a, b) => average.get(b.id) - average.get(a.id));
 }
@@ -120,7 +153,8 @@ function load() {
     for (const [team, conf] of Object.entries(saved.placement)) {
       if (teamById.has(team) && ids.has(conf)) placement[team] = conf;
     }
-    return { conferences, placement };
+    const former = (saved.former ?? []).filter((id) => teamById.has(id) && isFormer(id));
+    return { conferences, placement, former };
   } catch {
     return null; // nothing saved, or unreadable
   }
@@ -208,27 +242,36 @@ function el(tag, props = {}, ...children) {
 
 // ESPN's image resizer; 128px stays sharp on high-density screens.
 const logoUrl = (id) =>
-  `https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500/${id}.png&w=128&h=128`;
+  `https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500/${teamById.get(id).logo ?? id}.png&w=128&h=128`;
+
+/** Shade by score: red at 0, white at 50 (about the average power conference team), blue at 100. */
+function tint(node, score) {
+  const fromMiddle = (score - 50) / 50;
+  node.style.setProperty("--tint", fromMiddle > 0 ? "var(--high)" : "var(--low)");
+  node.style.setProperty("--strength", `${Math.abs(fromMiddle) * 100}%`);
+  return node;
+}
 
 const explanations = new WeakMap(); // element -> what its pop-up says
 
 // Team tiles are created once and moved between conferences, so logos never reload.
+// Former teams' logos wait until they are first shown.
 const tiles = new Map(
-  TEAMS.map((t) => {
-    const img = el("img", { src: logoUrl(t.id), alt: "", draggable: false });
+  [...teamById.values()].map((t) => {
+    const former = isFormer(t.id);
+    const about = former ? "No longer in FBS, so not scored" : `Importance score ${scoreOf(t.id).toFixed(1)}, ranked ${rankOf.get(t.id)} of ${TEAMS.length}`;
+    const img = el("img", { alt: "", draggable: false, loading: former ? "lazy" : "eager" });
+    img.src = logoUrl(t.id);
     const tile = el(
       "button",
-      { type: "button", className: "team", title: `${t.school} ${t.mascot}\nImportance score ${scoreOf(t.id).toFixed(1)}, ranked ${rankOf.get(t.id)} of ${TEAMS.length}` },
+      { type: "button", className: "team", title: `${t.school} ${t.mascot}\n${about}` },
       img,
       el("span", { className: shortName(t).length > 12 ? "name long" : "name", textContent: shortName(t) }),
-      el("span", { className: "score", textContent: scoreOf(t.id).toFixed(1) }),
-      el("span", { className: "rank", textContent: `#${rankOf.get(t.id)}` })
+      el("span", { className: "score", textContent: former ? "–" : scoreOf(t.id).toFixed(1) }),
+      el("span", { className: "rank", textContent: former ? "" : `#${rankOf.get(t.id)}` })
     );
     tile.dataset.team = t.id;
-    // Tint: red at 0, white at 50 (about the average power conference team), blue at 100
-    const fromMiddle = (scoreOf(t.id) - 50) / 50;
-    tile.style.setProperty("--tint", fromMiddle > 0 ? "var(--high)" : "var(--low)");
-    tile.style.setProperty("--strength", `${Math.abs(fromMiddle) * 100}%`);
+    tint(tile, scoreOf(t.id) ?? 50);
     return [t.id, tile];
   })
 );
@@ -252,12 +295,13 @@ function conferenceCard(conf, teamIds) {
   remove.disabled = state.conferences.length === 1;
   remove.addEventListener("click", () => change((s) => dropConferences(s, [conf]), `${conf.name} removed`));
 
-  const total = teamIds.reduce((sum, id) => sum + scoreOf(id), 0);
+  const average = averageScore(teamIds);
+  const total = teamIds.reduce((sum, id) => sum + (scoreOf(id) ?? 0), 0);
   const stats = el(
     "div",
     { className: "stats" },
     el("span", { textContent: teamCount(teamIds.length) }),
-    el("span", {}, "Average ", el("b", { textContent: teamIds.length ? (total / teamIds.length).toFixed(1) : "–" })),
+    el("span", {}, "Average ", el("b", { textContent: average?.toFixed(1) ?? "–" })),
     el("span", {}, "Total ", el("b", { textContent: total.toFixed(1) })),
     pairStats(conf, teamIds)
   );
@@ -303,8 +347,8 @@ const teamCount = (n) => `${n} ${n === 1 ? "team" : "teams"}`;
 function render() {
   const members = new Map(state.conferences.map((c) => [c.id, []]));
   const unplaced = [];
-  // Going through teams best first leaves every group sorted by score.
-  for (const t of ranked) (members.get(state.placement[t.id]) ?? unplaced).push(t.id);
+  // Going through teams best first leaves every group sorted by score, with former teams last.
+  for (const t of [...ranked, ...FORMER_TEAMS.filter((f) => state.former.includes(f.id))]) (members.get(state.placement[t.id]) ?? unplaced).push(t.id);
 
   const scroll = board.scrollTop;
   $("pool-teams").replaceChildren(...unplaced.map((id) => tiles.get(id)));
@@ -330,6 +374,7 @@ function renderSelection() {
 /** The figures behind the viewed team's score. Before a team is chosen, the same rows without figures. */
 function renderDetails() {
   const team = teamById.get(viewed);
+  const former = team && isFormer(viewed);
   const conference = state.conferences.find((c) => c.id === state.placement[viewed])?.name ?? "No conference";
   const close = el("button", { type: "button", className: "remove", textContent: "×", title: "Close" });
   close.setAttribute("aria-label", "Close school details");
@@ -340,7 +385,7 @@ function renderDetails() {
     head.append(
       el("img", { src: logoUrl(team.id), alt: "" }),
       el("div", {}, el("h2", { textContent: team.school }), el("p", { textContent: team.mascot }), el("p", { textContent: conference })),
-      el("div", { className: "overall" }, el("b", { textContent: scoreOf(team.id).toFixed(1) }), el("span", { textContent: `#${rankOf.get(team.id)} of ${TEAMS.length}` })),
+      el("div", { className: "overall" }, el("b", { textContent: former ? "–" : scoreOf(team.id).toFixed(1) }), el("span", { textContent: former ? "Left FBS" : `#${rankOf.get(team.id)} of ${TEAMS.length}` })),
       close
     );
   } else {
@@ -348,7 +393,7 @@ function renderDetails() {
   }
 
   const rows = PARTS.map((part, i) => {
-    const [figure, value, rank] = team ? DETAILS[team.id][i] : ["–", 0, null];
+    const [figure, value, rank, detail] = DETAILS[viewed]?.[i] ?? ["–", 0, null];
     const bar = el("i");
     bar.style.width = `${value}%`;
     const row = el(
@@ -360,12 +405,11 @@ function renderDetails() {
       el("td", { className: "value" }, el("span", { className: "bar" }, bar)),
       el("td", { className: "place", textContent: rank ? `#${rank}` : "–" })
     );
-    const note = team && DETAILS[team.id][i][3];
     explanations.set(row, {
       title: part.title,
       about: part.about,
-      note: note && `${team.school}: ${note}`,
-      share: `${part.weight}% of the score.` + (team ? ` ${team.school} gets ${value} out of 100.` : ""),
+      note: detail && `${team.school}: ${detail}`,
+      share: `${part.weight}% of the score.` + (former ? ` ${team.school} isn't scored because it has left FBS.` : team ? ` ${team.school} gets ${value} out of 100.` : ""),
     });
     row.setAttribute("aria-describedby", "tip");
     return row;
@@ -415,7 +459,7 @@ const plain = (s) => s.normalize("NFD").replace(/[^\p{L}\p{N}& ]/gu, "").toLower
 /** Hide non-matching teams in the pool; fade them on the board. */
 function renderSearch() {
   const query = plain($("search").value.trim());
-  for (const t of TEAMS) {
+  for (const t of teamById.values()) {
     const miss = query !== "" && !plain(`${t.school} ${t.mascot} ${t.abbr} ${shortName(t)}`).includes(query);
     const tile = tiles.get(t.id);
     tile.hidden = miss && !state.placement[t.id];
@@ -581,8 +625,17 @@ $("sort").addEventListener("click", () => {
   board.scrollTop = 0;
 });
 $("clear").addEventListener("click", () => change((s) => (s.placement = {}), "All teams removed from conferences"));
-$("reset").textContent = `Reset to ${SEASON}`;
-$("reset").addEventListener("click", () => change((s) => Object.assign(s, defaultState()), `Reset to ${SEASON} conferences`));
+// Picking a year resets the board right away, then the menu goes back to saying "Reset to…".
+for (const year of [SEASON, ...Object.keys(PAST_SEASONS).map(Number).sort((a, b) => b - a)]) {
+  $("reset").append(el("option", { value: year, textContent: year }));
+}
+$("reset").addEventListener("change", () => {
+  const year = Number($("reset").value);
+  $("reset").value = "";
+  if (!year) return;
+  change((s) => Object.assign(s, defaultState(year)), `Reset to ${year} conferences`);
+  board.scrollTop = 0;
+});
 $("search").addEventListener("input", renderSearch);
 
 // Hovering with a mouse, tabbing to an element or tapping it (which focuses it) shows its explanation.
