@@ -42,6 +42,46 @@ const SHORT_NAMES = {
 };
 const shortName = (t) => SHORT_NAMES[t.school] ?? t.school;
 
+// ---------- Conference scores ----------
+// Both run from 0 to 100 and look at every pair of teams in a conference.
+
+const HISTORY_HALF = 25; // average meetings per pair that score 50; each further 25 halves the gap to 100
+const COMPACT_HALF = 750; // average miles between campuses that score 50; each further 750 halves the score
+
+const meetings = (a, b) => MEETINGS[a]?.[b] ?? MEETINGS[b]?.[a] ?? 0;
+
+/** Straight-line miles between two campuses. */
+function miles(a, b) {
+  const [lat1, lon1, lat2, lon2] = [...CAMPUSES[a], ...CAMPUSES[b]].map((x) => (x * Math.PI) / 180);
+  const h = Math.sin((lat2 - lat1) / 2) ** 2 + Math.cos(lat1) * Math.cos(lat2) * Math.sin((lon2 - lon1) / 2) ** 2;
+  return 2 * 3959 * Math.asin(Math.sqrt(h));
+}
+
+/** Shared history and compactness of a group of teams, or null with fewer than two. */
+function pairScores(teamIds) {
+  let pairs = 0, games = 0, distance = 0, never = 0;
+  let mostPlayed = { games: -1 }, farthest = { miles: -1 };
+  teamIds.forEach((a, i) => {
+    for (const b of teamIds.slice(i + 1)) {
+      const met = meetings(a, b);
+      const apart = miles(a, b);
+      pairs++;
+      games += met;
+      distance += apart;
+      if (!met) never++;
+      if (met > mostPlayed.games) mostPlayed = { a, b, games: met };
+      if (apart > farthest.miles) farthest = { a, b, miles: apart };
+    }
+  });
+  if (!pairs) return null;
+  const averageGames = games / pairs, averageMiles = distance / pairs;
+  return {
+    history: 100 * (1 - 0.5 ** (averageGames / HISTORY_HALF)),
+    compactness: 100 * 0.5 ** (averageMiles / COMPACT_HALF),
+    averageGames, averageMiles, pairs, never, mostPlayed, farthest,
+  };
+}
+
 // ---------- State ----------
 // conferences: [{ id, name }], in board order
 // placement:   { teamId: conferenceId }; a team with no entry has no conference
@@ -170,6 +210,8 @@ function el(tag, props = {}, ...children) {
 const logoUrl = (id) =>
   `https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500/${id}.png&w=128&h=128`;
 
+const explanations = new WeakMap(); // element -> what its pop-up says
+
 // Team tiles are created once and moved between conferences, so logos never reload.
 const tiles = new Map(
   TEAMS.map((t) => {
@@ -216,7 +258,8 @@ function conferenceCard(conf, teamIds) {
     { className: "stats" },
     el("span", { textContent: teamCount(teamIds.length) }),
     el("span", {}, "Average ", el("b", { textContent: teamIds.length ? (total / teamIds.length).toFixed(1) : "–" })),
-    el("span", {}, "Total ", el("b", { textContent: total.toFixed(1) }))
+    el("span", {}, "Total ", el("b", { textContent: total.toFixed(1) })),
+    pairStats(conf, teamIds)
   );
   const card = el(
     "section",
@@ -228,6 +271,31 @@ function conferenceCard(conf, teamIds) {
   card.dataset.conf = conf.id;
   card.setAttribute("aria-label", conf.name);
   return card;
+}
+
+/** The two pair scores, each with a pop-up explaining it. */
+function pairStats(conf, teamIds) {
+  const s = pairScores(teamIds);
+  const names = ({ a, b }) => `${teamById.get(a).school} and ${teamById.get(b).school}`;
+  const stat = (label, value, about, note) => {
+    const shown = s ? value.toFixed(1) : "–";
+    const button = el("button", { type: "button", className: "pair-stat" }, `${label} `, el("b", { textContent: shown }));
+    button.setAttribute("aria-describedby", "tip");
+    explanations.set(button, { title: label, about, note, share: s ? `${conf.name} scores ${shown} out of 100.` : "Needs at least two teams." });
+    return button;
+  };
+  return el(
+    "div",
+    { className: "pair-stats" },
+    stat("Shared history", s?.history,
+      `How often these teams have played each other since 1869. An average of ${HISTORY_HALF} meetings for every pair of teams scores 50, and more brings it closer to 100. Source: CollegeFootballData, which is missing many games from schools' years in lower divisions.`,
+      s && `Average: ${s.averageGames.toFixed(1)} meetings per pair. ` +
+        (s.mostPlayed.games ? `Most: ${names(s.mostPlayed)}, ${s.mostPlayed.games}. ` : "") +
+        `Pairs that have never met: ${s.never} of ${s.pairs}.`),
+    stat("Compactness", s?.compactness,
+      `How close together the campuses are, in a straight line. An average of ${COMPACT_HALF} miles between every pair of teams scores 50, and closer brings it nearer to 100.`,
+      s && `Average: ${Math.round(s.averageMiles).toLocaleString("en-US")} miles apart. Farthest: ${names(s.farthest)}, ${Math.round(s.farthest.miles).toLocaleString("en-US")} miles.`)
+  );
 }
 
 const teamCount = (n) => `${n} ${n === 1 ? "team" : "teams"}`;
@@ -292,7 +360,13 @@ function renderDetails() {
       el("td", { className: "value" }, el("span", { className: "bar" }, bar)),
       el("td", { className: "place", textContent: rank ? `#${rank}` : "–" })
     );
-    row.dataset.part = i;
+    const note = team && DETAILS[team.id][i][3];
+    explanations.set(row, {
+      title: part.title,
+      about: part.about,
+      note: note && `${team.school}: ${note}`,
+      share: `${part.weight}% of the score.` + (team ? ` ${team.school} gets ${value} out of 100.` : ""),
+    });
     row.setAttribute("aria-describedby", "tip");
     return row;
   });
@@ -302,20 +376,28 @@ function renderDetails() {
   hideTip();
 }
 
-/** Pop up how a row's part of the score is calculated, beside the box or, on phones, above the row. */
-function showTip(row) {
-  const part = PARTS[row.dataset.part];
-  const team = teamById.get(viewed);
-  const [, value, , note] = team ? DETAILS[team.id][row.dataset.part] : [];
-  const share = `${part.weight}% of the score.` + (team ? ` ${team.school} gets ${value} out of 100.` : "");
+/** Pop up an element's explanation: beside a row of the details box if there's room, else above or below it. */
+function showTip(target) {
+  const { title, about, note, share } = explanations.get(target);
   const tip = $("tip");
-  tip.replaceChildren(el("h3", { textContent: part.title }), el("p", { textContent: part.about }), ...(note ? [el("p", { className: "note", textContent: `${team.school}: ${note}` })] : []), el("p", { className: "share", textContent: share }));
+  tip.replaceChildren(
+    el("h3", { textContent: title }),
+    el("p", { textContent: about }),
+    ...(note ? [el("p", { className: "note", textContent: note })] : []),
+    el("p", { className: "share", textContent: share })
+  );
   tip.hidden = false;
-  const box = row.getBoundingClientRect();
-  const beside = box.right + 24 + tip.offsetWidth <= innerWidth;
-  const top = beside ? box.top + box.height / 2 - tip.offsetHeight / 2 : box.top - tip.offsetHeight - 6;
-  tip.style.left = `${beside ? box.right + 24 : (innerWidth - tip.offsetWidth) / 2}px`;
-  tip.style.top = `${Math.max(8, Math.min(top, innerHeight - tip.offsetHeight - 8))}px`;
+  const box = target.getBoundingClientRect();
+  const { offsetWidth: width, offsetHeight: height } = tip;
+  const isRow = target.matches("tr");
+  let left = isRow ? (innerWidth - width) / 2 : box.left;
+  let top = isRow || box.bottom + 6 + height > innerHeight ? box.top - height - 6 : box.bottom + 6;
+  if (isRow && box.right + 24 + width <= innerWidth) {
+    left = box.right + 24;
+    top = box.top + box.height / 2 - height / 2;
+  }
+  tip.style.left = `${Math.max(8, Math.min(left, innerWidth - width - 8))}px`;
+  tip.style.top = `${Math.max(8, Math.min(top, innerHeight - height - 8))}px`;
 }
 
 function hideTip() {
@@ -503,16 +585,21 @@ $("reset").textContent = `Reset to ${SEASON}`;
 $("reset").addEventListener("click", () => change((s) => Object.assign(s, defaultState()), `Reset to ${SEASON} conferences`));
 $("search").addEventListener("input", renderSearch);
 
-// Hovering with a mouse, tabbing to a row or tapping it (which focuses it) explains that part of the score.
-const partRow = (e) => e.target.closest("tr[data-part]");
-$("details").addEventListener("pointerover", (e) => {
-  if (e.pointerType !== "mouse" || drag?.active) return;
-  if (partRow(e)) showTip(partRow(e));
-  else hideTip();
-});
-$("details").addEventListener("pointerleave", (e) => e.pointerType === "mouse" && hideTip());
-$("details").addEventListener("focusin", (e) => partRow(e) && showTip(partRow(e)));
-$("details").addEventListener("focusout", hideTip);
-$("details").addEventListener("scroll", hideTip);
+// Hovering with a mouse, tabbing to an element or tapping it (which focuses it) shows its explanation.
+const explained = (e) => {
+  const target = e.target.closest("#details tbody tr, .pair-stat");
+  return explanations.has(target) ? target : null;
+};
+for (const pane of [$("details"), board]) {
+  pane.addEventListener("pointerover", (e) => {
+    if (e.pointerType !== "mouse" || drag?.active) return;
+    if (explained(e)) showTip(explained(e));
+    else hideTip();
+  });
+  pane.addEventListener("pointerleave", (e) => e.pointerType === "mouse" && hideTip());
+  pane.addEventListener("focusin", (e) => explained(e) && showTip(explained(e)));
+  pane.addEventListener("focusout", hideTip);
+  pane.addEventListener("scroll", hideTip);
+}
 
 render();

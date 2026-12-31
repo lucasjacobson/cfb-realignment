@@ -23,6 +23,15 @@ These half-lives were chosen by judgment, then checked. Against The Athletic's v
 
 The game-score rating gives each team a number so that the difference between two teams, plus home field, matches the scoring margin as closely as possible. Blowouts are shrunk first: a margin m becomes ((1 + m)^p − 1) / p. `fit_margins.py` picks p for each season from the data. It drifts from about 0.7 in the 1910s to about 0.97 now, so modern blowouts count almost in full and early ones count less.
 
+## Conference scores
+
+The site also scores each conference from 0 to 100 on two things, using every pair of its teams. Neither is part of the importance score.
+
+- **Shared history:** 100 × (1 − 0.5^(g / 25)), where g is the average number of games each pair has played since 1869.
+- **Compactness:** 100 × 0.5^(d / 750), where d is the average straight-line distance in miles between each pair of campuses.
+
+The 25 games and 750 miles are where each score reaches 50. They were chosen by judgment, to spread out today's conferences. `matchups.py` prepares the data, and the formulas are in `js/app.js`.
+
 ## Files
 
 | File | Source | Collected by |
@@ -40,6 +49,7 @@ The game-score rating gives each team a number so that the difference between tw
 | `raw/valuations.csv` | $ millions. [The Athletic, via On3](https://www.on3.com/news/the-athletic-ranks-most-valuable-college-football-programs-top-10-conference-breakdown-entering-2026-season/); [CNBC](https://www.cnbc.com/2025/12/19/cnbc-official-college-sports-valuations-2025-top-75-athletic-programs.html) | By hand |
 | `raw/sagarin.csv` | Jeff Sagarin's ratings, 1998–2025, from a compiled workbook | `import_sagarin.py` |
 | `raw/pageviews.csv` | Wikipedia page views, 2016–2026. Not used in the score: they didn't improve the fan estimate | `fetch_pageviews.py` |
+| `js/matchups.js` for the site | Counted from `raw/game_history.csv` and `raw/campus_locations.csv` | `matchups.py` |
 | `margin_curve.csv` | Fitted from the game scores | `fit_margins.py` |
 | `fans.csv`, `fans_by_metro.csv` | Modeled | `fans.py` |
 | `importance.csv`, and `js/scores.js` and `js/details.js` for the site | | `score.py` |
@@ -58,6 +68,7 @@ If `raw/game_history.csv` changes, run `fit_margins.py` before the others. Run `
 
 ## Known limits
 
+- **Game history is thin for lower divisions.** Schools that joined FBS recently have many earlier games missing. It lists 9 meetings between Sam Houston and Texas State, for example, though they shared conferences for decades.
 - **Fans are modeled, not surveyed.** When a team Silver counted is hidden from the model, the prediction is typically off by about 1.7x. Team strength alone does slightly better on totals; the model's use is showing where fans are.
 - **Valuations cover 68 football programs and 75 departments.** The rest are predicted and capped at the lowest published value. The `_estimated` columns mark them.
 - **TV uses assumed audiences per network,** not ratings.

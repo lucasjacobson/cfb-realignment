@@ -172,6 +172,9 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
   font-variant-numeric: tabular-nums;
 }
 .stats b { color: var(--ink); font-weight: 600; }
+.pair-stats { display: flex; flex-wrap: wrap; gap: 0 16px; width: 100%; }
+.pair-stat { padding: 0; border: 0; background: none; cursor: help; }
+.pair-stat:hover { color: var(--ink); }
 .conf-name {
   flex: 1;
   min-width: 0;
