@@ -1,13 +1,18 @@
 """Look up academic rankings and campus locations on Wikipedia.
 
 -> data/raw/academic_rankings.csv, data/raw/campus_locations.csv
-Article titles come from data/schools.csv. Ranking ranges such as 601-700 are stored as their midpoint.
+With --fcs: the same for FCS schools -> data/raw/fcs_academic_rankings.csv, data/raw/fcs_campus_locations.csv
+
+Article titles come from data/schools.csv and data/fcs_schools.csv. Ranking ranges such as 601-700 are stored as their midpoint.
 """
 import re
+import sys
 
 from common import DATA, RAW, read_csv, wikipedia, write_csv
 
 LISTS = ["USNWR_NU", "USNWR_W", "ARWU_W", "QS_W", "THES_W", "FORBES", "THE_WSJ", "WAMO_NU"]
+NO_COORDINATES = {"Ole Miss": (34.365, -89.538), "West Georgia": (33.573, -85.104)}  # missing from Wikipedia
+WRONG = {("Tennessee State", "USNWR_NU")}  # listed as #29, which can't be its national rank
 ALTERNATE_KEYS = {"WSJ_NU": "THE_WSJ", "FORBES_NU": "FORBES", "THE_W": "THES_W"}
 
 
@@ -40,7 +45,8 @@ def rankings(text):
     return found
 
 
-schools = read_csv(DATA / "schools.csv")
+prefix = "fcs_" if "--fcs" in sys.argv else ""
+schools = read_csv(DATA / f"{prefix}schools.csv")
 titles = [s["wikipedia_article"] for s in schools]
 texts = wikipedia(titles, prop="revisions", rvslots="main", rvprop="content")
 places = wikipedia(titles, prop="coordinates", colimit="max")
@@ -49,9 +55,8 @@ ranks, locations = [], []
 for s in schools:
     title = s["wikipedia_article"]
     found = rankings(texts[title]["revisions"][0]["slots"]["main"]["*"])
-    ranks.append([s["school"], *(f"{found[k]:g}" if k in found else "" for k in LISTS)])
+    ranks.append([s["school"], *(f"{found[k]:g}" if k in found and (s["school"], k) not in WRONG else "" for k in LISTS)])
     c = places[title].get("coordinates")
-    # Wikipedia has no coordinates for the Ole Miss campus article
-    locations.append([s["school"], *((c[0]["lat"], c[0]["lon"]) if c else (34.365, -89.538))])
-write_csv(RAW / "academic_rankings.csv", ["school", *(k.lower() for k in LISTS)], ranks)
-write_csv(RAW / "campus_locations.csv", ["school", "lat", "lon"], locations)
+    locations.append([s["school"], *((c[0]["lat"], c[0]["lon"]) if c else NO_COORDINATES[s["school"]])])
+write_csv(RAW / f"{prefix}academic_rankings.csv", ["school", *(k.lower() for k in LISTS)], ranks)
+write_csv(RAW / f"{prefix}campus_locations.csv", ["school", "lat", "lon"], locations)

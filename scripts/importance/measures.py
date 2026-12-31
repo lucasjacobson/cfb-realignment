@@ -27,7 +27,7 @@ def fade(season, half_life):
 
 
 def ridge(rows, y, weights, penalty):
-    """Weighted ridge regression. The last column is the unpenalised intercept."""
+    """Weighted ridge regression. The last two columns are non-FBS opponents and the unpenalised intercept."""
     x = np.zeros((len(rows), N + 2))
     for i, row in enumerate(rows):
         for j, v in row:
@@ -35,7 +35,7 @@ def ridge(rows, y, weights, penalty):
     weights = np.array(weights)
     shrink = np.full(N + 2, float(penalty))
     shrink[-1] = 1e-6
-    return np.linalg.solve(x.T @ (x * weights[:, None]) + np.diag(shrink), x.T @ (weights * np.array(y)))[:N]
+    return np.linalg.solve(x.T @ (x * weights[:, None]) + np.diag(shrink), x.T @ (weights * np.array(y)))
 
 
 def weighted_mean(rows, half_life):
@@ -61,11 +61,9 @@ def tv_draw(games):
         [fade(g["season"], 5) for g in games], 2)
 
 
-def score_rating(games, half_life):
-    """SRS-style rating: margin adjusted for opponent and home field.
-
-    Blowouts are shrunk by a function that changes smoothly over time (see fit_margins.py), and each
-    season is put on the same scale so that high-scoring years don't count extra.
+def margin_transform():
+    """Function giving a game's home margin with blowouts shrunk, by a curve that changes smoothly over
+    time (see fit_margins.py). Each season is put on the same scale so high-scoring years don't count extra.
     """
     curve = {r["season"]: (float(r["power"]), float(r["typical_size"])) for r in read_csv(DATA / "margin_curve.csv")}
 
@@ -74,6 +72,12 @@ def score_rating(games, half_life):
         power, typical = curve[g["season"]]
         return np.sign(margin) * ((1 + abs(margin)) ** power - 1) / power / typical
 
+    return transformed
+
+
+def score_rating(games, half_life):
+    """SRS-style rating: margin adjusted for opponent and home field."""
+    transformed = margin_transform()
     return ridge(
         [[(team_index(g["home_id"]), 1), (team_index(g["away_id"]), -1), (N + 1, 1 - int(g["neutral_site"]))]
          for g in games],
@@ -120,25 +124,28 @@ def research():
     return np.log(np.where(np.isnan(mean), np.nanmin(mean), mean))
 
 
-def academics():
+def academics(prefix="", schools=SCHOOLS):
     """Blend of rankings as a US News-equivalent national rank, returned as -log(rank).
 
     Half US News national, half the average of four global rankings. Forbes, WSJ and Washington
     Monthly weigh cost, earnings and mobility heavily, so they are only a fallback.
+    With prefix "fcs_", returns the FCS schools given, converted the same way as FBS schools.
     """
-    ranked = {r["school"]: r for r in read_csv(RAW / "academic_rankings.csv")}
+    names = SCHOOLS + [s for s in schools if s not in INDEX]
+    fbs = np.arange(len(names)) < N
+    ranked = {r["school"]: r for p in {"", prefix} for r in read_csv(RAW / f"{p}academic_rankings.csv")}
     lists = ["usnwr_nu", "usnwr_w", "arwu_w", "qs_w", "thes_w", "forbes", "the_wsj", "wamo_nu"]
-    x = np.array([[-np.log(float(ranked[s][k])) if ranked[s][k] else np.nan for k in lists] for s in SCHOOLS])
+    x = np.array([[-np.log(float(ranked[s][k])) if ranked[s][k] else np.nan for k in lists] for s in names])
     national = x[:, 0]
     converted = np.full_like(x, np.nan)  # match each list's mean and spread to US News
     for j in range(len(lists)):
         has = ~np.isnan(x[:, j])
-        both = has & ~np.isnan(national)
+        both = has & ~np.isnan(national) & fbs
         spread = national[both].std() / x[both, j].std()
         converted[has, j] = national[both].mean() + spread * (x[has, j] - x[both, j].mean())
 
-    q = np.full(N, np.nan)
-    for i in range(N):
+    q = np.full(len(names), np.nan)
+    for i in range(len(names)):
         world = converted[i, 1:5][~np.isnan(converted[i, 1:5])]
         other = converted[i, 5:][~np.isnan(converted[i, 5:])]
         if not np.isnan(national[i]):
@@ -149,18 +156,19 @@ def academics():
 
     # Schools on no list: estimate from recent research spending
     recent = defaultdict(list)
-    for r in read_csv(RAW / "research_spending.csv"):
-        recent[r["school"]].append((int(r["fiscal_year"]), int(r["spending_thousands"])))
+    for p in {"", prefix}:
+        for r in read_csv(RAW / f"{p}research_spending.csv"):
+            recent[r["school"]].append((int(r["fiscal_year"]), int(r["spending_thousands"])))
     spend = np.array([np.log(np.mean([v for _, v in sorted(recent[s])[-5:]])) if s in recent else np.nan
-                      for s in SCHOOLS])
-    known = ~np.isnan(q) & ~np.isnan(spend)
-    line, worst = np.polyfit(spend[known], q[known], 1), np.nanmin(q)
+                      for s in names])
+    known = ~np.isnan(q) & ~np.isnan(spend) & fbs
+    line, worst = np.polyfit(spend[known], q[known], 1), np.nanmin(q[fbs])
     for i in np.where(np.isnan(q))[0]:
         q[i] = worst if np.isnan(spend[i]) else max(np.polyval(line, spend[i]), worst)
     # US News ranks the academies with liberal arts colleges, so this is a judgement call
     for s in ("Army", "Navy", "Air Force"):
         q[INDEX[s]] = -np.log(50)
-    return np.maximum(q, -np.log(450))
+    return np.maximum(q, -np.log(450))[~fbs if prefix else fbs]
 
 
 def valuations(column, predictors):
@@ -180,9 +188,9 @@ def all_measures(history=25, performance=10):
     games = read_csv(RAW / "games.csv")
     past_games = [g for g in read_csv(RAW / "game_history.csv") if g["home_id"] in BY_ID or g["away_id"] in BY_ID]
     m = {
-        "tv": tv_draw(games), "attendance": attendance(games, performance), "polls": poll_points(history),
+        "tv": tv_draw(games)[:N], "attendance": attendance(games, performance), "polls": poll_points(history),
         "draft": draft_points(history), "sagarin": sagarin(performance),
-        "score_rating": score_rating(past_games, history), "academics": academics(), "research": research(),
+        "score_rating": score_rating(past_games, history)[:N], "academics": academics(), "research": research(),
     }
     predictors = np.c_[tuple(scale(m[k]) / 100 for k in ("tv", "attendance", "polls", "score_rating"))]
     football, football_estimated = valuations("football_value_musd", predictors)

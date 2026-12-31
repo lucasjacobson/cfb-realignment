@@ -35,6 +35,7 @@ campus_lon = np.array([float(campuses[s]["lon"]) for s in SCHOOLS])
 
 lat, lon = column(counties, "lat"), column(counties, "lon")
 state = np.array([c["state"] for c in counties])
+county_lat, county_lon, county_state = lat, lon, state
 to_metro = miles(lat[:, None], lon[:, None], column(metros, "lat"), column(metros, "lon"))
 metro = to_metro.argmin(1)
 fans = column(counties, "population") * column(metros, "interest")[metro]

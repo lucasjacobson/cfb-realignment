@@ -88,13 +88,13 @@ def figures(measures, estimated, fans):
     }
 
 
-def academic_notes():
+def academic_notes(prefix=""):
     """The rankings behind each school's blended academic rank, or how it was set without them."""
     lists = {"usnwr_nu": "US News national", "qs_w": "QS", "thes_w": "Times Higher Education", "arwu_w": "ARWU",
              "usnwr_w": "US News Global"}
-    funded = {r["school"] for r in read_csv(RAW / "research_spending.csv")}
+    funded = {r["school"] for r in read_csv(RAW / f"{prefix}research_spending.csv")}
     notes = {}
-    for r in read_csv(RAW / "academic_rankings.csv"):
+    for r in read_csv(RAW / f"{prefix}academic_rankings.csv"):
         # A half means the middle of a band such as 301-400
         found = [f"{name} {'about ' if float(r[k]) % 1 else ''}#{np.ceil(float(r[k])):.0f}"
                  for k, name in lists.items() if r[k]]

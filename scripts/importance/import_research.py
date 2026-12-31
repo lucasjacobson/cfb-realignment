@@ -1,4 +1,4 @@
-"""Extract total research spending from NSF's HERD tables -> data/raw/research_spending.csv
+"""Extract total research spending from NSF's HERD tables -> data/raw/research_spending.csv, data/raw/fcs_research_spending.csv
 
 Usage: python import_research.py <Table 13 .xlsx, or the zip of all tables>
 Get it from https://ncses.nsf.gov/surveys/higher-education-research-development (Data Tables, Excel).
@@ -28,13 +28,14 @@ for row in sheet.iter_rows(values_only=True):
     elif row[0] and isinstance(row[1], (int, float)):
         spending[str(row[0]).strip()] = {y: row[i] for i, y in years if isinstance(row[i], (int, float))}
 
-rows = []
-for s in read_csv(DATA / "schools.csv"):
-    name = s["nsf_institution"]
-    # NSF appends footnote letters to some names ("U. Marylandb")
-    match = next((n for n in spending if name and re.fullmatch(re.escape(name) + "[a-z]?", n)), None)
-    if not match:
-        print(f"No research data for {s['school']}")
-        continue
-    rows += [[s["school"], y, int(v)] for y, v in spending[match].items()]
-write_csv(RAW / "research_spending.csv", ["school", "fiscal_year", "spending_thousands"], rows)
+for prefix in ("", "fcs_"):
+    rows = []
+    for s in read_csv(DATA / f"{prefix}schools.csv"):
+        name = s["nsf_institution"]
+        # NSF appends footnote letters to some names ("U. Marylandb")
+        match = next((n for n in spending if name and re.fullmatch(re.escape(name) + "[a-z]?", n)), None)
+        if not match:
+            print(f"No research data for {s['school']}")
+            continue
+        rows += [[s["school"], y, int(v)] for y, v in spending[match].items()]
+    write_csv(RAW / f"{prefix}research_spending.csv", ["school", "fiscal_year", "spending_thousands"], rows)

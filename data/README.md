@@ -23,6 +23,17 @@ These half-lives were chosen by judgment, then checked. Against The Athletic's v
 
 The game-score rating gives each team a number so that the difference between two teams, plus home field, matches the scoring margin as closely as possible. Blowouts are shrunk first: a margin m becomes ((1 + m)^p − 1) / p. `fit_margins.py` picks p for each season from the data. It drifts from about 0.7 in the 1910s to about 0.97 now, so modern blowouts count almost in full and early ones count less.
 
+## FCS scores
+
+`fcs_importance.csv` scores the 128 FCS schools of 2026, and six former FBS schools that are in neither division now, with the same formula, weights and scale. The FBS results are held fixed and the FCS schools are measured against them, so they can't change any FBS score. 0 is the lowest FBS school, so most of these scores are negative.
+
+- **Valuations:** neither list covers any FCS school, so they all get the lowest published value, as unlisted FBS schools do at most.
+- **TV and game-score rating:** solved with every FBS team's value fixed.
+- **Fans:** how many each school would have if it alone joined the FBS teams in the fan model.
+- **Sagarin:** missing for Chicago State, West Florida and the six former FBS schools, so estimated from the game-score rating.
+- **Attendance and TV:** Pacific, Wichita State, Long Beach State, Cal State Fullerton and UT Arlington have no football team, so their attendance is 0 and they get the lowest TV value of the rest. West Texas (now West Texas A&M, in Division II) gets the lowest of both.
+- **Academics:** 54 schools are on none of the lists, so theirs is estimated from research spending, or set to the lowest value without any.
+
 ## Conference scores
 
 The site also scores each conference from 0 to 100 on two things, using every pair of its teams. Neither is part of the importance score.
@@ -39,22 +50,26 @@ The 25 games and 750 miles are where each score reaches 50. They were chosen by 
 | `schools.csv` | Names each source uses for our schools | By hand |
 | `raw/games.csv` | ESPN, since 2002, with attendance and TV networks | `fetch_games.py` |
 | `raw/game_history.csv` | [CollegeFootballData](https://collegefootballdata.com/), every score since 1869. Needs a free API key, see the script | `fetch_history.py` |
+| `fcs_schools.csv` | FCS schools from CollegeFootballData, and six former FBS schools, with the names each source uses | By hand |
+| `raw/fcs_games.csv` | ESPN, since 2002, games between FCS teams | `fetch_games.py --fcs` |
+| `raw/fcs_academic_rankings.csv`, `raw/fcs_campus_locations.csv` | Wikipedia | `fetch_schools.py --fcs` |
 | `raw/draft_picks.csv` | Wikipedia | `fetch_draft.py` |
 | `raw/academic_rankings.csv`, `raw/campus_locations.csv` | Wikipedia | `fetch_schools.py` |
 | `raw/counties.csv` | [US Census Bureau](https://www2.census.gov/geo/docs/reference/cenpop2020/county/CenPop2020_Mean_CO.txt), 2020 | `fetch_counties.py` |
-| `raw/research_spending.csv` | [NSF HERD survey](https://ncses.nsf.gov/surveys/higher-education-research-development), Table 13, FY 2025 | `import_research.py` |
+| `raw/research_spending.csv`, `raw/fcs_research_spending.csv` | [NSF HERD survey](https://ncses.nsf.gov/surveys/higher-education-research-development), Table 13, FY 2025 | `import_research.py` |
 | `raw/metro_interest.csv` | [Google Trends](https://trends.google.com/trends/explore?date=today%205-y&geo=US&q=college%20football), "college football", US, past 5 years, by metro; collected 30 December 2026. City coordinates from Wikipedia | By hand |
 | `raw/silver_2011_fans.csv` | Fan counts quoted in [Nate Silver's 2011 article](https://archive.nytimes.com/thequad.blogs.nytimes.com/2011/09/19/the-geography-of-college-football-fans-and-realignment-chaos/) | By hand |
 | `raw/polls.csv` | TipTop25: [1936 on](https://www.tiptop25.com/fixedpolls.html), [1901–1935](https://www.tiptop25.com/top25s_1901_1935.html) | By hand |
 | `raw/valuations.csv` | $ millions. [The Athletic, via On3](https://www.on3.com/news/the-athletic-ranks-most-valuable-college-football-programs-top-10-conference-breakdown-entering-2026-season/); [CNBC](https://www.cnbc.com/2025/12/19/cnbc-official-college-sports-valuations-2025-top-75-athletic-programs.html) | By hand |
 | `raw/sagarin.csv` | Jeff Sagarin's ratings, 1998–2025, from a compiled workbook | `import_sagarin.py` |
 | `raw/pageviews.csv` | Wikipedia page views, 2016–2026. Not used in the score: they didn't improve the fan estimate | `fetch_pageviews.py` |
-| `raw/conferences.csv`, `raw/former_teams.csv` | [CollegeFootballData](https://collegefootballdata.com/), conference lineups since 1978, when Division I-A (now FBS) began. Same API key | `fetch_conferences.py` |
-| `js/seasons.js` for the site | From `raw/conferences.csv` and `raw/former_teams.csv` | `seasons.py` |
+| `raw/conferences.csv`, `raw/fcs_seasons.csv` | [CollegeFootballData](https://collegefootballdata.com/), FBS conference lineups and FCS members since 1978, when Division I-A (now FBS) began. Same API key | `fetch_conferences.py` |
+| `js/seasons.js` for the site | From `raw/conferences.csv` and `raw/fcs_seasons.csv` | `seasons.py` |
 | `js/matchups.js` for the site | Counted from `raw/game_history.csv` and `raw/campus_locations.csv` | `matchups.py` |
 | `margin_curve.csv` | Fitted from the game scores | `fit_margins.py` |
 | `fans.csv`, `fans_by_metro.csv` | Modeled | `fans.py` |
 | `importance.csv`, and `js/scores.js` and `js/details.js` for the site | | `score.py` |
+| `fcs_importance.csv`, and `js/fcs.js` for the site | | `fcs.py` |
 
 ## Rebuild
 
@@ -63,6 +78,7 @@ The 25 games and 750 miles are where each score reaches 50. They were chosen by 
     pip install -r scripts/importance/requirements.txt
     python scripts/importance/fans.py
     python scripts/importance/score.py
+    python scripts/importance/fcs.py
 
 On Mac or Linux, activate with `source .venv/bin/activate`.
 

@@ -23,12 +23,16 @@ POWER = np.array([CONFERENCES[t["conference"]] in ("SEC", "Big Ten", "Big 12", "
                   for t in TEAMS])
 
 
-def combine(measures, weights=WEIGHTS):
+def combine_raw(measures, fbs, weights=WEIGHTS):
     """Weighted sum of the parts, each divided by its spread among power conference schools.
 
     Without that, a part where those schools barely differ would count for less than its weight says.
     """
-    return scale(sum(w * measures[k] / measures[k][POWER].std() for k, w in weights.items()))
+    return sum(w * measures[k] / fbs[k][POWER].std() for k, w in weights.items())
+
+
+def combine(measures, weights=WEIGHTS):
+    return scale(combine_raw(measures, measures, weights))
 
 
 def ranks(score):
