@@ -3,7 +3,7 @@ from collections import defaultdict
 
 import numpy as np
 
-from common import BY_ID, DATA, INDEX, LATEST, RAW, SCHOOLS, find_school, find_team, read_csv
+from common import BY_ID, DATA, INDEX, LATEST, RAW, SCHOOLS, find_school, read_csv
 
 N = len(SCHOOLS)
 
@@ -105,7 +105,7 @@ def poll_points(half_life):
 def draft_points(half_life):
     points = np.zeros(N)
     for r in read_csv(RAW / "draft_picks.csv"):
-        i = find_team(r["college_team"]) if r["college_team"] else None
+        i = find_school(r["college"])
         if i is not None:
             points[i] += np.exp(-(int(r["pick"]) - 1) / 75) * fade(r["year"], half_life)
     return np.sqrt(points)

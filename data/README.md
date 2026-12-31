@@ -53,7 +53,8 @@ The 25 games and 750 miles are where each score reaches 50. They were chosen by 
 | `fcs_schools.csv` | FCS schools from CollegeFootballData, and six former FBS schools, with the names each source uses | By hand |
 | `raw/fcs_games.csv` | ESPN, since 2002, games between FCS teams | `fetch_games.py --fcs` |
 | `raw/fcs_academic_rankings.csv`, `raw/fcs_campus_locations.csv` | Wikipedia | `fetch_schools.py --fcs` |
-| `raw/draft_picks.csv` | Wikipedia | `fetch_draft.py` |
+| `raw/draft_picks.csv` | [Pro Football Reference](https://www.pro-football-reference.com/years/2026/draft.htm), every regular and supplemental draft since 1970, from a compiled file. Supplemental picks are placed in the middle of their round | `import_draft.py` |
+| `draft_exceptions.csv` | Picks where Pro Football Reference lists a college the player left before being drafted, or the wrong one, and the college used instead. Found by comparing with Wikipedia | By hand |
 | `raw/academic_rankings.csv`, `raw/campus_locations.csv` | Wikipedia | `fetch_schools.py` |
 | `raw/counties.csv` | [US Census Bureau](https://www2.census.gov/geo/docs/reference/cenpop2020/county/CenPop2020_Mean_CO.txt), 2020 | `fetch_counties.py` |
 | `raw/research_spending.csv`, `raw/fcs_research_spending.csv` | [NSF HERD survey](https://ncses.nsf.gov/surveys/higher-education-research-development), Table 13, FY 2025 | `import_research.py` |

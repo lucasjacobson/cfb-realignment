@@ -108,64 +108,30 @@ def wikipedia(titles, **params):
 
 
 def plain(name):
-    name = html.unescape(name).replace("–", " ").replace("-", " ").replace("ʻ", "")
+    name = re.sub(r"(?<=\S )St\.", "State", html.unescape(name))  # but not "St. Thomas"
+    name = name.replace("–", " ").replace("-", " ").replace("ʻ", "")
     name = unicodedata.normalize("NFD", name).encode("ascii", "ignore").decode().lower()
     return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9& ]", "", name)).strip()
 
 
-# Names used by other sources, including former names
-_ALIASES = {
+# Names used by other sources, including former names. Run aliases.py after a change to update the site's search.
+ALIASES = {
     "Louisiana State": "LSU", "Southern Cal": "USC", "Southern Methodist": "SMU", "Texas Christian": "TCU",
-    "Brigham Young": "BYU", "Mississippi": "Ole Miss", "Miami (Florida)": "Miami", "Miami Florida": "Miami",
-    "Miami (Ohio)": "Miami (OH)", "Miami Ohio": "Miami (OH)", "Central Florida": "UCF",
+    "Brigham Young": "BYU", "Mississippi": "Ole Miss", "Miami (Florida)": "Miami",
+    "Miami (Ohio)": "Miami (OH)", "Central Florida": "UCF",
     "North Carolina State": "NC State", "Texas El Paso": "UTEP", "Hawaii": "Hawai'i",
     "Appalachian State": "App State", "Louisiana Lafayette": "Louisiana", "Southwestern Louisiana": "Louisiana",
     "Southern Mississippi": "Southern Miss", "Connecticut": "UConn", "Memphis State": "Memphis",
     "North Texas State": "North Texas", "Northeast Louisiana": "UL Monroe", "Louisiana Monroe": "UL Monroe",
     "Nevada Las Vegas": "UNLV", "Troy State": "Troy", "Sam Houston State": "Sam Houston",
     "Middle Tennessee State": "Middle Tennessee", "Southwest Texas State": "Texas State",
+    "Boston Col.": "Boston College", "Miami (FL)": "Miami", "La Monroe": "UL Monroe",
+    "Middle Tenn. State": "Middle Tennessee", "Ala Birmingham": "UAB", "Texas San Antonio": "UTSA",
     "FIU": "Florida International", "Southwest Missouri State": "Missouri State",
 }
-_NAMES = {plain(s): i for s, i in INDEX.items()} | {plain(k): INDEX[v] for k, v in _ALIASES.items()}
-_FULL = {plain(f"{t['school']} {t['mascot']}"): i for i, t in enumerate(TEAMS)}
-_FULL |= {plain(k): INDEX[v] for k, v in {
-    "Utah Redskins": "Utah", "UMass Minutemen": "Massachusetts", "WVU Mountaineers": "West Virginia",
-    "UNC Tar Heels": "North Carolina", "VPI Gobblers": "Virginia Tech", "ECU Pirates": "East Carolina",
-    "FSU Seminoles": "Florida State",
-}.items()}
-# Schools outside FBS whose names start with an FBS school's name
-_NOT_FBS = {plain(name) for name in (
-    "Texas A&I Javelinas", "Nebraska–Omaha Mavericks", "Wisconsin–Stevens Point Pointers", "Wisconsin–La Crosse Eagles",
-    "Wisconsin–La Crosse Indians", "Minnesota Duluth Bulldogs", "New Mexico Highlands Cowboys",
-    "Northwestern Oklahoma State Rangers", "Northwestern Red Raiders", "Missouri Valley Vikings",
-    "Missouri–Rolla Miners", "Washington University Bears", "Washington Bears", "Colorado Mines Orediggers",
-    "Colorado Mesa Mavericks", "California Vulcans",
-)}
-for _s in read_csv(DATA / "fcs_schools.csv"):
-    _NOT_FBS |= {plain(name) for name in (f'{_s["school"]} {_s["mascot"]}', *_s["other_names"].split(";")) if name}
-_LONGEST_FIRST = sorted(_NAMES.items(), key=lambda x: -len(x[0]))
-# Words that mean a longer name is a different school ("Tennessee State Tigers" is not Tennessee)
-_OTHER_SCHOOL = set(
-    "state southern tech a&m am central northern western eastern college baptist pine monticello "
-    "chattanooga martin ohio union wesleyan arlington commerce kingsville".split()
-)
+_NAMES = {plain(s): i for s, i in INDEX.items()} | {plain(k): INDEX[v] for k, v in ALIASES.items()}
 
 
 def find_school(name):
     """Index of a school from its name alone, or None if it isn't in FBS."""
     return _NAMES.get(plain(name))
-
-
-def find_team(name):
-    """Index of a school from a name that includes the mascot, or None."""
-    p = plain(name)
-    if p in _FULL:
-        return _FULL[p]
-    if p in _NOT_FBS:
-        return None
-    if "redskins" in p or "redhawks" in p:
-        return INDEX["Miami (OH)"]
-    for key, i in _LONGEST_FIRST:
-        if p == key or (p.startswith(key + " ") and p[len(key) + 1:].split()[0] not in _OTHER_SCHOOL):
-            return i
-    return None

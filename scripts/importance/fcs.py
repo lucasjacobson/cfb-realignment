@@ -23,7 +23,7 @@ SLOT = {s["espn_id"]: i for i, s in enumerate(FCS)}
 K = len(FCS)
 LOOKUP = {}
 for i, s in enumerate(FCS):
-    for name in (s["school"], f'{s["school"]} {s["mascot"]}', *s["other_names"].split(";")):
+    for name in (s["school"], *s["other_names"].split(";")):
         LOOKUP[plain(name)] = i
 
 
@@ -103,8 +103,8 @@ def polls(half_life=25):
 def draft(half_life=25):
     points = np.zeros(K)
     for r in read_csv(RAW / "draft_picks.csv"):
-        if find(r["college_team"]) is not None:
-            points[find(r["college_team"])] += np.exp(-(int(r["pick"]) - 1) / 75) * m.fade(r["year"], half_life)
+        if find(r["college"]) is not None:
+            points[find(r["college"])] += np.exp(-(int(r["pick"]) - 1) / 75) * m.fade(r["year"], half_life)
     return np.sqrt(points)
 
 
@@ -171,7 +171,7 @@ def figures(parts, rated):
     major = [g for g in recent if any(m.AUDIENCE.get(n, 0) >= 2 for n in g["networks"].split("|"))]
     shown = Counter(SLOT.get(g[side]) for g in major for side in ("home_id", "away_id"))
     finishes = Counter(find(r["team"]) for r in read_csv(RAW / "polls.csv"))
-    picks = Counter(find(r["college_team"]) for r in read_csv(RAW / "draft_picks.csv"))
+    picks = Counter(find(r["college"]) for r in read_csv(RAW / "draft_picks.csv"))
     funded = {r["school"] for r in read_csv(RAW / "fcs_research_spending.csv")}
     return [{
         "football_value": "≤" + money(parts["football_value"][i] ** 2 * 1e6),

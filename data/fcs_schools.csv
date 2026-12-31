@@ -2,42 +2,42 @@ espn_id,school,mascot,abbreviation,conference,wikipedia_article,nsf_institution,
 2000,Abilene Christian,Wildcats,ACU,UAC,Abilene Christian University,Abilene Christian U.,
 2010,Alabama A&M,Bulldogs,AAMU,SWAC,Alabama A&M University,Alabama A&M U.,
 2011,Alabama State,Hornets,ALST,SWAC,Alabama State University,Alabama State U.,
-2016,Alcorn State,Braves,ALCN,SWAC,Alcorn State University,Alcorn State U.,Alcorn A&M Braves
-2029,Arkansas-Pine Bluff,Golden Lions,UAPB,SWAC,University of Arkansas at Pine Bluff,"U. Arkansas, Pine Bluff",Arkansas AM&N Golden Lions
-2046,Austin Peay,Governors,APSU,UAC,Austin Peay State University,Austin Peay State U.,Austin Peay State Governors
+2016,Alcorn State,Braves,ALCN,SWAC,Alcorn State University,Alcorn State U.,Alcorn A&M
+2029,Arkansas-Pine Bluff,Golden Lions,UAPB,SWAC,University of Arkansas at Pine Bluff,"U. Arkansas, Pine Bluff",Arkansas AM&N;Ark-Pine Bluff
+2046,Austin Peay,Governors,APSU,UAC,Austin Peay State University,Austin Peay State U.,Austin Peay State
 2065,Bethune-Cookman,Wildcats,BCU,SWAC,Bethune–Cookman University,,
 225,Brown,Bears,BRWN,Ivy,Brown University,Brown U.,
 2803,Bryant,Bulldogs,BRY,CAA,Bryant University,Bryant U.,
 2083,Bucknell,Bison,BUCK,Patriot,Bucknell University,Bucknell U.,
 2086,Butler,Bulldogs,BTLR,Pioneer,Butler University,Butler U.,
-13,Cal Poly,Mustangs,CP,Big Sky,"California Polytechnic State University, San Luis Obispo","California Polytechnic State U., San Luis Obispo",
+13,Cal Poly,Mustangs,CP,Big Sky,"California Polytechnic State University, San Luis Obispo","California Polytechnic State U., San Luis Obispo",Cal Poly-San Luis Obispo
 2097,Campbell,Fighting Camels,CAM,CAA,Campbell University,,
 2110,Central Arkansas,Bears,CARK,UAC,University of Central Arkansas,U. Central Arkansas,
-2115,Central Connecticut,Blue Devils,CCSU,NEC,Central Connecticut State University,,Central Connecticut State Blue Devils
+2115,Central Connecticut,Blue Devils,CCSU,NEC,Central Connecticut State University,,Central Connecticut State
 2127,Charleston Southern,Buccaneers,CHSO,OVC,Charleston Southern University,,
-236,Chattanooga,Mocs,UTC,Southern,University of Tennessee at Chattanooga,"U. Tennessee, Chattanooga",Chattanooga Moccasins;Tennessee-Chattanooga Moccasins
+236,Chattanooga,Mocs,UTC,Southern,University of Tennessee at Chattanooga,"U. Tennessee, Chattanooga",Tennessee-Chattanooga
 2130,Chicago State,Cougars,,Independent,Chicago State University,Chicago State U.,
-2142,Colgate,Raiders,COLG,Patriot,Colgate University,Colgate U.,Colgate Red Raiders
+2142,Colgate,Raiders,COLG,Patriot,Colgate University,Colgate U.,
 171,Columbia,Lions,COLU,Ivy,Columbia University,Columbia U. in the City of New York,
 172,Cornell,Big Red,COR,Ivy,Cornell University,Cornell U.,
-159,Dartmouth,Big Green,DART,Ivy,Dartmouth College,Dartmouth C. and Dartmouth Hitchcock Medical Center,Dartmouth Indians
+159,Dartmouth,Big Green,DART,Ivy,Dartmouth College,Dartmouth C. and Dartmouth Hitchcock Medical Center,
 2166,Davidson,Wildcats,DAV,Pioneer,Davidson College,Davidson C.,
 2168,Dayton,Flyers,DAY,Pioneer,University of Dayton,U. Dayton,
 2169,Delaware State,Hornets,DSU,MEAC,Delaware State University,Delaware State U.,
 2181,Drake,Bulldogs,DRKE,Pioneer,Drake University,Drake U.,
 2184,Duquesne,Dukes,DUQ,NEC,Duquesne University,Duquesne U.,
 2193,East Tennessee State,Buccaneers,ETSU,Southern,East Tennessee State University,East Tennessee State U.,
-2837,East Texas A&M,Lions,ETAM,Southland,East Texas A&M University,East Texas A&M U.,East Texas State Lions;Texas A&M–Commerce Lions;Texas A&M-Commerce
+2837,East Texas A&M,Lions,ETAM,Southland,East Texas A&M University,East Texas A&M U.,East Texas State;Texas A&M–Commerce
 2197,Eastern Illinois,Panthers,EIU,OVC,Eastern Illinois University,Eastern Illinois U.,
 2198,Eastern Kentucky,Colonels,EKU,UAC,Eastern Kentucky University,Eastern Kentucky U.,
 331,Eastern Washington,Eagles,EWU,Big Sky,Eastern Washington University,Eastern Washington U.,
-2210,Elon,Phoenix,ELON,CAA,Elon University,Elon U.,Elon Fightin' Christians
+2210,Elon,Phoenix,ELON,CAA,Elon University,Elon U.,
 50,Florida A&M,Rattlers,FAMU,SWAC,Florida A&M University,Florida A&M U.,
 2230,Fordham,Rams,FOR,Patriot,Fordham University,Fordham U.,
 231,Furman,Paladins,FUR,Southern,Furman University,Furman U.,
 2241,Gardner-Webb,Runnin' Bulldogs,GWEB,OVC,Gardner–Webb University,,
 46,Georgetown,Hoyas,GTWN,Patriot,Georgetown University,Georgetown U.,
-2755,Grambling,Tigers,GRAM,SWAC,Grambling State University,,Grambling State Tigers
+2755,Grambling,Tigers,GRAM,SWAC,Grambling State University,,Grambling State
 2261,Hampton,Pirates,HAMP,CAA,Hampton University,Hampton U.,
 108,Harvard,Crimson,HARV,Ivy,Harvard University,Harvard U.,
 107,Holy Cross,Crusaders,HC,Patriot,College of the Holy Cross,,
@@ -51,16 +51,16 @@ espn_id,school,mascot,abbreviation,conference,wikipedia_article,nsf_institution,
 2296,Jackson State,Tigers,JKST,SWAC,Jackson State University,Jackson State U.,
 322,Lafayette,Leopards,LAF,Patriot,Lafayette College,Lafayette C.,
 2320,Lamar,Cardinals,LAM,Southland,Lamar University,Lamar U.,
-2329,Lehigh,Mountain Hawks,LEH,Patriot,Lehigh University,Lehigh U.,Lehigh Engineers
+2329,Lehigh,Mountain Hawks,LEH,Patriot,Lehigh University,Lehigh U.,
 2815,Lindenwood,Lions,LIN,OVC,Lindenwood University,,
 2341,Long Island University,Sharks,LIU,NEC,Long Island University,Long Island U.,Long Island
 311,Maine,Black Bears,ME,CAA,University of Maine,U. Maine,
 2368,Marist,Red Foxes,MRST,Pioneer,Marist University,,
-2377,McNeese,Cowboys,MCN,Southland,McNeese State University,,McNeese State Cowboys
+2377,McNeese,Cowboys,MCN,Southland,McNeese State University,,McNeese State
 2382,Mercer,Bears,MER,Southern,Mercer University,Mercer U.,
 2385,Mercyhurst,Lakers,MERC,NEC,Mercyhurst University,,
 2771,Merrimack,Warriors,MRMK,Independent,Merrimack College,Merrimack C.,
-2400,Mississippi Valley State,Delta Devils,MVSU,SWAC,Mississippi Valley State University,,
+2400,Mississippi Valley State,Delta Devils,MVSU,SWAC,Mississippi Valley State University,,Miss. Valley State
 2405,Monmouth,Hawks,MONM,CAA,Monmouth University,Monmouth U.,
 149,Montana,Grizzlies,MONT,Big Sky,University of Montana,"U. Montana, Missoula",
 147,Montana State,Bobcats,MTST,Big Sky,Montana State University,"Montana State U., Bozeman",
@@ -69,17 +69,17 @@ espn_id,school,mascot,abbreviation,conference,wikipedia_article,nsf_institution,
 93,Murray State,Racers,MUR,Missouri Valley,Murray State University,Murray State U.,
 160,New Hampshire,Wildcats,UNH,CAA,University of New Hampshire,U. New Hampshire,
 2441,New Haven,Chargers,NHVN,NEC,University of New Haven,U. New Haven,
-2447,Nicholls,Colonels,NICH,Southland,Nicholls State University,Nicholls State U.,Nicholls State Colonels
+2447,Nicholls,Colonels,NICH,Southland,Nicholls State University,Nicholls State U.,Nicholls State
 2450,Norfolk State,Spartans,NORF,MEAC,Norfolk State University,Norfolk State U.,
 2453,North Alabama,Lions,UNA,UAC,University of North Alabama,,
 2448,North Carolina A&T,Aggies,NCAT,CAA,North Carolina A&T State University,North Carolina A&T State U.,
 2428,North Carolina Central,Eagles,NCCU,MEAC,North Carolina Central University,North Carolina Central U.,
-155,North Dakota,Fighting Hawks,UND,Missouri Valley,University of North Dakota,U. North Dakota,North Dakota Fighting Sioux
+155,North Dakota,Fighting Hawks,UND,Missouri Valley,University of North Dakota,U. North Dakota,
 2464,Northern Arizona,Lumberjacks,NAU,Big Sky,Northern Arizona University,Northern Arizona U.,
 2458,Northern Colorado,Bears,UNCO,Big Sky,University of Northern Colorado,U. Northern Colorado,
 2460,Northern Iowa,Panthers,UNI,Missouri Valley,University of Northern Iowa,U. Northern Iowa,
-2466,Northwestern State,Demons,NWST,Southland,Northwestern State University,,
-219,Pennsylvania,Quakers,PENN,Ivy,University of Pennsylvania,U. Pennsylvania,Penn;Penn Quakers
+2466,Northwestern State,Demons,NWST,Southland,Northwestern State University,,Northwestern State (LA)
+219,Pennsylvania,Quakers,PENN,Ivy,University of Pennsylvania,U. Pennsylvania,Penn
 2502,Portland State,Vikings,PRST,Big Sky,Portland State University,Portland State U.,
 2504,Prairie View A&M,Panthers,PV,SWAC,Prairie View A&M University,Prairie View A&M U.,
 2506,Presbyterian,Blue Hose,PRES,Pioneer,Presbyterian College,,
@@ -87,19 +87,19 @@ espn_id,school,mascot,abbreviation,conference,wikipedia_article,nsf_institution,
 227,Rhode Island,Rams,URI,CAA,University of Rhode Island,U. Rhode Island,
 257,Richmond,Spiders,RICH,Patriot,University of Richmond,U. Richmond,
 2523,Robert Morris,Colonials,RMU,NEC,Robert Morris University,Robert Morris U.,
-2545,SE Louisiana,Lions,SELA,Southland,Southeastern Louisiana University,Southeastern Louisiana U.,Southeastern Louisiana Lions
+2545,SE Louisiana,Lions,SELA,Southland,Southeastern Louisiana University,Southeastern Louisiana U.,Southeastern Louisiana
 2529,Sacred Heart,Pioneers,SHU,CAA,Sacred Heart University,Sacred Heart U.,
 2535,Samford,Bulldogs,SAM,Southern,Samford University,,
 301,San Diego,Toreros,USD,Pioneer,University of San Diego,U. San Diego,
 2569,South Carolina State,Bulldogs,SCST,MEAC,South Carolina State University,South Carolina State U.,
 233,South Dakota,Coyotes,SDAK,Missouri Valley,University of South Dakota,U. South Dakota,
 2571,South Dakota State,Jackrabbits,SDST,Missouri Valley,South Dakota State University,South Dakota State U.,
-2546,Southeast Missouri State,Redhawks,SEMO,OVC,Southeast Missouri State University,,Southeast Missouri State Indians
+2546,Southeast Missouri State,Redhawks,SEMO,OVC,Southeast Missouri State University,,SE Missouri State
 2582,Southern,Jaguars,SOU,SWAC,Southern University,"Southern U. and A&M C., Baton Rouge",
 79,Southern Illinois,Salukis,SIU,Missouri Valley,Southern Illinois University Carbondale,"Southern Illinois U., Carbondale",
 253,Southern Utah,Thunderbirds,SUU,Big Sky,Southern Utah University,Southern Utah U.,
-2900,St. Thomas (MN),Tommies,STMN,Pioneer,University of St. Thomas (Minnesota),U. of St. Thomas (MN),St. Thomas Minnesota;St. Thomas (Minnesota) Tommies
-2617,Stephen F. Austin,Lumberjacks,SFA,Southland,Stephen F. Austin State University,Stephen F. Austin State U.,
+2900,St. Thomas (MN),Tommies,STMN,Pioneer,University of St. Thomas (Minnesota),U. of St. Thomas (MN),St. Thomas Minnesota;St. Thomas
+2617,Stephen F. Austin,Lumberjacks,SFA,Southland,Stephen F. Austin State University,Stephen F. Austin State U.,S.F. Austin
 56,Stetson,Hatters,STET,Pioneer,Stetson University,,
 284,Stonehill,Skyhawks,STO,NEC,Stonehill College,,
 2619,Stony Brook,Seawolves,STBK,CAA,Stony Brook University,"SUNY, Stony Brook U.",
@@ -107,11 +107,11 @@ espn_id,school,mascot,abbreviation,conference,wikipedia_article,nsf_institution,
 2634,Tennessee State,Tigers,TNST,OVC,Tennessee State University,Tennessee State U.,
 2635,Tennessee Tech,Golden Eagles,TNTC,Southern,Tennessee Technological University,Tennessee Technological U.,
 2640,Texas Southern,Tigers,TXSO,SWAC,Texas Southern University,Texas Southern U.,
-2643,The Citadel,Bulldogs,CIT,Southern,The Citadel,Citadel Military C. South Carolina,Citadel;Citadel Bulldogs
-119,Towson,Tigers,TOW,CAA,Towson University,Towson U.,Towson State Tigers
-399,UAlbany,Great Danes,UALB,CAA,"University at Albany, SUNY","SUNY, U. Albany",Albany;Albany Great Danes
+2643,The Citadel,Bulldogs,CIT,Southern,The Citadel,Citadel Military C. South Carolina,Citadel
+119,Towson,Tigers,TOW,CAA,Towson University,Towson U.,Towson State
+399,UAlbany,Great Danes,UALB,CAA,"University at Albany, SUNY","SUNY, U. Albany",Albany;Albany (NY)
 302,UC Davis,Aggies,UCD,Big Sky,"University of California, Davis","U. California, Davis",
-2630,UT Martin,Skyhawks,UTM,OVC,University of Tennessee at Martin,,Tennessee–Martin Skyhawks;Tennessee–Martin Pacers;Tennessee-Martin
+2630,UT Martin,Skyhawks,UTM,OVC,University of Tennessee at Martin,,Tennessee–Martin
 292,UT Rio Grande Valley,Vaqueros,RGV,Southland,University of Texas Rio Grande Valley,U. Texas Rio Grande Valley,
 3101,Utah Tech,Trailblazers,UTU,Big Sky,Utah Tech University,,
 2678,VMI,Keydets,VMI,Southern,Virginia Military Institute,Virginia Military Institute,Virginia Military Institute
@@ -123,13 +123,13 @@ espn_id,school,mascot,abbreviation,conference,wikipedia_article,nsf_institution,
 2698,West Georgia,Wolves,WGA,UAC,University of West Georgia,,
 2717,Western Carolina,Catamounts,WCU,Southern,Western Carolina University,Western Carolina U.,
 2710,Western Illinois,Leathernecks,WIU,OVC,Western Illinois University,Western Illinois U.,
-2729,William & Mary,Tribe,W&M,Patriot,College of William & Mary,William & Mary,William & Mary
+2729,William & Mary,Tribe,W&M,Patriot,College of William & Mary,William & Mary,
 2747,Wofford,Terriers,WOF,Southern,Wofford College,,
 43,Yale,Bulldogs,YALE,Ivy,Yale University,Yale U.,
 2754,Youngstown State,Penguins,YSU,Missouri Valley,Youngstown State University,Youngstown State U.,
 1000012,Cal State Fullerton,Titans,CSUF,No football,"California State University, Fullerton","California State U., Fullerton",
-1000006,Long Beach State,49ers,LBSU,No football,"California State University, Long Beach","California State U., Long Beach",Long Beach State 49ers
+1000006,Long Beach State,49ers,LBSU,No football,"California State University, Long Beach","California State U., Long Beach",
 1000044,Pacific,Tigers,PAC,No football,University of the Pacific (United States),U. of the Pacific,
-1000058,Texas-Arlington,Mavericks,UTA,No football,University of Texas at Arlington,"U. Texas, Arlington",UT Arlington Mavericks;Texas–Arlington Mavericks;Texas–Arlington Rebels
-2704,West Texas,Buffaloes,WTAM,Division II,West Texas A&M University,West Texas A&M U.,West Texas State Buffaloes;West Texas A&M Buffaloes
-1000063,Wichita State,Shockers,WICH,No football,Wichita State University,Wichita State U.,Wichita State Shockers
+1000058,Texas-Arlington,Mavericks,UTA,No football,University of Texas at Arlington,"U. Texas, Arlington",UT Arlington
+2704,West Texas,Buffaloes,WTAM,Division II,West Texas A&M University,West Texas A&M U.,West Texas State;West Texas A&M
+1000063,Wichita State,Shockers,WICH,No football,Wichita State University,Wichita State U.,

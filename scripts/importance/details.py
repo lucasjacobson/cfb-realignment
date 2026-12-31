@@ -6,7 +6,7 @@ import json
 
 import numpy as np
 
-from common import BY_ID, RAW, ROOT, SCHOOLS, TEAMS, find_school, find_team, read_csv
+from common import BY_ID, RAW, ROOT, SCHOOLS, TEAMS, find_school, read_csv
 from measures import AUDIENCE, scale
 
 # Part of the score: (label in the table, title of its pop-up, how it's calculated)
@@ -40,8 +40,8 @@ PARTS = {
         "blowouts counting a little less. Higher is better. A season's weight halves every 25 years. "
         "Source: CollegeFootballData."),
     "draft": ("NFL draft picks", "NFL draft picks",
-        "Players drafted since 1970. For the score, early picks are worth more, and a draft's weight halves "
-        "every 25 years. Source: Wikipedia."),
+        "Players drafted since 1970, including supplemental drafts. For the score, early picks are worth more, and a draft's weight halves "
+        "every 25 years. Source: Pro Football Reference."),
     "academics": ("Academic rank", "Academic ranking",
         "A blend of up to five rankings, on the scale of US News national ranks: half US News national, half "
         "the average of four global rankings. US News counts for more when a school is on fewer than three "
@@ -82,7 +82,7 @@ def figures(measures, estimated, fans):
         "sagarin": [f"{v:.1f}" for v in measures["sagarin"]],
         "score_rating": [f"{v:+.2f}" for v in measures["score_rating"]],
         "draft": [str(n) for n in count(
-            find_team(r["college_team"]) if r["college_team"] else None for r in read_csv(RAW / "draft_picks.csv"))],
+            find_school(r["college"]) for r in read_csv(RAW / "draft_picks.csv"))],
         "academics": [f"#{np.exp(-v):.0f}" for v in measures["academics"]],
         "research": [money(np.exp(v) * 1e3) if s in funded else "–" for s, v in zip(SCHOOLS, measures["research"])],
     }
