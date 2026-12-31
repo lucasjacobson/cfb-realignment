@@ -23,7 +23,12 @@ const selected = new Set();
 function defaultState() {
   const placement = {};
   for (const t of TEAMS) if (t.conference) placement[t.id] = t.conference;
-  return { conferences: DEFAULT_CONFERENCES.map((c) => ({ ...c })), placement };
+  const average = (conf) => {
+    const scores = TEAMS.filter((t) => t.conference === conf.id).map((t) => scoreOf(t.id));
+    return scores.reduce((sum, s) => sum + s, 0) / (scores.length || 1);
+  };
+  const conferences = DEFAULT_CONFERENCES.map((c) => ({ ...c })).sort((a, b) => average(b) - average(a));
+  return { conferences, placement };
 }
 
 function load() {
