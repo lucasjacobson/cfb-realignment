@@ -1,0 +1,5859 @@
+season,conference,team_id,team
+1978,ACC,228,Clemson
+1978,ACC,150,Duke
+1978,ACC,120,Maryland
+1978,ACC,152,NC State
+1978,ACC,153,North Carolina
+1978,ACC,258,Virginia
+1978,ACC,154,Wake Forest
+1978,Big 8,38,Colorado
+1978,Big 8,66,Iowa State
+1978,Big 8,2305,Kansas
+1978,Big 8,2306,Kansas State
+1978,Big 8,142,Missouri
+1978,Big 8,158,Nebraska
+1978,Big 8,201,Oklahoma
+1978,Big 8,197,Oklahoma State
+1978,Big Ten,356,Illinois
+1978,Big Ten,84,Indiana
+1978,Big Ten,2294,Iowa
+1978,Big Ten,130,Michigan
+1978,Big Ten,127,Michigan State
+1978,Big Ten,135,Minnesota
+1978,Big Ten,77,Northwestern
+1978,Big Ten,194,Ohio State
+1978,Big Ten,2509,Purdue
+1978,Big Ten,275,Wisconsin
+1978,FBS Independents,2005,Air Force
+1978,FBS Independents,349,Army
+1978,FBS Independents,103,Boston College
+1978,FBS Independents,2132,Cincinnati
+1978,FBS Independents,2142,Colgate
+1978,FBS Independents,151,East Carolina
+1978,FBS Independents,52,Florida State
+1978,FBS Independents,59,Georgia Tech
+1978,FBS Independents,62,Hawai'i
+1978,FBS Independents,107,Holy Cross
+1978,FBS Independents,2287,Illinois State
+1978,FBS Independents,97,Louisville
+1978,FBS Independents,235,Memphis
+1978,FBS Independents,2390,Miami
+1978,FBS Independents,2426,Navy
+1978,FBS Independents,249,North Texas
+1978,FBS Independents,87,Notre Dame
+1978,FBS Independents,213,Penn State
+1978,FBS Independents,221,Pittsburgh
+1978,FBS Independents,257,Richmond
+1978,FBS Independents,164,Rutgers
+1978,FBS Independents,2579,South Carolina
+1978,FBS Independents,2572,Southern Miss
+1978,FBS Independents,183,Syracuse
+1978,FBS Independents,218,Temple
+1978,FBS Independents,2634,Tennessee State
+1978,FBS Independents,2655,Tulane
+1978,FBS Independents,2433,UL Monroe
+1978,FBS Independents,2439,UNLV
+1978,FBS Independents,222,Villanova
+1978,FBS Independents,259,Virginia Tech
+1978,FBS Independents,277,West Virginia
+1978,FBS Independents,2729,William & Mary
+1978,Ivy,225,Brown
+1978,Ivy,171,Columbia
+1978,Ivy,172,Cornell
+1978,Ivy,159,Dartmouth
+1978,Ivy,108,Harvard
+1978,Ivy,219,Pennsylvania
+1978,Ivy,163,Princeton
+1978,Ivy,43,Yale
+1978,Mid-American,2050,Ball State
+1978,Mid-American,189,Bowling Green
+1978,Mid-American,2117,Central Michigan
+1978,Mid-American,2199,Eastern Michigan
+1978,Mid-American,2309,Kent State
+1978,Mid-American,193,Miami (OH)
+1978,Mid-American,2459,Northern Illinois
+1978,Mid-American,195,Ohio
+1978,Mid-American,2649,Toledo
+1978,Mid-American,2711,Western Michigan
+1978,Missouri Valley,2181,Drake
+1978,Missouri Valley,282,Indiana State
+1978,Missouri Valley,166,New Mexico State
+1978,Missouri Valley,79,Southern Illinois
+1978,Missouri Valley,202,Tulsa
+1978,Missouri Valley,2704,West Texas
+1978,Missouri Valley,1000063,Wichita State
+1978,PCAA,1000012,Cal State Fullerton
+1978,PCAA,278,Fresno State
+1978,PCAA,1000006,Long Beach State
+1978,PCAA,1000044,Pacific
+1978,PCAA,23,San José State
+1978,PCAA,328,Utah State
+1978,Pac-10,12,Arizona
+1978,Pac-10,9,Arizona State
+1978,Pac-10,25,California
+1978,Pac-10,2483,Oregon
+1978,Pac-10,204,Oregon State
+1978,Pac-10,24,Stanford
+1978,Pac-10,26,UCLA
+1978,Pac-10,30,USC
+1978,Pac-10,264,Washington
+1978,Pac-10,265,Washington State
+1978,SEC,333,Alabama
+1978,SEC,2,Auburn
+1978,SEC,57,Florida
+1978,SEC,61,Georgia
+1978,SEC,96,Kentucky
+1978,SEC,99,LSU
+1978,SEC,344,Mississippi State
+1978,SEC,145,Ole Miss
+1978,SEC,2633,Tennessee
+1978,SEC,238,Vanderbilt
+1978,Southern,2026,App State
+1978,Southern,236,Chattanooga
+1978,Southern,231,Furman
+1978,Southern,276,Marshall
+1978,Southern,2643,The Citadel
+1978,Southern,2678,VMI
+1978,Southern,2717,Western Carolina
+1978,Southland,2032,Arkansas State
+1978,Southland,2320,Lamar
+1978,Southland,309,Louisiana
+1978,Southland,2348,Louisiana Tech
+1978,Southland,2377,McNeese
+1978,Southland,1000058,Texas-Arlington
+1978,Southwest,8,Arkansas
+1978,Southwest,239,Baylor
+1978,Southwest,248,Houston
+1978,Southwest,242,Rice
+1978,Southwest,2567,SMU
+1978,Southwest,2628,TCU
+1978,Southwest,251,Texas
+1978,Southwest,245,Texas A&M
+1978,Southwest,2641,Texas Tech
+1978,Western Athletic,252,BYU
+1978,Western Athletic,36,Colorado State
+1978,Western Athletic,167,New Mexico
+1978,Western Athletic,21,San Diego State
+1978,Western Athletic,2638,UTEP
+1978,Western Athletic,254,Utah
+1978,Western Athletic,2751,Wyoming
+1979,ACC,228,Clemson
+1979,ACC,150,Duke
+1979,ACC,120,Maryland
+1979,ACC,152,NC State
+1979,ACC,153,North Carolina
+1979,ACC,258,Virginia
+1979,ACC,154,Wake Forest
+1979,Big 8,38,Colorado
+1979,Big 8,66,Iowa State
+1979,Big 8,2305,Kansas
+1979,Big 8,2306,Kansas State
+1979,Big 8,142,Missouri
+1979,Big 8,158,Nebraska
+1979,Big 8,201,Oklahoma
+1979,Big 8,197,Oklahoma State
+1979,Big Ten,356,Illinois
+1979,Big Ten,84,Indiana
+1979,Big Ten,2294,Iowa
+1979,Big Ten,130,Michigan
+1979,Big Ten,127,Michigan State
+1979,Big Ten,135,Minnesota
+1979,Big Ten,77,Northwestern
+1979,Big Ten,194,Ohio State
+1979,Big Ten,2509,Purdue
+1979,Big Ten,275,Wisconsin
+1979,FBS Independents,2005,Air Force
+1979,FBS Independents,349,Army
+1979,FBS Independents,103,Boston College
+1979,FBS Independents,2132,Cincinnati
+1979,FBS Independents,2142,Colgate
+1979,FBS Independents,151,East Carolina
+1979,FBS Independents,52,Florida State
+1979,FBS Independents,59,Georgia Tech
+1979,FBS Independents,107,Holy Cross
+1979,FBS Independents,2287,Illinois State
+1979,FBS Independents,97,Louisville
+1979,FBS Independents,235,Memphis
+1979,FBS Independents,2390,Miami
+1979,FBS Independents,2426,Navy
+1979,FBS Independents,249,North Texas
+1979,FBS Independents,87,Notre Dame
+1979,FBS Independents,213,Penn State
+1979,FBS Independents,221,Pittsburgh
+1979,FBS Independents,257,Richmond
+1979,FBS Independents,164,Rutgers
+1979,FBS Independents,2579,South Carolina
+1979,FBS Independents,2572,Southern Miss
+1979,FBS Independents,183,Syracuse
+1979,FBS Independents,218,Temple
+1979,FBS Independents,2634,Tennessee State
+1979,FBS Independents,2655,Tulane
+1979,FBS Independents,2433,UL Monroe
+1979,FBS Independents,2439,UNLV
+1979,FBS Independents,222,Villanova
+1979,FBS Independents,259,Virginia Tech
+1979,FBS Independents,277,West Virginia
+1979,FBS Independents,2729,William & Mary
+1979,Ivy,225,Brown
+1979,Ivy,171,Columbia
+1979,Ivy,172,Cornell
+1979,Ivy,159,Dartmouth
+1979,Ivy,108,Harvard
+1979,Ivy,219,Pennsylvania
+1979,Ivy,163,Princeton
+1979,Ivy,43,Yale
+1979,Mid-American,2050,Ball State
+1979,Mid-American,189,Bowling Green
+1979,Mid-American,2117,Central Michigan
+1979,Mid-American,2199,Eastern Michigan
+1979,Mid-American,2309,Kent State
+1979,Mid-American,193,Miami (OH)
+1979,Mid-American,2459,Northern Illinois
+1979,Mid-American,195,Ohio
+1979,Mid-American,2649,Toledo
+1979,Mid-American,2711,Western Michigan
+1979,Missouri Valley,2181,Drake
+1979,Missouri Valley,282,Indiana State
+1979,Missouri Valley,166,New Mexico State
+1979,Missouri Valley,79,Southern Illinois
+1979,Missouri Valley,202,Tulsa
+1979,Missouri Valley,2704,West Texas
+1979,Missouri Valley,1000063,Wichita State
+1979,PCAA,1000012,Cal State Fullerton
+1979,PCAA,278,Fresno State
+1979,PCAA,1000006,Long Beach State
+1979,PCAA,1000044,Pacific
+1979,PCAA,23,San José State
+1979,PCAA,328,Utah State
+1979,Pac-10,12,Arizona
+1979,Pac-10,9,Arizona State
+1979,Pac-10,25,California
+1979,Pac-10,2483,Oregon
+1979,Pac-10,204,Oregon State
+1979,Pac-10,24,Stanford
+1979,Pac-10,26,UCLA
+1979,Pac-10,30,USC
+1979,Pac-10,264,Washington
+1979,Pac-10,265,Washington State
+1979,SEC,333,Alabama
+1979,SEC,2,Auburn
+1979,SEC,57,Florida
+1979,SEC,61,Georgia
+1979,SEC,96,Kentucky
+1979,SEC,99,LSU
+1979,SEC,344,Mississippi State
+1979,SEC,145,Ole Miss
+1979,SEC,2633,Tennessee
+1979,SEC,238,Vanderbilt
+1979,Southern,2026,App State
+1979,Southern,236,Chattanooga
+1979,Southern,231,Furman
+1979,Southern,276,Marshall
+1979,Southern,2643,The Citadel
+1979,Southern,2678,VMI
+1979,Southern,2717,Western Carolina
+1979,Southland,2032,Arkansas State
+1979,Southland,2320,Lamar
+1979,Southland,309,Louisiana
+1979,Southland,2348,Louisiana Tech
+1979,Southland,2377,McNeese
+1979,Southland,1000058,Texas-Arlington
+1979,Southwest,8,Arkansas
+1979,Southwest,239,Baylor
+1979,Southwest,248,Houston
+1979,Southwest,242,Rice
+1979,Southwest,2567,SMU
+1979,Southwest,2628,TCU
+1979,Southwest,251,Texas
+1979,Southwest,245,Texas A&M
+1979,Southwest,2641,Texas Tech
+1979,Western Athletic,252,BYU
+1979,Western Athletic,36,Colorado State
+1979,Western Athletic,62,Hawai'i
+1979,Western Athletic,167,New Mexico
+1979,Western Athletic,21,San Diego State
+1979,Western Athletic,2638,UTEP
+1979,Western Athletic,254,Utah
+1979,Western Athletic,2751,Wyoming
+1980,ACC,228,Clemson
+1980,ACC,150,Duke
+1980,ACC,120,Maryland
+1980,ACC,152,NC State
+1980,ACC,153,North Carolina
+1980,ACC,258,Virginia
+1980,ACC,154,Wake Forest
+1980,Big 8,38,Colorado
+1980,Big 8,66,Iowa State
+1980,Big 8,2305,Kansas
+1980,Big 8,2306,Kansas State
+1980,Big 8,142,Missouri
+1980,Big 8,158,Nebraska
+1980,Big 8,201,Oklahoma
+1980,Big 8,197,Oklahoma State
+1980,Big Ten,356,Illinois
+1980,Big Ten,84,Indiana
+1980,Big Ten,2294,Iowa
+1980,Big Ten,130,Michigan
+1980,Big Ten,127,Michigan State
+1980,Big Ten,135,Minnesota
+1980,Big Ten,77,Northwestern
+1980,Big Ten,194,Ohio State
+1980,Big Ten,2509,Purdue
+1980,Big Ten,275,Wisconsin
+1980,FBS Independents,349,Army
+1980,FBS Independents,103,Boston College
+1980,FBS Independents,2132,Cincinnati
+1980,FBS Independents,2142,Colgate
+1980,FBS Independents,151,East Carolina
+1980,FBS Independents,52,Florida State
+1980,FBS Independents,59,Georgia Tech
+1980,FBS Independents,107,Holy Cross
+1980,FBS Independents,2287,Illinois State
+1980,FBS Independents,97,Louisville
+1980,FBS Independents,235,Memphis
+1980,FBS Independents,2390,Miami
+1980,FBS Independents,2426,Navy
+1980,FBS Independents,249,North Texas
+1980,FBS Independents,87,Notre Dame
+1980,FBS Independents,213,Penn State
+1980,FBS Independents,221,Pittsburgh
+1980,FBS Independents,257,Richmond
+1980,FBS Independents,164,Rutgers
+1980,FBS Independents,2579,South Carolina
+1980,FBS Independents,2572,Southern Miss
+1980,FBS Independents,183,Syracuse
+1980,FBS Independents,218,Temple
+1980,FBS Independents,2634,Tennessee State
+1980,FBS Independents,2655,Tulane
+1980,FBS Independents,2433,UL Monroe
+1980,FBS Independents,2439,UNLV
+1980,FBS Independents,222,Villanova
+1980,FBS Independents,259,Virginia Tech
+1980,FBS Independents,277,West Virginia
+1980,FBS Independents,2729,William & Mary
+1980,Ivy,225,Brown
+1980,Ivy,171,Columbia
+1980,Ivy,172,Cornell
+1980,Ivy,159,Dartmouth
+1980,Ivy,108,Harvard
+1980,Ivy,219,Pennsylvania
+1980,Ivy,163,Princeton
+1980,Ivy,43,Yale
+1980,Mid-American,2050,Ball State
+1980,Mid-American,189,Bowling Green
+1980,Mid-American,2117,Central Michigan
+1980,Mid-American,2199,Eastern Michigan
+1980,Mid-American,2309,Kent State
+1980,Mid-American,193,Miami (OH)
+1980,Mid-American,2459,Northern Illinois
+1980,Mid-American,195,Ohio
+1980,Mid-American,2649,Toledo
+1980,Mid-American,2711,Western Michigan
+1980,Missouri Valley,2181,Drake
+1980,Missouri Valley,282,Indiana State
+1980,Missouri Valley,166,New Mexico State
+1980,Missouri Valley,79,Southern Illinois
+1980,Missouri Valley,202,Tulsa
+1980,Missouri Valley,2704,West Texas
+1980,Missouri Valley,1000063,Wichita State
+1980,PCAA,1000012,Cal State Fullerton
+1980,PCAA,278,Fresno State
+1980,PCAA,1000006,Long Beach State
+1980,PCAA,1000044,Pacific
+1980,PCAA,23,San José State
+1980,PCAA,328,Utah State
+1980,Pac-10,12,Arizona
+1980,Pac-10,9,Arizona State
+1980,Pac-10,25,California
+1980,Pac-10,2483,Oregon
+1980,Pac-10,204,Oregon State
+1980,Pac-10,24,Stanford
+1980,Pac-10,26,UCLA
+1980,Pac-10,30,USC
+1980,Pac-10,264,Washington
+1980,Pac-10,265,Washington State
+1980,SEC,333,Alabama
+1980,SEC,2,Auburn
+1980,SEC,57,Florida
+1980,SEC,61,Georgia
+1980,SEC,96,Kentucky
+1980,SEC,99,LSU
+1980,SEC,344,Mississippi State
+1980,SEC,145,Ole Miss
+1980,SEC,2633,Tennessee
+1980,SEC,238,Vanderbilt
+1980,Southern,2026,App State
+1980,Southern,236,Chattanooga
+1980,Southern,231,Furman
+1980,Southern,276,Marshall
+1980,Southern,2643,The Citadel
+1980,Southern,2678,VMI
+1980,Southern,2717,Western Carolina
+1980,Southland,2032,Arkansas State
+1980,Southland,2320,Lamar
+1980,Southland,309,Louisiana
+1980,Southland,2348,Louisiana Tech
+1980,Southland,2377,McNeese
+1980,Southland,1000058,Texas-Arlington
+1980,Southwest,8,Arkansas
+1980,Southwest,239,Baylor
+1980,Southwest,248,Houston
+1980,Southwest,242,Rice
+1980,Southwest,2567,SMU
+1980,Southwest,2628,TCU
+1980,Southwest,251,Texas
+1980,Southwest,245,Texas A&M
+1980,Southwest,2641,Texas Tech
+1980,Western Athletic,2005,Air Force
+1980,Western Athletic,252,BYU
+1980,Western Athletic,36,Colorado State
+1980,Western Athletic,62,Hawai'i
+1980,Western Athletic,167,New Mexico
+1980,Western Athletic,21,San Diego State
+1980,Western Athletic,2638,UTEP
+1980,Western Athletic,254,Utah
+1980,Western Athletic,2751,Wyoming
+1981,ACC,228,Clemson
+1981,ACC,150,Duke
+1981,ACC,120,Maryland
+1981,ACC,152,NC State
+1981,ACC,153,North Carolina
+1981,ACC,258,Virginia
+1981,ACC,154,Wake Forest
+1981,Big 8,38,Colorado
+1981,Big 8,66,Iowa State
+1981,Big 8,2305,Kansas
+1981,Big 8,2306,Kansas State
+1981,Big 8,142,Missouri
+1981,Big 8,158,Nebraska
+1981,Big 8,201,Oklahoma
+1981,Big 8,197,Oklahoma State
+1981,Big Ten,356,Illinois
+1981,Big Ten,84,Indiana
+1981,Big Ten,2294,Iowa
+1981,Big Ten,130,Michigan
+1981,Big Ten,127,Michigan State
+1981,Big Ten,135,Minnesota
+1981,Big Ten,77,Northwestern
+1981,Big Ten,194,Ohio State
+1981,Big Ten,2509,Purdue
+1981,Big Ten,275,Wisconsin
+1981,FBS Independents,349,Army
+1981,FBS Independents,103,Boston College
+1981,FBS Independents,2132,Cincinnati
+1981,FBS Independents,2142,Colgate
+1981,FBS Independents,151,East Carolina
+1981,FBS Independents,52,Florida State
+1981,FBS Independents,59,Georgia Tech
+1981,FBS Independents,107,Holy Cross
+1981,FBS Independents,97,Louisville
+1981,FBS Independents,235,Memphis
+1981,FBS Independents,2390,Miami
+1981,FBS Independents,2426,Navy
+1981,FBS Independents,249,North Texas
+1981,FBS Independents,87,Notre Dame
+1981,FBS Independents,213,Penn State
+1981,FBS Independents,221,Pittsburgh
+1981,FBS Independents,257,Richmond
+1981,FBS Independents,164,Rutgers
+1981,FBS Independents,2579,South Carolina
+1981,FBS Independents,2572,Southern Miss
+1981,FBS Independents,183,Syracuse
+1981,FBS Independents,218,Temple
+1981,FBS Independents,2655,Tulane
+1981,FBS Independents,2433,UL Monroe
+1981,FBS Independents,2439,UNLV
+1981,FBS Independents,259,Virginia Tech
+1981,FBS Independents,277,West Virginia
+1981,FBS Independents,2729,William & Mary
+1981,Ivy,225,Brown
+1981,Ivy,171,Columbia
+1981,Ivy,172,Cornell
+1981,Ivy,159,Dartmouth
+1981,Ivy,108,Harvard
+1981,Ivy,219,Pennsylvania
+1981,Ivy,163,Princeton
+1981,Ivy,43,Yale
+1981,Mid-American,2050,Ball State
+1981,Mid-American,189,Bowling Green
+1981,Mid-American,2117,Central Michigan
+1981,Mid-American,2199,Eastern Michigan
+1981,Mid-American,2309,Kent State
+1981,Mid-American,193,Miami (OH)
+1981,Mid-American,2459,Northern Illinois
+1981,Mid-American,195,Ohio
+1981,Mid-American,2649,Toledo
+1981,Mid-American,2711,Western Michigan
+1981,Missouri Valley,2181,Drake
+1981,Missouri Valley,2287,Illinois State
+1981,Missouri Valley,282,Indiana State
+1981,Missouri Valley,166,New Mexico State
+1981,Missouri Valley,79,Southern Illinois
+1981,Missouri Valley,202,Tulsa
+1981,Missouri Valley,2704,West Texas
+1981,Missouri Valley,1000063,Wichita State
+1981,PCAA,1000012,Cal State Fullerton
+1981,PCAA,278,Fresno State
+1981,PCAA,1000006,Long Beach State
+1981,PCAA,1000044,Pacific
+1981,PCAA,23,San José State
+1981,PCAA,328,Utah State
+1981,Pac-10,12,Arizona
+1981,Pac-10,9,Arizona State
+1981,Pac-10,25,California
+1981,Pac-10,2483,Oregon
+1981,Pac-10,204,Oregon State
+1981,Pac-10,24,Stanford
+1981,Pac-10,26,UCLA
+1981,Pac-10,30,USC
+1981,Pac-10,264,Washington
+1981,Pac-10,265,Washington State
+1981,SEC,333,Alabama
+1981,SEC,2,Auburn
+1981,SEC,57,Florida
+1981,SEC,61,Georgia
+1981,SEC,96,Kentucky
+1981,SEC,99,LSU
+1981,SEC,344,Mississippi State
+1981,SEC,145,Ole Miss
+1981,SEC,2633,Tennessee
+1981,SEC,238,Vanderbilt
+1981,Southern,2026,App State
+1981,Southern,236,Chattanooga
+1981,Southern,231,Furman
+1981,Southern,276,Marshall
+1981,Southern,2643,The Citadel
+1981,Southern,2678,VMI
+1981,Southern,2717,Western Carolina
+1981,Southland,2032,Arkansas State
+1981,Southland,2320,Lamar
+1981,Southland,309,Louisiana
+1981,Southland,2348,Louisiana Tech
+1981,Southland,2377,McNeese
+1981,Southland,1000058,Texas-Arlington
+1981,Southwest,8,Arkansas
+1981,Southwest,239,Baylor
+1981,Southwest,248,Houston
+1981,Southwest,242,Rice
+1981,Southwest,2567,SMU
+1981,Southwest,2628,TCU
+1981,Southwest,251,Texas
+1981,Southwest,245,Texas A&M
+1981,Southwest,2641,Texas Tech
+1981,Western Athletic,2005,Air Force
+1981,Western Athletic,252,BYU
+1981,Western Athletic,36,Colorado State
+1981,Western Athletic,62,Hawai'i
+1981,Western Athletic,167,New Mexico
+1981,Western Athletic,21,San Diego State
+1981,Western Athletic,2638,UTEP
+1981,Western Athletic,254,Utah
+1981,Western Athletic,2751,Wyoming
+1982,ACC,228,Clemson
+1982,ACC,150,Duke
+1982,ACC,120,Maryland
+1982,ACC,152,NC State
+1982,ACC,153,North Carolina
+1982,ACC,258,Virginia
+1982,ACC,154,Wake Forest
+1982,Big 8,38,Colorado
+1982,Big 8,66,Iowa State
+1982,Big 8,2305,Kansas
+1982,Big 8,2306,Kansas State
+1982,Big 8,142,Missouri
+1982,Big 8,158,Nebraska
+1982,Big 8,201,Oklahoma
+1982,Big 8,197,Oklahoma State
+1982,Big Ten,356,Illinois
+1982,Big Ten,84,Indiana
+1982,Big Ten,2294,Iowa
+1982,Big Ten,130,Michigan
+1982,Big Ten,127,Michigan State
+1982,Big Ten,135,Minnesota
+1982,Big Ten,77,Northwestern
+1982,Big Ten,194,Ohio State
+1982,Big Ten,2509,Purdue
+1982,Big Ten,275,Wisconsin
+1982,FBS Independents,349,Army
+1982,FBS Independents,103,Boston College
+1982,FBS Independents,151,East Carolina
+1982,FBS Independents,52,Florida State
+1982,FBS Independents,59,Georgia Tech
+1982,FBS Independents,309,Louisiana
+1982,FBS Independents,97,Louisville
+1982,FBS Independents,235,Memphis
+1982,FBS Independents,2390,Miami
+1982,FBS Independents,2426,Navy
+1982,FBS Independents,87,Notre Dame
+1982,FBS Independents,213,Penn State
+1982,FBS Independents,221,Pittsburgh
+1982,FBS Independents,164,Rutgers
+1982,FBS Independents,2579,South Carolina
+1982,FBS Independents,2572,Southern Miss
+1982,FBS Independents,183,Syracuse
+1982,FBS Independents,218,Temple
+1982,FBS Independents,2655,Tulane
+1982,FBS Independents,259,Virginia Tech
+1982,FBS Independents,277,West Virginia
+1982,Mid-American,2050,Ball State
+1982,Mid-American,189,Bowling Green
+1982,Mid-American,2117,Central Michigan
+1982,Mid-American,2199,Eastern Michigan
+1982,Mid-American,2309,Kent State
+1982,Mid-American,193,Miami (OH)
+1982,Mid-American,2459,Northern Illinois
+1982,Mid-American,195,Ohio
+1982,Mid-American,2649,Toledo
+1982,Mid-American,2711,Western Michigan
+1982,Missouri Valley,166,New Mexico State
+1982,Missouri Valley,202,Tulsa
+1982,Missouri Valley,2704,West Texas
+1982,Missouri Valley,1000063,Wichita State
+1982,PCAA,1000012,Cal State Fullerton
+1982,PCAA,278,Fresno State
+1982,PCAA,1000006,Long Beach State
+1982,PCAA,1000044,Pacific
+1982,PCAA,23,San José State
+1982,PCAA,2439,UNLV
+1982,PCAA,328,Utah State
+1982,Pac-10,12,Arizona
+1982,Pac-10,9,Arizona State
+1982,Pac-10,25,California
+1982,Pac-10,2483,Oregon
+1982,Pac-10,204,Oregon State
+1982,Pac-10,24,Stanford
+1982,Pac-10,26,UCLA
+1982,Pac-10,30,USC
+1982,Pac-10,264,Washington
+1982,Pac-10,265,Washington State
+1982,SEC,333,Alabama
+1982,SEC,2,Auburn
+1982,SEC,57,Florida
+1982,SEC,61,Georgia
+1982,SEC,96,Kentucky
+1982,SEC,99,LSU
+1982,SEC,344,Mississippi State
+1982,SEC,145,Ole Miss
+1982,SEC,2633,Tennessee
+1982,SEC,238,Vanderbilt
+1982,Southwest,8,Arkansas
+1982,Southwest,239,Baylor
+1982,Southwest,248,Houston
+1982,Southwest,242,Rice
+1982,Southwest,2567,SMU
+1982,Southwest,2628,TCU
+1982,Southwest,251,Texas
+1982,Southwest,245,Texas A&M
+1982,Southwest,2641,Texas Tech
+1982,Western Athletic,2005,Air Force
+1982,Western Athletic,252,BYU
+1982,Western Athletic,36,Colorado State
+1982,Western Athletic,62,Hawai'i
+1982,Western Athletic,167,New Mexico
+1982,Western Athletic,21,San Diego State
+1982,Western Athletic,2638,UTEP
+1982,Western Athletic,254,Utah
+1982,Western Athletic,2751,Wyoming
+1983,ACC,228,Clemson
+1983,ACC,150,Duke
+1983,ACC,59,Georgia Tech
+1983,ACC,120,Maryland
+1983,ACC,152,NC State
+1983,ACC,153,North Carolina
+1983,ACC,258,Virginia
+1983,ACC,154,Wake Forest
+1983,Big 8,38,Colorado
+1983,Big 8,66,Iowa State
+1983,Big 8,2305,Kansas
+1983,Big 8,2306,Kansas State
+1983,Big 8,142,Missouri
+1983,Big 8,158,Nebraska
+1983,Big 8,201,Oklahoma
+1983,Big 8,197,Oklahoma State
+1983,Big Ten,356,Illinois
+1983,Big Ten,84,Indiana
+1983,Big Ten,2294,Iowa
+1983,Big Ten,130,Michigan
+1983,Big Ten,127,Michigan State
+1983,Big Ten,135,Minnesota
+1983,Big Ten,77,Northwestern
+1983,Big Ten,194,Ohio State
+1983,Big Ten,2509,Purdue
+1983,Big Ten,275,Wisconsin
+1983,FBS Independents,349,Army
+1983,FBS Independents,103,Boston College
+1983,FBS Independents,151,East Carolina
+1983,FBS Independents,52,Florida State
+1983,FBS Independents,309,Louisiana
+1983,FBS Independents,97,Louisville
+1983,FBS Independents,235,Memphis
+1983,FBS Independents,2390,Miami
+1983,FBS Independents,2426,Navy
+1983,FBS Independents,87,Notre Dame
+1983,FBS Independents,213,Penn State
+1983,FBS Independents,221,Pittsburgh
+1983,FBS Independents,164,Rutgers
+1983,FBS Independents,2579,South Carolina
+1983,FBS Independents,2572,Southern Miss
+1983,FBS Independents,183,Syracuse
+1983,FBS Independents,218,Temple
+1983,FBS Independents,2655,Tulane
+1983,FBS Independents,259,Virginia Tech
+1983,FBS Independents,277,West Virginia
+1983,Mid-American,2050,Ball State
+1983,Mid-American,189,Bowling Green
+1983,Mid-American,2117,Central Michigan
+1983,Mid-American,2199,Eastern Michigan
+1983,Mid-American,2309,Kent State
+1983,Mid-American,193,Miami (OH)
+1983,Mid-American,2459,Northern Illinois
+1983,Mid-American,195,Ohio
+1983,Mid-American,2649,Toledo
+1983,Mid-American,2711,Western Michigan
+1983,Missouri Valley,166,New Mexico State
+1983,Missouri Valley,202,Tulsa
+1983,Missouri Valley,2704,West Texas
+1983,Missouri Valley,1000063,Wichita State
+1983,PCAA,1000012,Cal State Fullerton
+1983,PCAA,278,Fresno State
+1983,PCAA,1000006,Long Beach State
+1983,PCAA,1000044,Pacific
+1983,PCAA,23,San José State
+1983,PCAA,2439,UNLV
+1983,PCAA,328,Utah State
+1983,Pac-10,12,Arizona
+1983,Pac-10,9,Arizona State
+1983,Pac-10,25,California
+1983,Pac-10,2483,Oregon
+1983,Pac-10,204,Oregon State
+1983,Pac-10,24,Stanford
+1983,Pac-10,26,UCLA
+1983,Pac-10,30,USC
+1983,Pac-10,264,Washington
+1983,Pac-10,265,Washington State
+1983,SEC,333,Alabama
+1983,SEC,2,Auburn
+1983,SEC,57,Florida
+1983,SEC,61,Georgia
+1983,SEC,96,Kentucky
+1983,SEC,99,LSU
+1983,SEC,344,Mississippi State
+1983,SEC,145,Ole Miss
+1983,SEC,2633,Tennessee
+1983,SEC,238,Vanderbilt
+1983,Southwest,8,Arkansas
+1983,Southwest,239,Baylor
+1983,Southwest,248,Houston
+1983,Southwest,242,Rice
+1983,Southwest,2567,SMU
+1983,Southwest,2628,TCU
+1983,Southwest,251,Texas
+1983,Southwest,245,Texas A&M
+1983,Southwest,2641,Texas Tech
+1983,Western Athletic,2005,Air Force
+1983,Western Athletic,252,BYU
+1983,Western Athletic,36,Colorado State
+1983,Western Athletic,62,Hawai'i
+1983,Western Athletic,167,New Mexico
+1983,Western Athletic,21,San Diego State
+1983,Western Athletic,2638,UTEP
+1983,Western Athletic,254,Utah
+1983,Western Athletic,2751,Wyoming
+1984,ACC,228,Clemson
+1984,ACC,150,Duke
+1984,ACC,59,Georgia Tech
+1984,ACC,120,Maryland
+1984,ACC,152,NC State
+1984,ACC,153,North Carolina
+1984,ACC,258,Virginia
+1984,ACC,154,Wake Forest
+1984,Big 8,38,Colorado
+1984,Big 8,66,Iowa State
+1984,Big 8,2305,Kansas
+1984,Big 8,2306,Kansas State
+1984,Big 8,142,Missouri
+1984,Big 8,158,Nebraska
+1984,Big 8,201,Oklahoma
+1984,Big 8,197,Oklahoma State
+1984,Big Ten,356,Illinois
+1984,Big Ten,84,Indiana
+1984,Big Ten,2294,Iowa
+1984,Big Ten,130,Michigan
+1984,Big Ten,127,Michigan State
+1984,Big Ten,135,Minnesota
+1984,Big Ten,77,Northwestern
+1984,Big Ten,194,Ohio State
+1984,Big Ten,2509,Purdue
+1984,Big Ten,275,Wisconsin
+1984,FBS Independents,349,Army
+1984,FBS Independents,103,Boston College
+1984,FBS Independents,2132,Cincinnati
+1984,FBS Independents,151,East Carolina
+1984,FBS Independents,52,Florida State
+1984,FBS Independents,309,Louisiana
+1984,FBS Independents,97,Louisville
+1984,FBS Independents,235,Memphis
+1984,FBS Independents,2390,Miami
+1984,FBS Independents,2426,Navy
+1984,FBS Independents,87,Notre Dame
+1984,FBS Independents,213,Penn State
+1984,FBS Independents,221,Pittsburgh
+1984,FBS Independents,164,Rutgers
+1984,FBS Independents,2579,South Carolina
+1984,FBS Independents,2572,Southern Miss
+1984,FBS Independents,183,Syracuse
+1984,FBS Independents,218,Temple
+1984,FBS Independents,2655,Tulane
+1984,FBS Independents,259,Virginia Tech
+1984,FBS Independents,277,West Virginia
+1984,Mid-American,2050,Ball State
+1984,Mid-American,189,Bowling Green
+1984,Mid-American,2117,Central Michigan
+1984,Mid-American,2199,Eastern Michigan
+1984,Mid-American,2309,Kent State
+1984,Mid-American,193,Miami (OH)
+1984,Mid-American,2459,Northern Illinois
+1984,Mid-American,195,Ohio
+1984,Mid-American,2649,Toledo
+1984,Mid-American,2711,Western Michigan
+1984,Missouri Valley,202,Tulsa
+1984,Missouri Valley,2704,West Texas
+1984,Missouri Valley,1000063,Wichita State
+1984,PCAA,1000012,Cal State Fullerton
+1984,PCAA,278,Fresno State
+1984,PCAA,1000006,Long Beach State
+1984,PCAA,166,New Mexico State
+1984,PCAA,1000044,Pacific
+1984,PCAA,23,San José State
+1984,PCAA,2439,UNLV
+1984,PCAA,328,Utah State
+1984,Pac-10,12,Arizona
+1984,Pac-10,9,Arizona State
+1984,Pac-10,25,California
+1984,Pac-10,2483,Oregon
+1984,Pac-10,204,Oregon State
+1984,Pac-10,24,Stanford
+1984,Pac-10,26,UCLA
+1984,Pac-10,30,USC
+1984,Pac-10,264,Washington
+1984,Pac-10,265,Washington State
+1984,SEC,333,Alabama
+1984,SEC,2,Auburn
+1984,SEC,57,Florida
+1984,SEC,61,Georgia
+1984,SEC,96,Kentucky
+1984,SEC,99,LSU
+1984,SEC,344,Mississippi State
+1984,SEC,145,Ole Miss
+1984,SEC,2633,Tennessee
+1984,SEC,238,Vanderbilt
+1984,Southwest,8,Arkansas
+1984,Southwest,239,Baylor
+1984,Southwest,248,Houston
+1984,Southwest,242,Rice
+1984,Southwest,2567,SMU
+1984,Southwest,2628,TCU
+1984,Southwest,251,Texas
+1984,Southwest,245,Texas A&M
+1984,Southwest,2641,Texas Tech
+1984,Western Athletic,2005,Air Force
+1984,Western Athletic,252,BYU
+1984,Western Athletic,36,Colorado State
+1984,Western Athletic,62,Hawai'i
+1984,Western Athletic,167,New Mexico
+1984,Western Athletic,21,San Diego State
+1984,Western Athletic,2638,UTEP
+1984,Western Athletic,254,Utah
+1984,Western Athletic,2751,Wyoming
+1985,ACC,228,Clemson
+1985,ACC,150,Duke
+1985,ACC,59,Georgia Tech
+1985,ACC,120,Maryland
+1985,ACC,152,NC State
+1985,ACC,153,North Carolina
+1985,ACC,258,Virginia
+1985,ACC,154,Wake Forest
+1985,Big 8,38,Colorado
+1985,Big 8,66,Iowa State
+1985,Big 8,2305,Kansas
+1985,Big 8,2306,Kansas State
+1985,Big 8,142,Missouri
+1985,Big 8,158,Nebraska
+1985,Big 8,201,Oklahoma
+1985,Big 8,197,Oklahoma State
+1985,Big Ten,356,Illinois
+1985,Big Ten,84,Indiana
+1985,Big Ten,2294,Iowa
+1985,Big Ten,130,Michigan
+1985,Big Ten,127,Michigan State
+1985,Big Ten,135,Minnesota
+1985,Big Ten,77,Northwestern
+1985,Big Ten,194,Ohio State
+1985,Big Ten,2509,Purdue
+1985,Big Ten,275,Wisconsin
+1985,FBS Independents,349,Army
+1985,FBS Independents,103,Boston College
+1985,FBS Independents,2132,Cincinnati
+1985,FBS Independents,151,East Carolina
+1985,FBS Independents,52,Florida State
+1985,FBS Independents,309,Louisiana
+1985,FBS Independents,97,Louisville
+1985,FBS Independents,235,Memphis
+1985,FBS Independents,2390,Miami
+1985,FBS Independents,2426,Navy
+1985,FBS Independents,87,Notre Dame
+1985,FBS Independents,213,Penn State
+1985,FBS Independents,221,Pittsburgh
+1985,FBS Independents,164,Rutgers
+1985,FBS Independents,2579,South Carolina
+1985,FBS Independents,2572,Southern Miss
+1985,FBS Independents,183,Syracuse
+1985,FBS Independents,218,Temple
+1985,FBS Independents,2655,Tulane
+1985,FBS Independents,259,Virginia Tech
+1985,FBS Independents,277,West Virginia
+1985,Mid-American,2050,Ball State
+1985,Mid-American,189,Bowling Green
+1985,Mid-American,2117,Central Michigan
+1985,Mid-American,2199,Eastern Michigan
+1985,Mid-American,2309,Kent State
+1985,Mid-American,193,Miami (OH)
+1985,Mid-American,2459,Northern Illinois
+1985,Mid-American,195,Ohio
+1985,Mid-American,2649,Toledo
+1985,Mid-American,2711,Western Michigan
+1985,Missouri Valley,202,Tulsa
+1985,Missouri Valley,2704,West Texas
+1985,Missouri Valley,1000063,Wichita State
+1985,PCAA,1000012,Cal State Fullerton
+1985,PCAA,278,Fresno State
+1985,PCAA,1000006,Long Beach State
+1985,PCAA,166,New Mexico State
+1985,PCAA,1000044,Pacific
+1985,PCAA,23,San José State
+1985,PCAA,2439,UNLV
+1985,PCAA,328,Utah State
+1985,Pac-10,12,Arizona
+1985,Pac-10,9,Arizona State
+1985,Pac-10,25,California
+1985,Pac-10,2483,Oregon
+1985,Pac-10,204,Oregon State
+1985,Pac-10,24,Stanford
+1985,Pac-10,26,UCLA
+1985,Pac-10,30,USC
+1985,Pac-10,264,Washington
+1985,Pac-10,265,Washington State
+1985,SEC,333,Alabama
+1985,SEC,2,Auburn
+1985,SEC,57,Florida
+1985,SEC,61,Georgia
+1985,SEC,96,Kentucky
+1985,SEC,99,LSU
+1985,SEC,344,Mississippi State
+1985,SEC,145,Ole Miss
+1985,SEC,2633,Tennessee
+1985,SEC,238,Vanderbilt
+1985,Southwest,8,Arkansas
+1985,Southwest,239,Baylor
+1985,Southwest,248,Houston
+1985,Southwest,242,Rice
+1985,Southwest,2567,SMU
+1985,Southwest,2628,TCU
+1985,Southwest,251,Texas
+1985,Southwest,245,Texas A&M
+1985,Southwest,2641,Texas Tech
+1985,Western Athletic,2005,Air Force
+1985,Western Athletic,252,BYU
+1985,Western Athletic,36,Colorado State
+1985,Western Athletic,62,Hawai'i
+1985,Western Athletic,167,New Mexico
+1985,Western Athletic,21,San Diego State
+1985,Western Athletic,2638,UTEP
+1985,Western Athletic,254,Utah
+1985,Western Athletic,2751,Wyoming
+1986,ACC,228,Clemson
+1986,ACC,150,Duke
+1986,ACC,59,Georgia Tech
+1986,ACC,120,Maryland
+1986,ACC,152,NC State
+1986,ACC,153,North Carolina
+1986,ACC,258,Virginia
+1986,ACC,154,Wake Forest
+1986,Big 8,38,Colorado
+1986,Big 8,66,Iowa State
+1986,Big 8,2305,Kansas
+1986,Big 8,2306,Kansas State
+1986,Big 8,142,Missouri
+1986,Big 8,158,Nebraska
+1986,Big 8,201,Oklahoma
+1986,Big 8,197,Oklahoma State
+1986,Big Ten,356,Illinois
+1986,Big Ten,84,Indiana
+1986,Big Ten,2294,Iowa
+1986,Big Ten,130,Michigan
+1986,Big Ten,127,Michigan State
+1986,Big Ten,135,Minnesota
+1986,Big Ten,77,Northwestern
+1986,Big Ten,194,Ohio State
+1986,Big Ten,2509,Purdue
+1986,Big Ten,275,Wisconsin
+1986,FBS Independents,349,Army
+1986,FBS Independents,103,Boston College
+1986,FBS Independents,2132,Cincinnati
+1986,FBS Independents,151,East Carolina
+1986,FBS Independents,52,Florida State
+1986,FBS Independents,309,Louisiana
+1986,FBS Independents,97,Louisville
+1986,FBS Independents,235,Memphis
+1986,FBS Independents,2390,Miami
+1986,FBS Independents,2426,Navy
+1986,FBS Independents,2459,Northern Illinois
+1986,FBS Independents,87,Notre Dame
+1986,FBS Independents,213,Penn State
+1986,FBS Independents,221,Pittsburgh
+1986,FBS Independents,164,Rutgers
+1986,FBS Independents,2579,South Carolina
+1986,FBS Independents,2572,Southern Miss
+1986,FBS Independents,183,Syracuse
+1986,FBS Independents,218,Temple
+1986,FBS Independents,2655,Tulane
+1986,FBS Independents,202,Tulsa
+1986,FBS Independents,259,Virginia Tech
+1986,FBS Independents,277,West Virginia
+1986,FBS Independents,1000063,Wichita State
+1986,Mid-American,2050,Ball State
+1986,Mid-American,189,Bowling Green
+1986,Mid-American,2117,Central Michigan
+1986,Mid-American,2199,Eastern Michigan
+1986,Mid-American,2309,Kent State
+1986,Mid-American,193,Miami (OH)
+1986,Mid-American,195,Ohio
+1986,Mid-American,2649,Toledo
+1986,Mid-American,2711,Western Michigan
+1986,PCAA,1000012,Cal State Fullerton
+1986,PCAA,278,Fresno State
+1986,PCAA,1000006,Long Beach State
+1986,PCAA,166,New Mexico State
+1986,PCAA,1000044,Pacific
+1986,PCAA,23,San José State
+1986,PCAA,2439,UNLV
+1986,PCAA,328,Utah State
+1986,Pac-10,12,Arizona
+1986,Pac-10,9,Arizona State
+1986,Pac-10,25,California
+1986,Pac-10,2483,Oregon
+1986,Pac-10,204,Oregon State
+1986,Pac-10,24,Stanford
+1986,Pac-10,26,UCLA
+1986,Pac-10,30,USC
+1986,Pac-10,264,Washington
+1986,Pac-10,265,Washington State
+1986,SEC,333,Alabama
+1986,SEC,2,Auburn
+1986,SEC,57,Florida
+1986,SEC,61,Georgia
+1986,SEC,96,Kentucky
+1986,SEC,99,LSU
+1986,SEC,344,Mississippi State
+1986,SEC,145,Ole Miss
+1986,SEC,2633,Tennessee
+1986,SEC,238,Vanderbilt
+1986,Southwest,8,Arkansas
+1986,Southwest,239,Baylor
+1986,Southwest,248,Houston
+1986,Southwest,242,Rice
+1986,Southwest,2567,SMU
+1986,Southwest,2628,TCU
+1986,Southwest,251,Texas
+1986,Southwest,245,Texas A&M
+1986,Southwest,2641,Texas Tech
+1986,Western Athletic,2005,Air Force
+1986,Western Athletic,252,BYU
+1986,Western Athletic,36,Colorado State
+1986,Western Athletic,62,Hawai'i
+1986,Western Athletic,167,New Mexico
+1986,Western Athletic,21,San Diego State
+1986,Western Athletic,2638,UTEP
+1986,Western Athletic,254,Utah
+1986,Western Athletic,2751,Wyoming
+1987,ACC,228,Clemson
+1987,ACC,150,Duke
+1987,ACC,59,Georgia Tech
+1987,ACC,120,Maryland
+1987,ACC,152,NC State
+1987,ACC,153,North Carolina
+1987,ACC,258,Virginia
+1987,ACC,154,Wake Forest
+1987,Big 8,38,Colorado
+1987,Big 8,66,Iowa State
+1987,Big 8,2305,Kansas
+1987,Big 8,2306,Kansas State
+1987,Big 8,142,Missouri
+1987,Big 8,158,Nebraska
+1987,Big 8,201,Oklahoma
+1987,Big 8,197,Oklahoma State
+1987,Big Ten,356,Illinois
+1987,Big Ten,84,Indiana
+1987,Big Ten,2294,Iowa
+1987,Big Ten,130,Michigan
+1987,Big Ten,127,Michigan State
+1987,Big Ten,135,Minnesota
+1987,Big Ten,77,Northwestern
+1987,Big Ten,194,Ohio State
+1987,Big Ten,2509,Purdue
+1987,Big Ten,275,Wisconsin
+1987,FBS Independents,2006,Akron
+1987,FBS Independents,349,Army
+1987,FBS Independents,103,Boston College
+1987,FBS Independents,2132,Cincinnati
+1987,FBS Independents,151,East Carolina
+1987,FBS Independents,52,Florida State
+1987,FBS Independents,309,Louisiana
+1987,FBS Independents,97,Louisville
+1987,FBS Independents,235,Memphis
+1987,FBS Independents,2390,Miami
+1987,FBS Independents,2426,Navy
+1987,FBS Independents,2459,Northern Illinois
+1987,FBS Independents,87,Notre Dame
+1987,FBS Independents,213,Penn State
+1987,FBS Independents,221,Pittsburgh
+1987,FBS Independents,164,Rutgers
+1987,FBS Independents,2579,South Carolina
+1987,FBS Independents,2572,Southern Miss
+1987,FBS Independents,183,Syracuse
+1987,FBS Independents,218,Temple
+1987,FBS Independents,2655,Tulane
+1987,FBS Independents,202,Tulsa
+1987,FBS Independents,259,Virginia Tech
+1987,FBS Independents,277,West Virginia
+1987,Mid-American,2050,Ball State
+1987,Mid-American,189,Bowling Green
+1987,Mid-American,2117,Central Michigan
+1987,Mid-American,2199,Eastern Michigan
+1987,Mid-American,2309,Kent State
+1987,Mid-American,193,Miami (OH)
+1987,Mid-American,195,Ohio
+1987,Mid-American,2649,Toledo
+1987,Mid-American,2711,Western Michigan
+1987,PCAA,1000012,Cal State Fullerton
+1987,PCAA,278,Fresno State
+1987,PCAA,1000006,Long Beach State
+1987,PCAA,166,New Mexico State
+1987,PCAA,1000044,Pacific
+1987,PCAA,23,San José State
+1987,PCAA,2439,UNLV
+1987,PCAA,328,Utah State
+1987,Pac-10,12,Arizona
+1987,Pac-10,9,Arizona State
+1987,Pac-10,25,California
+1987,Pac-10,2483,Oregon
+1987,Pac-10,204,Oregon State
+1987,Pac-10,24,Stanford
+1987,Pac-10,26,UCLA
+1987,Pac-10,30,USC
+1987,Pac-10,264,Washington
+1987,Pac-10,265,Washington State
+1987,SEC,333,Alabama
+1987,SEC,2,Auburn
+1987,SEC,57,Florida
+1987,SEC,61,Georgia
+1987,SEC,96,Kentucky
+1987,SEC,99,LSU
+1987,SEC,344,Mississippi State
+1987,SEC,145,Ole Miss
+1987,SEC,2633,Tennessee
+1987,SEC,238,Vanderbilt
+1987,Southwest,8,Arkansas
+1987,Southwest,239,Baylor
+1987,Southwest,248,Houston
+1987,Southwest,242,Rice
+1987,Southwest,2628,TCU
+1987,Southwest,251,Texas
+1987,Southwest,245,Texas A&M
+1987,Southwest,2641,Texas Tech
+1987,Western Athletic,2005,Air Force
+1987,Western Athletic,252,BYU
+1987,Western Athletic,36,Colorado State
+1987,Western Athletic,62,Hawai'i
+1987,Western Athletic,167,New Mexico
+1987,Western Athletic,21,San Diego State
+1987,Western Athletic,2638,UTEP
+1987,Western Athletic,254,Utah
+1987,Western Athletic,2751,Wyoming
+1988,ACC,228,Clemson
+1988,ACC,150,Duke
+1988,ACC,59,Georgia Tech
+1988,ACC,120,Maryland
+1988,ACC,152,NC State
+1988,ACC,153,North Carolina
+1988,ACC,258,Virginia
+1988,ACC,154,Wake Forest
+1988,Big 8,38,Colorado
+1988,Big 8,66,Iowa State
+1988,Big 8,2305,Kansas
+1988,Big 8,2306,Kansas State
+1988,Big 8,142,Missouri
+1988,Big 8,158,Nebraska
+1988,Big 8,201,Oklahoma
+1988,Big 8,197,Oklahoma State
+1988,Big Ten,356,Illinois
+1988,Big Ten,84,Indiana
+1988,Big Ten,2294,Iowa
+1988,Big Ten,130,Michigan
+1988,Big Ten,127,Michigan State
+1988,Big Ten,135,Minnesota
+1988,Big Ten,77,Northwestern
+1988,Big Ten,194,Ohio State
+1988,Big Ten,2509,Purdue
+1988,Big Ten,275,Wisconsin
+1988,Big West,1000012,Cal State Fullerton
+1988,Big West,278,Fresno State
+1988,Big West,1000006,Long Beach State
+1988,Big West,166,New Mexico State
+1988,Big West,1000044,Pacific
+1988,Big West,23,San José State
+1988,Big West,2439,UNLV
+1988,Big West,328,Utah State
+1988,FBS Independents,2006,Akron
+1988,FBS Independents,349,Army
+1988,FBS Independents,103,Boston College
+1988,FBS Independents,2132,Cincinnati
+1988,FBS Independents,151,East Carolina
+1988,FBS Independents,52,Florida State
+1988,FBS Independents,309,Louisiana
+1988,FBS Independents,97,Louisville
+1988,FBS Independents,235,Memphis
+1988,FBS Independents,2390,Miami
+1988,FBS Independents,2426,Navy
+1988,FBS Independents,2459,Northern Illinois
+1988,FBS Independents,87,Notre Dame
+1988,FBS Independents,213,Penn State
+1988,FBS Independents,221,Pittsburgh
+1988,FBS Independents,164,Rutgers
+1988,FBS Independents,2579,South Carolina
+1988,FBS Independents,2572,Southern Miss
+1988,FBS Independents,183,Syracuse
+1988,FBS Independents,218,Temple
+1988,FBS Independents,2655,Tulane
+1988,FBS Independents,202,Tulsa
+1988,FBS Independents,259,Virginia Tech
+1988,FBS Independents,277,West Virginia
+1988,Mid-American,2050,Ball State
+1988,Mid-American,189,Bowling Green
+1988,Mid-American,2117,Central Michigan
+1988,Mid-American,2199,Eastern Michigan
+1988,Mid-American,2309,Kent State
+1988,Mid-American,193,Miami (OH)
+1988,Mid-American,195,Ohio
+1988,Mid-American,2649,Toledo
+1988,Mid-American,2711,Western Michigan
+1988,Pac-10,12,Arizona
+1988,Pac-10,9,Arizona State
+1988,Pac-10,25,California
+1988,Pac-10,2483,Oregon
+1988,Pac-10,204,Oregon State
+1988,Pac-10,24,Stanford
+1988,Pac-10,26,UCLA
+1988,Pac-10,30,USC
+1988,Pac-10,264,Washington
+1988,Pac-10,265,Washington State
+1988,SEC,333,Alabama
+1988,SEC,2,Auburn
+1988,SEC,57,Florida
+1988,SEC,61,Georgia
+1988,SEC,96,Kentucky
+1988,SEC,99,LSU
+1988,SEC,344,Mississippi State
+1988,SEC,145,Ole Miss
+1988,SEC,2633,Tennessee
+1988,SEC,238,Vanderbilt
+1988,Southwest,8,Arkansas
+1988,Southwest,239,Baylor
+1988,Southwest,248,Houston
+1988,Southwest,242,Rice
+1988,Southwest,2628,TCU
+1988,Southwest,251,Texas
+1988,Southwest,245,Texas A&M
+1988,Southwest,2641,Texas Tech
+1988,Western Athletic,2005,Air Force
+1988,Western Athletic,252,BYU
+1988,Western Athletic,36,Colorado State
+1988,Western Athletic,62,Hawai'i
+1988,Western Athletic,167,New Mexico
+1988,Western Athletic,21,San Diego State
+1988,Western Athletic,2638,UTEP
+1988,Western Athletic,254,Utah
+1988,Western Athletic,2751,Wyoming
+1989,ACC,228,Clemson
+1989,ACC,150,Duke
+1989,ACC,59,Georgia Tech
+1989,ACC,120,Maryland
+1989,ACC,152,NC State
+1989,ACC,153,North Carolina
+1989,ACC,258,Virginia
+1989,ACC,154,Wake Forest
+1989,Big 8,38,Colorado
+1989,Big 8,66,Iowa State
+1989,Big 8,2305,Kansas
+1989,Big 8,2306,Kansas State
+1989,Big 8,142,Missouri
+1989,Big 8,158,Nebraska
+1989,Big 8,201,Oklahoma
+1989,Big 8,197,Oklahoma State
+1989,Big Ten,356,Illinois
+1989,Big Ten,84,Indiana
+1989,Big Ten,2294,Iowa
+1989,Big Ten,130,Michigan
+1989,Big Ten,127,Michigan State
+1989,Big Ten,135,Minnesota
+1989,Big Ten,77,Northwestern
+1989,Big Ten,194,Ohio State
+1989,Big Ten,2509,Purdue
+1989,Big Ten,275,Wisconsin
+1989,Big West,1000012,Cal State Fullerton
+1989,Big West,278,Fresno State
+1989,Big West,1000006,Long Beach State
+1989,Big West,166,New Mexico State
+1989,Big West,1000044,Pacific
+1989,Big West,23,San José State
+1989,Big West,2439,UNLV
+1989,Big West,328,Utah State
+1989,FBS Independents,2006,Akron
+1989,FBS Independents,349,Army
+1989,FBS Independents,103,Boston College
+1989,FBS Independents,2132,Cincinnati
+1989,FBS Independents,151,East Carolina
+1989,FBS Independents,52,Florida State
+1989,FBS Independents,309,Louisiana
+1989,FBS Independents,2348,Louisiana Tech
+1989,FBS Independents,97,Louisville
+1989,FBS Independents,235,Memphis
+1989,FBS Independents,2390,Miami
+1989,FBS Independents,2426,Navy
+1989,FBS Independents,2459,Northern Illinois
+1989,FBS Independents,87,Notre Dame
+1989,FBS Independents,213,Penn State
+1989,FBS Independents,221,Pittsburgh
+1989,FBS Independents,164,Rutgers
+1989,FBS Independents,2579,South Carolina
+1989,FBS Independents,2572,Southern Miss
+1989,FBS Independents,183,Syracuse
+1989,FBS Independents,218,Temple
+1989,FBS Independents,2655,Tulane
+1989,FBS Independents,202,Tulsa
+1989,FBS Independents,259,Virginia Tech
+1989,FBS Independents,277,West Virginia
+1989,Mid-American,2050,Ball State
+1989,Mid-American,189,Bowling Green
+1989,Mid-American,2117,Central Michigan
+1989,Mid-American,2199,Eastern Michigan
+1989,Mid-American,2309,Kent State
+1989,Mid-American,193,Miami (OH)
+1989,Mid-American,195,Ohio
+1989,Mid-American,2649,Toledo
+1989,Mid-American,2711,Western Michigan
+1989,Pac-10,12,Arizona
+1989,Pac-10,9,Arizona State
+1989,Pac-10,25,California
+1989,Pac-10,2483,Oregon
+1989,Pac-10,204,Oregon State
+1989,Pac-10,24,Stanford
+1989,Pac-10,26,UCLA
+1989,Pac-10,30,USC
+1989,Pac-10,264,Washington
+1989,Pac-10,265,Washington State
+1989,SEC,333,Alabama
+1989,SEC,2,Auburn
+1989,SEC,57,Florida
+1989,SEC,61,Georgia
+1989,SEC,96,Kentucky
+1989,SEC,99,LSU
+1989,SEC,344,Mississippi State
+1989,SEC,145,Ole Miss
+1989,SEC,2633,Tennessee
+1989,SEC,238,Vanderbilt
+1989,Southwest,8,Arkansas
+1989,Southwest,239,Baylor
+1989,Southwest,248,Houston
+1989,Southwest,242,Rice
+1989,Southwest,2567,SMU
+1989,Southwest,2628,TCU
+1989,Southwest,251,Texas
+1989,Southwest,245,Texas A&M
+1989,Southwest,2641,Texas Tech
+1989,Western Athletic,2005,Air Force
+1989,Western Athletic,252,BYU
+1989,Western Athletic,36,Colorado State
+1989,Western Athletic,62,Hawai'i
+1989,Western Athletic,167,New Mexico
+1989,Western Athletic,21,San Diego State
+1989,Western Athletic,2638,UTEP
+1989,Western Athletic,254,Utah
+1989,Western Athletic,2751,Wyoming
+1990,ACC,228,Clemson
+1990,ACC,150,Duke
+1990,ACC,59,Georgia Tech
+1990,ACC,120,Maryland
+1990,ACC,152,NC State
+1990,ACC,153,North Carolina
+1990,ACC,258,Virginia
+1990,ACC,154,Wake Forest
+1990,Big 8,38,Colorado
+1990,Big 8,66,Iowa State
+1990,Big 8,2305,Kansas
+1990,Big 8,2306,Kansas State
+1990,Big 8,142,Missouri
+1990,Big 8,158,Nebraska
+1990,Big 8,201,Oklahoma
+1990,Big 8,197,Oklahoma State
+1990,Big Ten,356,Illinois
+1990,Big Ten,84,Indiana
+1990,Big Ten,2294,Iowa
+1990,Big Ten,130,Michigan
+1990,Big Ten,127,Michigan State
+1990,Big Ten,135,Minnesota
+1990,Big Ten,77,Northwestern
+1990,Big Ten,194,Ohio State
+1990,Big Ten,2509,Purdue
+1990,Big Ten,275,Wisconsin
+1990,Big West,1000012,Cal State Fullerton
+1990,Big West,278,Fresno State
+1990,Big West,1000006,Long Beach State
+1990,Big West,166,New Mexico State
+1990,Big West,1000044,Pacific
+1990,Big West,23,San José State
+1990,Big West,2439,UNLV
+1990,Big West,328,Utah State
+1990,FBS Independents,2006,Akron
+1990,FBS Independents,2032,Arkansas State
+1990,FBS Independents,349,Army
+1990,FBS Independents,103,Boston College
+1990,FBS Independents,2132,Cincinnati
+1990,FBS Independents,151,East Carolina
+1990,FBS Independents,52,Florida State
+1990,FBS Independents,309,Louisiana
+1990,FBS Independents,2348,Louisiana Tech
+1990,FBS Independents,97,Louisville
+1990,FBS Independents,235,Memphis
+1990,FBS Independents,2390,Miami
+1990,FBS Independents,2426,Navy
+1990,FBS Independents,2459,Northern Illinois
+1990,FBS Independents,87,Notre Dame
+1990,FBS Independents,213,Penn State
+1990,FBS Independents,221,Pittsburgh
+1990,FBS Independents,164,Rutgers
+1990,FBS Independents,2579,South Carolina
+1990,FBS Independents,2572,Southern Miss
+1990,FBS Independents,183,Syracuse
+1990,FBS Independents,218,Temple
+1990,FBS Independents,2655,Tulane
+1990,FBS Independents,202,Tulsa
+1990,FBS Independents,259,Virginia Tech
+1990,FBS Independents,277,West Virginia
+1990,Mid-American,2050,Ball State
+1990,Mid-American,189,Bowling Green
+1990,Mid-American,2117,Central Michigan
+1990,Mid-American,2199,Eastern Michigan
+1990,Mid-American,2309,Kent State
+1990,Mid-American,193,Miami (OH)
+1990,Mid-American,195,Ohio
+1990,Mid-American,2649,Toledo
+1990,Mid-American,2711,Western Michigan
+1990,Pac-10,12,Arizona
+1990,Pac-10,9,Arizona State
+1990,Pac-10,25,California
+1990,Pac-10,2483,Oregon
+1990,Pac-10,204,Oregon State
+1990,Pac-10,24,Stanford
+1990,Pac-10,26,UCLA
+1990,Pac-10,30,USC
+1990,Pac-10,264,Washington
+1990,Pac-10,265,Washington State
+1990,SEC,333,Alabama
+1990,SEC,2,Auburn
+1990,SEC,57,Florida
+1990,SEC,61,Georgia
+1990,SEC,96,Kentucky
+1990,SEC,99,LSU
+1990,SEC,344,Mississippi State
+1990,SEC,145,Ole Miss
+1990,SEC,2633,Tennessee
+1990,SEC,238,Vanderbilt
+1990,Southwest,8,Arkansas
+1990,Southwest,239,Baylor
+1990,Southwest,248,Houston
+1990,Southwest,242,Rice
+1990,Southwest,2567,SMU
+1990,Southwest,2628,TCU
+1990,Southwest,251,Texas
+1990,Southwest,245,Texas A&M
+1990,Southwest,2641,Texas Tech
+1990,Western Athletic,2005,Air Force
+1990,Western Athletic,252,BYU
+1990,Western Athletic,36,Colorado State
+1990,Western Athletic,62,Hawai'i
+1990,Western Athletic,167,New Mexico
+1990,Western Athletic,21,San Diego State
+1990,Western Athletic,2638,UTEP
+1990,Western Athletic,254,Utah
+1990,Western Athletic,2751,Wyoming
+1991,ACC,228,Clemson
+1991,ACC,150,Duke
+1991,ACC,59,Georgia Tech
+1991,ACC,120,Maryland
+1991,ACC,152,NC State
+1991,ACC,153,North Carolina
+1991,ACC,258,Virginia
+1991,ACC,154,Wake Forest
+1991,Big 8,38,Colorado
+1991,Big 8,66,Iowa State
+1991,Big 8,2305,Kansas
+1991,Big 8,2306,Kansas State
+1991,Big 8,142,Missouri
+1991,Big 8,158,Nebraska
+1991,Big 8,201,Oklahoma
+1991,Big 8,197,Oklahoma State
+1991,Big East,103,Boston College
+1991,Big East,2390,Miami
+1991,Big East,221,Pittsburgh
+1991,Big East,164,Rutgers
+1991,Big East,183,Syracuse
+1991,Big East,218,Temple
+1991,Big East,259,Virginia Tech
+1991,Big East,277,West Virginia
+1991,Big Ten,356,Illinois
+1991,Big Ten,84,Indiana
+1991,Big Ten,2294,Iowa
+1991,Big Ten,130,Michigan
+1991,Big Ten,127,Michigan State
+1991,Big Ten,135,Minnesota
+1991,Big Ten,77,Northwestern
+1991,Big Ten,194,Ohio State
+1991,Big Ten,2509,Purdue
+1991,Big Ten,275,Wisconsin
+1991,Big West,1000012,Cal State Fullerton
+1991,Big West,278,Fresno State
+1991,Big West,1000006,Long Beach State
+1991,Big West,166,New Mexico State
+1991,Big West,1000044,Pacific
+1991,Big West,23,San José State
+1991,Big West,2439,UNLV
+1991,Big West,328,Utah State
+1991,FBS Independents,2006,Akron
+1991,FBS Independents,2032,Arkansas State
+1991,FBS Independents,349,Army
+1991,FBS Independents,2132,Cincinnati
+1991,FBS Independents,151,East Carolina
+1991,FBS Independents,52,Florida State
+1991,FBS Independents,309,Louisiana
+1991,FBS Independents,2348,Louisiana Tech
+1991,FBS Independents,97,Louisville
+1991,FBS Independents,235,Memphis
+1991,FBS Independents,2426,Navy
+1991,FBS Independents,2459,Northern Illinois
+1991,FBS Independents,87,Notre Dame
+1991,FBS Independents,213,Penn State
+1991,FBS Independents,2579,South Carolina
+1991,FBS Independents,2572,Southern Miss
+1991,FBS Independents,2655,Tulane
+1991,FBS Independents,202,Tulsa
+1991,Mid-American,2050,Ball State
+1991,Mid-American,189,Bowling Green
+1991,Mid-American,2117,Central Michigan
+1991,Mid-American,2199,Eastern Michigan
+1991,Mid-American,2309,Kent State
+1991,Mid-American,193,Miami (OH)
+1991,Mid-American,195,Ohio
+1991,Mid-American,2649,Toledo
+1991,Mid-American,2711,Western Michigan
+1991,Pac-10,12,Arizona
+1991,Pac-10,9,Arizona State
+1991,Pac-10,25,California
+1991,Pac-10,2483,Oregon
+1991,Pac-10,204,Oregon State
+1991,Pac-10,24,Stanford
+1991,Pac-10,26,UCLA
+1991,Pac-10,30,USC
+1991,Pac-10,264,Washington
+1991,Pac-10,265,Washington State
+1991,SEC,333,Alabama
+1991,SEC,2,Auburn
+1991,SEC,57,Florida
+1991,SEC,61,Georgia
+1991,SEC,96,Kentucky
+1991,SEC,99,LSU
+1991,SEC,344,Mississippi State
+1991,SEC,145,Ole Miss
+1991,SEC,2633,Tennessee
+1991,SEC,238,Vanderbilt
+1991,Southwest,8,Arkansas
+1991,Southwest,239,Baylor
+1991,Southwest,248,Houston
+1991,Southwest,242,Rice
+1991,Southwest,2567,SMU
+1991,Southwest,2628,TCU
+1991,Southwest,251,Texas
+1991,Southwest,245,Texas A&M
+1991,Southwest,2641,Texas Tech
+1991,Western Athletic,2005,Air Force
+1991,Western Athletic,252,BYU
+1991,Western Athletic,36,Colorado State
+1991,Western Athletic,62,Hawai'i
+1991,Western Athletic,167,New Mexico
+1991,Western Athletic,21,San Diego State
+1991,Western Athletic,2638,UTEP
+1991,Western Athletic,254,Utah
+1991,Western Athletic,2751,Wyoming
+1992,ACC,228,Clemson
+1992,ACC,150,Duke
+1992,ACC,52,Florida State
+1992,ACC,59,Georgia Tech
+1992,ACC,120,Maryland
+1992,ACC,152,NC State
+1992,ACC,153,North Carolina
+1992,ACC,258,Virginia
+1992,ACC,154,Wake Forest
+1992,Big 8,38,Colorado
+1992,Big 8,66,Iowa State
+1992,Big 8,2305,Kansas
+1992,Big 8,2306,Kansas State
+1992,Big 8,142,Missouri
+1992,Big 8,158,Nebraska
+1992,Big 8,201,Oklahoma
+1992,Big 8,197,Oklahoma State
+1992,Big East,103,Boston College
+1992,Big East,2390,Miami
+1992,Big East,221,Pittsburgh
+1992,Big East,164,Rutgers
+1992,Big East,183,Syracuse
+1992,Big East,218,Temple
+1992,Big East,259,Virginia Tech
+1992,Big East,277,West Virginia
+1992,Big Ten,356,Illinois
+1992,Big Ten,84,Indiana
+1992,Big Ten,2294,Iowa
+1992,Big Ten,130,Michigan
+1992,Big Ten,127,Michigan State
+1992,Big Ten,135,Minnesota
+1992,Big Ten,77,Northwestern
+1992,Big Ten,194,Ohio State
+1992,Big Ten,2509,Purdue
+1992,Big Ten,275,Wisconsin
+1992,Big West,1000012,Cal State Fullerton
+1992,Big West,2440,Nevada
+1992,Big West,166,New Mexico State
+1992,Big West,1000044,Pacific
+1992,Big West,23,San José State
+1992,Big West,2439,UNLV
+1992,Big West,328,Utah State
+1992,FBS Independents,2032,Arkansas State
+1992,FBS Independents,349,Army
+1992,FBS Independents,2132,Cincinnati
+1992,FBS Independents,151,East Carolina
+1992,FBS Independents,309,Louisiana
+1992,FBS Independents,2348,Louisiana Tech
+1992,FBS Independents,97,Louisville
+1992,FBS Independents,235,Memphis
+1992,FBS Independents,2426,Navy
+1992,FBS Independents,2459,Northern Illinois
+1992,FBS Independents,87,Notre Dame
+1992,FBS Independents,213,Penn State
+1992,FBS Independents,2572,Southern Miss
+1992,FBS Independents,2655,Tulane
+1992,FBS Independents,202,Tulsa
+1992,Mid-American,2006,Akron
+1992,Mid-American,2050,Ball State
+1992,Mid-American,189,Bowling Green
+1992,Mid-American,2117,Central Michigan
+1992,Mid-American,2199,Eastern Michigan
+1992,Mid-American,2309,Kent State
+1992,Mid-American,193,Miami (OH)
+1992,Mid-American,195,Ohio
+1992,Mid-American,2649,Toledo
+1992,Mid-American,2711,Western Michigan
+1992,Pac-10,12,Arizona
+1992,Pac-10,9,Arizona State
+1992,Pac-10,25,California
+1992,Pac-10,2483,Oregon
+1992,Pac-10,204,Oregon State
+1992,Pac-10,24,Stanford
+1992,Pac-10,26,UCLA
+1992,Pac-10,30,USC
+1992,Pac-10,264,Washington
+1992,Pac-10,265,Washington State
+1992,SEC,333,Alabama
+1992,SEC,8,Arkansas
+1992,SEC,2,Auburn
+1992,SEC,57,Florida
+1992,SEC,61,Georgia
+1992,SEC,96,Kentucky
+1992,SEC,99,LSU
+1992,SEC,344,Mississippi State
+1992,SEC,145,Ole Miss
+1992,SEC,2579,South Carolina
+1992,SEC,2633,Tennessee
+1992,SEC,238,Vanderbilt
+1992,Southwest,239,Baylor
+1992,Southwest,248,Houston
+1992,Southwest,242,Rice
+1992,Southwest,2567,SMU
+1992,Southwest,2628,TCU
+1992,Southwest,251,Texas
+1992,Southwest,245,Texas A&M
+1992,Southwest,2641,Texas Tech
+1992,Western Athletic,2005,Air Force
+1992,Western Athletic,252,BYU
+1992,Western Athletic,36,Colorado State
+1992,Western Athletic,278,Fresno State
+1992,Western Athletic,62,Hawai'i
+1992,Western Athletic,167,New Mexico
+1992,Western Athletic,21,San Diego State
+1992,Western Athletic,2638,UTEP
+1992,Western Athletic,254,Utah
+1992,Western Athletic,2751,Wyoming
+1993,ACC,228,Clemson
+1993,ACC,150,Duke
+1993,ACC,52,Florida State
+1993,ACC,59,Georgia Tech
+1993,ACC,120,Maryland
+1993,ACC,152,NC State
+1993,ACC,153,North Carolina
+1993,ACC,258,Virginia
+1993,ACC,154,Wake Forest
+1993,Big 8,38,Colorado
+1993,Big 8,66,Iowa State
+1993,Big 8,2305,Kansas
+1993,Big 8,2306,Kansas State
+1993,Big 8,142,Missouri
+1993,Big 8,158,Nebraska
+1993,Big 8,201,Oklahoma
+1993,Big 8,197,Oklahoma State
+1993,Big East,103,Boston College
+1993,Big East,2390,Miami
+1993,Big East,221,Pittsburgh
+1993,Big East,164,Rutgers
+1993,Big East,183,Syracuse
+1993,Big East,218,Temple
+1993,Big East,259,Virginia Tech
+1993,Big East,277,West Virginia
+1993,Big Ten,356,Illinois
+1993,Big Ten,84,Indiana
+1993,Big Ten,2294,Iowa
+1993,Big Ten,130,Michigan
+1993,Big Ten,127,Michigan State
+1993,Big Ten,135,Minnesota
+1993,Big Ten,77,Northwestern
+1993,Big Ten,194,Ohio State
+1993,Big Ten,213,Penn State
+1993,Big Ten,2509,Purdue
+1993,Big Ten,275,Wisconsin
+1993,Big West,2032,Arkansas State
+1993,Big West,309,Louisiana
+1993,Big West,2348,Louisiana Tech
+1993,Big West,2440,Nevada
+1993,Big West,166,New Mexico State
+1993,Big West,2459,Northern Illinois
+1993,Big West,1000044,Pacific
+1993,Big West,23,San José State
+1993,Big West,2439,UNLV
+1993,Big West,328,Utah State
+1993,FBS Independents,349,Army
+1993,FBS Independents,2132,Cincinnati
+1993,FBS Independents,151,East Carolina
+1993,FBS Independents,97,Louisville
+1993,FBS Independents,235,Memphis
+1993,FBS Independents,2426,Navy
+1993,FBS Independents,87,Notre Dame
+1993,FBS Independents,2572,Southern Miss
+1993,FBS Independents,2655,Tulane
+1993,FBS Independents,202,Tulsa
+1993,Mid-American,2006,Akron
+1993,Mid-American,2050,Ball State
+1993,Mid-American,189,Bowling Green
+1993,Mid-American,2117,Central Michigan
+1993,Mid-American,2199,Eastern Michigan
+1993,Mid-American,2309,Kent State
+1993,Mid-American,193,Miami (OH)
+1993,Mid-American,195,Ohio
+1993,Mid-American,2649,Toledo
+1993,Mid-American,2711,Western Michigan
+1993,Pac-10,12,Arizona
+1993,Pac-10,9,Arizona State
+1993,Pac-10,25,California
+1993,Pac-10,2483,Oregon
+1993,Pac-10,204,Oregon State
+1993,Pac-10,24,Stanford
+1993,Pac-10,26,UCLA
+1993,Pac-10,30,USC
+1993,Pac-10,264,Washington
+1993,Pac-10,265,Washington State
+1993,SEC,333,Alabama
+1993,SEC,8,Arkansas
+1993,SEC,2,Auburn
+1993,SEC,57,Florida
+1993,SEC,61,Georgia
+1993,SEC,96,Kentucky
+1993,SEC,99,LSU
+1993,SEC,344,Mississippi State
+1993,SEC,145,Ole Miss
+1993,SEC,2579,South Carolina
+1993,SEC,2633,Tennessee
+1993,SEC,238,Vanderbilt
+1993,Southwest,239,Baylor
+1993,Southwest,248,Houston
+1993,Southwest,242,Rice
+1993,Southwest,2567,SMU
+1993,Southwest,2628,TCU
+1993,Southwest,251,Texas
+1993,Southwest,245,Texas A&M
+1993,Southwest,2641,Texas Tech
+1993,Western Athletic,2005,Air Force
+1993,Western Athletic,252,BYU
+1993,Western Athletic,36,Colorado State
+1993,Western Athletic,278,Fresno State
+1993,Western Athletic,62,Hawai'i
+1993,Western Athletic,167,New Mexico
+1993,Western Athletic,21,San Diego State
+1993,Western Athletic,2638,UTEP
+1993,Western Athletic,254,Utah
+1993,Western Athletic,2751,Wyoming
+1994,ACC,228,Clemson
+1994,ACC,150,Duke
+1994,ACC,52,Florida State
+1994,ACC,59,Georgia Tech
+1994,ACC,120,Maryland
+1994,ACC,152,NC State
+1994,ACC,153,North Carolina
+1994,ACC,258,Virginia
+1994,ACC,154,Wake Forest
+1994,Big 8,38,Colorado
+1994,Big 8,66,Iowa State
+1994,Big 8,2305,Kansas
+1994,Big 8,2306,Kansas State
+1994,Big 8,142,Missouri
+1994,Big 8,158,Nebraska
+1994,Big 8,201,Oklahoma
+1994,Big 8,197,Oklahoma State
+1994,Big East,103,Boston College
+1994,Big East,2390,Miami
+1994,Big East,221,Pittsburgh
+1994,Big East,164,Rutgers
+1994,Big East,183,Syracuse
+1994,Big East,218,Temple
+1994,Big East,259,Virginia Tech
+1994,Big East,277,West Virginia
+1994,Big Ten,356,Illinois
+1994,Big Ten,84,Indiana
+1994,Big Ten,2294,Iowa
+1994,Big Ten,130,Michigan
+1994,Big Ten,127,Michigan State
+1994,Big Ten,135,Minnesota
+1994,Big Ten,77,Northwestern
+1994,Big Ten,194,Ohio State
+1994,Big Ten,213,Penn State
+1994,Big Ten,2509,Purdue
+1994,Big Ten,275,Wisconsin
+1994,Big West,2032,Arkansas State
+1994,Big West,309,Louisiana
+1994,Big West,2348,Louisiana Tech
+1994,Big West,2440,Nevada
+1994,Big West,166,New Mexico State
+1994,Big West,2459,Northern Illinois
+1994,Big West,1000044,Pacific
+1994,Big West,23,San José State
+1994,Big West,2439,UNLV
+1994,Big West,328,Utah State
+1994,FBS Independents,349,Army
+1994,FBS Independents,2132,Cincinnati
+1994,FBS Independents,151,East Carolina
+1994,FBS Independents,97,Louisville
+1994,FBS Independents,235,Memphis
+1994,FBS Independents,2426,Navy
+1994,FBS Independents,87,Notre Dame
+1994,FBS Independents,2572,Southern Miss
+1994,FBS Independents,2655,Tulane
+1994,FBS Independents,202,Tulsa
+1994,FBS Independents,2433,UL Monroe
+1994,Mid-American,2006,Akron
+1994,Mid-American,2050,Ball State
+1994,Mid-American,189,Bowling Green
+1994,Mid-American,2117,Central Michigan
+1994,Mid-American,2199,Eastern Michigan
+1994,Mid-American,2309,Kent State
+1994,Mid-American,193,Miami (OH)
+1994,Mid-American,195,Ohio
+1994,Mid-American,2649,Toledo
+1994,Mid-American,2711,Western Michigan
+1994,Pac-10,12,Arizona
+1994,Pac-10,9,Arizona State
+1994,Pac-10,25,California
+1994,Pac-10,2483,Oregon
+1994,Pac-10,204,Oregon State
+1994,Pac-10,24,Stanford
+1994,Pac-10,26,UCLA
+1994,Pac-10,30,USC
+1994,Pac-10,264,Washington
+1994,Pac-10,265,Washington State
+1994,SEC,333,Alabama
+1994,SEC,8,Arkansas
+1994,SEC,2,Auburn
+1994,SEC,57,Florida
+1994,SEC,61,Georgia
+1994,SEC,96,Kentucky
+1994,SEC,99,LSU
+1994,SEC,344,Mississippi State
+1994,SEC,145,Ole Miss
+1994,SEC,2579,South Carolina
+1994,SEC,2633,Tennessee
+1994,SEC,238,Vanderbilt
+1994,Southwest,239,Baylor
+1994,Southwest,248,Houston
+1994,Southwest,242,Rice
+1994,Southwest,2567,SMU
+1994,Southwest,2628,TCU
+1994,Southwest,251,Texas
+1994,Southwest,245,Texas A&M
+1994,Southwest,2641,Texas Tech
+1994,Western Athletic,2005,Air Force
+1994,Western Athletic,252,BYU
+1994,Western Athletic,36,Colorado State
+1994,Western Athletic,278,Fresno State
+1994,Western Athletic,62,Hawai'i
+1994,Western Athletic,167,New Mexico
+1994,Western Athletic,21,San Diego State
+1994,Western Athletic,2638,UTEP
+1994,Western Athletic,254,Utah
+1994,Western Athletic,2751,Wyoming
+1995,ACC,228,Clemson
+1995,ACC,150,Duke
+1995,ACC,52,Florida State
+1995,ACC,59,Georgia Tech
+1995,ACC,120,Maryland
+1995,ACC,152,NC State
+1995,ACC,153,North Carolina
+1995,ACC,258,Virginia
+1995,ACC,154,Wake Forest
+1995,Big 8,38,Colorado
+1995,Big 8,66,Iowa State
+1995,Big 8,2305,Kansas
+1995,Big 8,2306,Kansas State
+1995,Big 8,142,Missouri
+1995,Big 8,158,Nebraska
+1995,Big 8,201,Oklahoma
+1995,Big 8,197,Oklahoma State
+1995,Big East,103,Boston College
+1995,Big East,2390,Miami
+1995,Big East,221,Pittsburgh
+1995,Big East,164,Rutgers
+1995,Big East,183,Syracuse
+1995,Big East,218,Temple
+1995,Big East,259,Virginia Tech
+1995,Big East,277,West Virginia
+1995,Big Ten,356,Illinois
+1995,Big Ten,84,Indiana
+1995,Big Ten,2294,Iowa
+1995,Big Ten,130,Michigan
+1995,Big Ten,127,Michigan State
+1995,Big Ten,135,Minnesota
+1995,Big Ten,77,Northwestern
+1995,Big Ten,194,Ohio State
+1995,Big Ten,213,Penn State
+1995,Big Ten,2509,Purdue
+1995,Big Ten,275,Wisconsin
+1995,Big West,2032,Arkansas State
+1995,Big West,309,Louisiana
+1995,Big West,2348,Louisiana Tech
+1995,Big West,2440,Nevada
+1995,Big West,166,New Mexico State
+1995,Big West,2459,Northern Illinois
+1995,Big West,1000044,Pacific
+1995,Big West,23,San José State
+1995,Big West,2439,UNLV
+1995,Big West,328,Utah State
+1995,FBS Independents,349,Army
+1995,FBS Independents,2132,Cincinnati
+1995,FBS Independents,151,East Carolina
+1995,FBS Independents,97,Louisville
+1995,FBS Independents,235,Memphis
+1995,FBS Independents,2426,Navy
+1995,FBS Independents,249,North Texas
+1995,FBS Independents,87,Notre Dame
+1995,FBS Independents,2572,Southern Miss
+1995,FBS Independents,2655,Tulane
+1995,FBS Independents,202,Tulsa
+1995,FBS Independents,2433,UL Monroe
+1995,Mid-American,2006,Akron
+1995,Mid-American,2050,Ball State
+1995,Mid-American,189,Bowling Green
+1995,Mid-American,2117,Central Michigan
+1995,Mid-American,2199,Eastern Michigan
+1995,Mid-American,2309,Kent State
+1995,Mid-American,193,Miami (OH)
+1995,Mid-American,195,Ohio
+1995,Mid-American,2649,Toledo
+1995,Mid-American,2711,Western Michigan
+1995,Pac-10,12,Arizona
+1995,Pac-10,9,Arizona State
+1995,Pac-10,25,California
+1995,Pac-10,2483,Oregon
+1995,Pac-10,204,Oregon State
+1995,Pac-10,24,Stanford
+1995,Pac-10,26,UCLA
+1995,Pac-10,30,USC
+1995,Pac-10,264,Washington
+1995,Pac-10,265,Washington State
+1995,SEC,333,Alabama
+1995,SEC,8,Arkansas
+1995,SEC,2,Auburn
+1995,SEC,57,Florida
+1995,SEC,61,Georgia
+1995,SEC,96,Kentucky
+1995,SEC,99,LSU
+1995,SEC,344,Mississippi State
+1995,SEC,145,Ole Miss
+1995,SEC,2579,South Carolina
+1995,SEC,2633,Tennessee
+1995,SEC,238,Vanderbilt
+1995,Southwest,239,Baylor
+1995,Southwest,248,Houston
+1995,Southwest,242,Rice
+1995,Southwest,2567,SMU
+1995,Southwest,2628,TCU
+1995,Southwest,251,Texas
+1995,Southwest,245,Texas A&M
+1995,Southwest,2641,Texas Tech
+1995,Western Athletic,2005,Air Force
+1995,Western Athletic,252,BYU
+1995,Western Athletic,36,Colorado State
+1995,Western Athletic,278,Fresno State
+1995,Western Athletic,62,Hawai'i
+1995,Western Athletic,167,New Mexico
+1995,Western Athletic,21,San Diego State
+1995,Western Athletic,2638,UTEP
+1995,Western Athletic,254,Utah
+1995,Western Athletic,2751,Wyoming
+1996,ACC,228,Clemson
+1996,ACC,150,Duke
+1996,ACC,52,Florida State
+1996,ACC,59,Georgia Tech
+1996,ACC,120,Maryland
+1996,ACC,152,NC State
+1996,ACC,153,North Carolina
+1996,ACC,258,Virginia
+1996,ACC,154,Wake Forest
+1996,Big 12,239,Baylor
+1996,Big 12,38,Colorado
+1996,Big 12,66,Iowa State
+1996,Big 12,2305,Kansas
+1996,Big 12,2306,Kansas State
+1996,Big 12,142,Missouri
+1996,Big 12,158,Nebraska
+1996,Big 12,201,Oklahoma
+1996,Big 12,197,Oklahoma State
+1996,Big 12,251,Texas
+1996,Big 12,245,Texas A&M
+1996,Big 12,2641,Texas Tech
+1996,Big East,103,Boston College
+1996,Big East,2390,Miami
+1996,Big East,221,Pittsburgh
+1996,Big East,164,Rutgers
+1996,Big East,183,Syracuse
+1996,Big East,218,Temple
+1996,Big East,259,Virginia Tech
+1996,Big East,277,West Virginia
+1996,Big Ten,356,Illinois
+1996,Big Ten,84,Indiana
+1996,Big Ten,2294,Iowa
+1996,Big Ten,130,Michigan
+1996,Big Ten,127,Michigan State
+1996,Big Ten,135,Minnesota
+1996,Big Ten,77,Northwestern
+1996,Big Ten,194,Ohio State
+1996,Big Ten,213,Penn State
+1996,Big Ten,2509,Purdue
+1996,Big Ten,275,Wisconsin
+1996,Big West,68,Boise State
+1996,Big West,70,Idaho
+1996,Big West,2440,Nevada
+1996,Big West,166,New Mexico State
+1996,Big West,249,North Texas
+1996,Big West,328,Utah State
+1996,Conference USA,2132,Cincinnati
+1996,Conference USA,248,Houston
+1996,Conference USA,97,Louisville
+1996,Conference USA,235,Memphis
+1996,Conference USA,2572,Southern Miss
+1996,Conference USA,2655,Tulane
+1996,FBS Independents,2032,Arkansas State
+1996,FBS Independents,349,Army
+1996,FBS Independents,151,East Carolina
+1996,FBS Independents,309,Louisiana
+1996,FBS Independents,2348,Louisiana Tech
+1996,FBS Independents,2426,Navy
+1996,FBS Independents,2459,Northern Illinois
+1996,FBS Independents,87,Notre Dame
+1996,FBS Independents,5,UAB
+1996,FBS Independents,2116,UCF
+1996,FBS Independents,2433,UL Monroe
+1996,Mid-American,2006,Akron
+1996,Mid-American,2050,Ball State
+1996,Mid-American,189,Bowling Green
+1996,Mid-American,2117,Central Michigan
+1996,Mid-American,2199,Eastern Michigan
+1996,Mid-American,2309,Kent State
+1996,Mid-American,193,Miami (OH)
+1996,Mid-American,195,Ohio
+1996,Mid-American,2649,Toledo
+1996,Mid-American,2711,Western Michigan
+1996,Pac-10,12,Arizona
+1996,Pac-10,9,Arizona State
+1996,Pac-10,25,California
+1996,Pac-10,2483,Oregon
+1996,Pac-10,204,Oregon State
+1996,Pac-10,24,Stanford
+1996,Pac-10,26,UCLA
+1996,Pac-10,30,USC
+1996,Pac-10,264,Washington
+1996,Pac-10,265,Washington State
+1996,SEC,333,Alabama
+1996,SEC,8,Arkansas
+1996,SEC,2,Auburn
+1996,SEC,57,Florida
+1996,SEC,61,Georgia
+1996,SEC,96,Kentucky
+1996,SEC,99,LSU
+1996,SEC,344,Mississippi State
+1996,SEC,145,Ole Miss
+1996,SEC,2579,South Carolina
+1996,SEC,2633,Tennessee
+1996,SEC,238,Vanderbilt
+1996,Western Athletic,2005,Air Force
+1996,Western Athletic,252,BYU
+1996,Western Athletic,36,Colorado State
+1996,Western Athletic,278,Fresno State
+1996,Western Athletic,62,Hawai'i
+1996,Western Athletic,167,New Mexico
+1996,Western Athletic,242,Rice
+1996,Western Athletic,2567,SMU
+1996,Western Athletic,21,San Diego State
+1996,Western Athletic,23,San José State
+1996,Western Athletic,2628,TCU
+1996,Western Athletic,202,Tulsa
+1996,Western Athletic,2439,UNLV
+1996,Western Athletic,2638,UTEP
+1996,Western Athletic,254,Utah
+1996,Western Athletic,2751,Wyoming
+1997,ACC,228,Clemson
+1997,ACC,150,Duke
+1997,ACC,52,Florida State
+1997,ACC,59,Georgia Tech
+1997,ACC,120,Maryland
+1997,ACC,152,NC State
+1997,ACC,153,North Carolina
+1997,ACC,258,Virginia
+1997,ACC,154,Wake Forest
+1997,Big 12,239,Baylor
+1997,Big 12,38,Colorado
+1997,Big 12,66,Iowa State
+1997,Big 12,2305,Kansas
+1997,Big 12,2306,Kansas State
+1997,Big 12,142,Missouri
+1997,Big 12,158,Nebraska
+1997,Big 12,201,Oklahoma
+1997,Big 12,197,Oklahoma State
+1997,Big 12,251,Texas
+1997,Big 12,245,Texas A&M
+1997,Big 12,2641,Texas Tech
+1997,Big East,103,Boston College
+1997,Big East,2390,Miami
+1997,Big East,221,Pittsburgh
+1997,Big East,164,Rutgers
+1997,Big East,183,Syracuse
+1997,Big East,218,Temple
+1997,Big East,259,Virginia Tech
+1997,Big East,277,West Virginia
+1997,Big Ten,356,Illinois
+1997,Big Ten,84,Indiana
+1997,Big Ten,2294,Iowa
+1997,Big Ten,130,Michigan
+1997,Big Ten,127,Michigan State
+1997,Big Ten,135,Minnesota
+1997,Big Ten,77,Northwestern
+1997,Big Ten,194,Ohio State
+1997,Big Ten,213,Penn State
+1997,Big Ten,2509,Purdue
+1997,Big Ten,275,Wisconsin
+1997,Big West,68,Boise State
+1997,Big West,70,Idaho
+1997,Big West,2440,Nevada
+1997,Big West,166,New Mexico State
+1997,Big West,249,North Texas
+1997,Big West,328,Utah State
+1997,Conference USA,2132,Cincinnati
+1997,Conference USA,151,East Carolina
+1997,Conference USA,248,Houston
+1997,Conference USA,97,Louisville
+1997,Conference USA,235,Memphis
+1997,Conference USA,2572,Southern Miss
+1997,Conference USA,2655,Tulane
+1997,FBS Independents,2032,Arkansas State
+1997,FBS Independents,349,Army
+1997,FBS Independents,309,Louisiana
+1997,FBS Independents,2348,Louisiana Tech
+1997,FBS Independents,2426,Navy
+1997,FBS Independents,87,Notre Dame
+1997,FBS Independents,5,UAB
+1997,FBS Independents,2116,UCF
+1997,FBS Independents,2433,UL Monroe
+1997,Mid-American,2006,Akron
+1997,Mid-American,2050,Ball State
+1997,Mid-American,189,Bowling Green
+1997,Mid-American,2117,Central Michigan
+1997,Mid-American,2199,Eastern Michigan
+1997,Mid-American,2309,Kent State
+1997,Mid-American,276,Marshall
+1997,Mid-American,193,Miami (OH)
+1997,Mid-American,2459,Northern Illinois
+1997,Mid-American,195,Ohio
+1997,Mid-American,2649,Toledo
+1997,Mid-American,2711,Western Michigan
+1997,Pac-10,12,Arizona
+1997,Pac-10,9,Arizona State
+1997,Pac-10,25,California
+1997,Pac-10,2483,Oregon
+1997,Pac-10,204,Oregon State
+1997,Pac-10,24,Stanford
+1997,Pac-10,26,UCLA
+1997,Pac-10,30,USC
+1997,Pac-10,264,Washington
+1997,Pac-10,265,Washington State
+1997,SEC,333,Alabama
+1997,SEC,8,Arkansas
+1997,SEC,2,Auburn
+1997,SEC,57,Florida
+1997,SEC,61,Georgia
+1997,SEC,96,Kentucky
+1997,SEC,99,LSU
+1997,SEC,344,Mississippi State
+1997,SEC,145,Ole Miss
+1997,SEC,2579,South Carolina
+1997,SEC,2633,Tennessee
+1997,SEC,238,Vanderbilt
+1997,Western Athletic,2005,Air Force
+1997,Western Athletic,252,BYU
+1997,Western Athletic,36,Colorado State
+1997,Western Athletic,278,Fresno State
+1997,Western Athletic,62,Hawai'i
+1997,Western Athletic,167,New Mexico
+1997,Western Athletic,242,Rice
+1997,Western Athletic,2567,SMU
+1997,Western Athletic,21,San Diego State
+1997,Western Athletic,23,San José State
+1997,Western Athletic,2628,TCU
+1997,Western Athletic,202,Tulsa
+1997,Western Athletic,2439,UNLV
+1997,Western Athletic,2638,UTEP
+1997,Western Athletic,254,Utah
+1997,Western Athletic,2751,Wyoming
+1998,ACC,228,Clemson
+1998,ACC,150,Duke
+1998,ACC,52,Florida State
+1998,ACC,59,Georgia Tech
+1998,ACC,120,Maryland
+1998,ACC,152,NC State
+1998,ACC,153,North Carolina
+1998,ACC,258,Virginia
+1998,ACC,154,Wake Forest
+1998,Big 12,239,Baylor
+1998,Big 12,38,Colorado
+1998,Big 12,66,Iowa State
+1998,Big 12,2305,Kansas
+1998,Big 12,2306,Kansas State
+1998,Big 12,142,Missouri
+1998,Big 12,158,Nebraska
+1998,Big 12,201,Oklahoma
+1998,Big 12,197,Oklahoma State
+1998,Big 12,251,Texas
+1998,Big 12,245,Texas A&M
+1998,Big 12,2641,Texas Tech
+1998,Big East,103,Boston College
+1998,Big East,2390,Miami
+1998,Big East,221,Pittsburgh
+1998,Big East,164,Rutgers
+1998,Big East,183,Syracuse
+1998,Big East,218,Temple
+1998,Big East,259,Virginia Tech
+1998,Big East,277,West Virginia
+1998,Big Ten,356,Illinois
+1998,Big Ten,84,Indiana
+1998,Big Ten,2294,Iowa
+1998,Big Ten,130,Michigan
+1998,Big Ten,127,Michigan State
+1998,Big Ten,135,Minnesota
+1998,Big Ten,77,Northwestern
+1998,Big Ten,194,Ohio State
+1998,Big Ten,213,Penn State
+1998,Big Ten,2509,Purdue
+1998,Big Ten,275,Wisconsin
+1998,Big West,68,Boise State
+1998,Big West,70,Idaho
+1998,Big West,2440,Nevada
+1998,Big West,166,New Mexico State
+1998,Big West,249,North Texas
+1998,Big West,328,Utah State
+1998,Conference USA,349,Army
+1998,Conference USA,2132,Cincinnati
+1998,Conference USA,151,East Carolina
+1998,Conference USA,248,Houston
+1998,Conference USA,97,Louisville
+1998,Conference USA,235,Memphis
+1998,Conference USA,2572,Southern Miss
+1998,Conference USA,2655,Tulane
+1998,FBS Independents,2032,Arkansas State
+1998,FBS Independents,309,Louisiana
+1998,FBS Independents,2348,Louisiana Tech
+1998,FBS Independents,2426,Navy
+1998,FBS Independents,87,Notre Dame
+1998,FBS Independents,5,UAB
+1998,FBS Independents,2116,UCF
+1998,FBS Independents,2433,UL Monroe
+1998,Mid-American,2006,Akron
+1998,Mid-American,2050,Ball State
+1998,Mid-American,189,Bowling Green
+1998,Mid-American,2117,Central Michigan
+1998,Mid-American,2199,Eastern Michigan
+1998,Mid-American,2309,Kent State
+1998,Mid-American,276,Marshall
+1998,Mid-American,193,Miami (OH)
+1998,Mid-American,2459,Northern Illinois
+1998,Mid-American,195,Ohio
+1998,Mid-American,2649,Toledo
+1998,Mid-American,2711,Western Michigan
+1998,Pac-10,12,Arizona
+1998,Pac-10,9,Arizona State
+1998,Pac-10,25,California
+1998,Pac-10,2483,Oregon
+1998,Pac-10,204,Oregon State
+1998,Pac-10,24,Stanford
+1998,Pac-10,26,UCLA
+1998,Pac-10,30,USC
+1998,Pac-10,264,Washington
+1998,Pac-10,265,Washington State
+1998,SEC,333,Alabama
+1998,SEC,8,Arkansas
+1998,SEC,2,Auburn
+1998,SEC,57,Florida
+1998,SEC,61,Georgia
+1998,SEC,96,Kentucky
+1998,SEC,99,LSU
+1998,SEC,344,Mississippi State
+1998,SEC,145,Ole Miss
+1998,SEC,2579,South Carolina
+1998,SEC,2633,Tennessee
+1998,SEC,238,Vanderbilt
+1998,Western Athletic,2005,Air Force
+1998,Western Athletic,252,BYU
+1998,Western Athletic,36,Colorado State
+1998,Western Athletic,278,Fresno State
+1998,Western Athletic,62,Hawai'i
+1998,Western Athletic,167,New Mexico
+1998,Western Athletic,242,Rice
+1998,Western Athletic,2567,SMU
+1998,Western Athletic,21,San Diego State
+1998,Western Athletic,23,San José State
+1998,Western Athletic,2628,TCU
+1998,Western Athletic,202,Tulsa
+1998,Western Athletic,2439,UNLV
+1998,Western Athletic,2638,UTEP
+1998,Western Athletic,254,Utah
+1998,Western Athletic,2751,Wyoming
+1999,ACC,228,Clemson
+1999,ACC,150,Duke
+1999,ACC,52,Florida State
+1999,ACC,59,Georgia Tech
+1999,ACC,120,Maryland
+1999,ACC,152,NC State
+1999,ACC,153,North Carolina
+1999,ACC,258,Virginia
+1999,ACC,154,Wake Forest
+1999,Big 12,239,Baylor
+1999,Big 12,38,Colorado
+1999,Big 12,66,Iowa State
+1999,Big 12,2305,Kansas
+1999,Big 12,2306,Kansas State
+1999,Big 12,142,Missouri
+1999,Big 12,158,Nebraska
+1999,Big 12,201,Oklahoma
+1999,Big 12,197,Oklahoma State
+1999,Big 12,251,Texas
+1999,Big 12,245,Texas A&M
+1999,Big 12,2641,Texas Tech
+1999,Big East,103,Boston College
+1999,Big East,2390,Miami
+1999,Big East,221,Pittsburgh
+1999,Big East,164,Rutgers
+1999,Big East,183,Syracuse
+1999,Big East,218,Temple
+1999,Big East,259,Virginia Tech
+1999,Big East,277,West Virginia
+1999,Big Ten,356,Illinois
+1999,Big Ten,84,Indiana
+1999,Big Ten,2294,Iowa
+1999,Big Ten,130,Michigan
+1999,Big Ten,127,Michigan State
+1999,Big Ten,135,Minnesota
+1999,Big Ten,77,Northwestern
+1999,Big Ten,194,Ohio State
+1999,Big Ten,213,Penn State
+1999,Big Ten,2509,Purdue
+1999,Big Ten,275,Wisconsin
+1999,Big West,2032,Arkansas State
+1999,Big West,68,Boise State
+1999,Big West,70,Idaho
+1999,Big West,2440,Nevada
+1999,Big West,166,New Mexico State
+1999,Big West,249,North Texas
+1999,Big West,328,Utah State
+1999,Conference USA,349,Army
+1999,Conference USA,2132,Cincinnati
+1999,Conference USA,151,East Carolina
+1999,Conference USA,248,Houston
+1999,Conference USA,97,Louisville
+1999,Conference USA,235,Memphis
+1999,Conference USA,2572,Southern Miss
+1999,Conference USA,2655,Tulane
+1999,Conference USA,5,UAB
+1999,FBS Independents,309,Louisiana
+1999,FBS Independents,2348,Louisiana Tech
+1999,FBS Independents,2393,Middle Tennessee
+1999,FBS Independents,2426,Navy
+1999,FBS Independents,87,Notre Dame
+1999,FBS Independents,2116,UCF
+1999,FBS Independents,2433,UL Monroe
+1999,Mid-American,2006,Akron
+1999,Mid-American,2050,Ball State
+1999,Mid-American,189,Bowling Green
+1999,Mid-American,2084,Buffalo
+1999,Mid-American,2117,Central Michigan
+1999,Mid-American,2199,Eastern Michigan
+1999,Mid-American,2309,Kent State
+1999,Mid-American,276,Marshall
+1999,Mid-American,193,Miami (OH)
+1999,Mid-American,2459,Northern Illinois
+1999,Mid-American,195,Ohio
+1999,Mid-American,2649,Toledo
+1999,Mid-American,2711,Western Michigan
+1999,Mountain West,2005,Air Force
+1999,Mountain West,252,BYU
+1999,Mountain West,36,Colorado State
+1999,Mountain West,167,New Mexico
+1999,Mountain West,21,San Diego State
+1999,Mountain West,2439,UNLV
+1999,Mountain West,254,Utah
+1999,Mountain West,2751,Wyoming
+1999,Pac-10,12,Arizona
+1999,Pac-10,9,Arizona State
+1999,Pac-10,25,California
+1999,Pac-10,2483,Oregon
+1999,Pac-10,204,Oregon State
+1999,Pac-10,24,Stanford
+1999,Pac-10,26,UCLA
+1999,Pac-10,30,USC
+1999,Pac-10,264,Washington
+1999,Pac-10,265,Washington State
+1999,SEC,333,Alabama
+1999,SEC,8,Arkansas
+1999,SEC,2,Auburn
+1999,SEC,57,Florida
+1999,SEC,61,Georgia
+1999,SEC,96,Kentucky
+1999,SEC,99,LSU
+1999,SEC,344,Mississippi State
+1999,SEC,145,Ole Miss
+1999,SEC,2579,South Carolina
+1999,SEC,2633,Tennessee
+1999,SEC,238,Vanderbilt
+1999,Western Athletic,278,Fresno State
+1999,Western Athletic,62,Hawai'i
+1999,Western Athletic,242,Rice
+1999,Western Athletic,2567,SMU
+1999,Western Athletic,23,San José State
+1999,Western Athletic,2628,TCU
+1999,Western Athletic,202,Tulsa
+1999,Western Athletic,2638,UTEP
+2000,ACC,228,Clemson
+2000,ACC,150,Duke
+2000,ACC,52,Florida State
+2000,ACC,59,Georgia Tech
+2000,ACC,120,Maryland
+2000,ACC,152,NC State
+2000,ACC,153,North Carolina
+2000,ACC,258,Virginia
+2000,ACC,154,Wake Forest
+2000,Big 12,239,Baylor
+2000,Big 12,38,Colorado
+2000,Big 12,66,Iowa State
+2000,Big 12,2305,Kansas
+2000,Big 12,2306,Kansas State
+2000,Big 12,142,Missouri
+2000,Big 12,158,Nebraska
+2000,Big 12,201,Oklahoma
+2000,Big 12,197,Oklahoma State
+2000,Big 12,251,Texas
+2000,Big 12,245,Texas A&M
+2000,Big 12,2641,Texas Tech
+2000,Big East,103,Boston College
+2000,Big East,2390,Miami
+2000,Big East,221,Pittsburgh
+2000,Big East,164,Rutgers
+2000,Big East,183,Syracuse
+2000,Big East,218,Temple
+2000,Big East,259,Virginia Tech
+2000,Big East,277,West Virginia
+2000,Big Ten,356,Illinois
+2000,Big Ten,84,Indiana
+2000,Big Ten,2294,Iowa
+2000,Big Ten,130,Michigan
+2000,Big Ten,127,Michigan State
+2000,Big Ten,135,Minnesota
+2000,Big Ten,77,Northwestern
+2000,Big Ten,194,Ohio State
+2000,Big Ten,213,Penn State
+2000,Big Ten,2509,Purdue
+2000,Big Ten,275,Wisconsin
+2000,Big West,2032,Arkansas State
+2000,Big West,68,Boise State
+2000,Big West,70,Idaho
+2000,Big West,166,New Mexico State
+2000,Big West,249,North Texas
+2000,Big West,328,Utah State
+2000,Conference USA,349,Army
+2000,Conference USA,2132,Cincinnati
+2000,Conference USA,151,East Carolina
+2000,Conference USA,248,Houston
+2000,Conference USA,97,Louisville
+2000,Conference USA,235,Memphis
+2000,Conference USA,2572,Southern Miss
+2000,Conference USA,2655,Tulane
+2000,Conference USA,5,UAB
+2000,FBS Independents,309,Louisiana
+2000,FBS Independents,2348,Louisiana Tech
+2000,FBS Independents,2393,Middle Tennessee
+2000,FBS Independents,2426,Navy
+2000,FBS Independents,87,Notre Dame
+2000,FBS Independents,58,South Florida
+2000,FBS Independents,2116,UCF
+2000,FBS Independents,41,UConn
+2000,FBS Independents,2433,UL Monroe
+2000,Mid-American,2006,Akron
+2000,Mid-American,2050,Ball State
+2000,Mid-American,189,Bowling Green
+2000,Mid-American,2084,Buffalo
+2000,Mid-American,2117,Central Michigan
+2000,Mid-American,2199,Eastern Michigan
+2000,Mid-American,2309,Kent State
+2000,Mid-American,276,Marshall
+2000,Mid-American,193,Miami (OH)
+2000,Mid-American,2459,Northern Illinois
+2000,Mid-American,195,Ohio
+2000,Mid-American,2649,Toledo
+2000,Mid-American,2711,Western Michigan
+2000,Mountain West,2005,Air Force
+2000,Mountain West,252,BYU
+2000,Mountain West,36,Colorado State
+2000,Mountain West,167,New Mexico
+2000,Mountain West,21,San Diego State
+2000,Mountain West,2439,UNLV
+2000,Mountain West,254,Utah
+2000,Mountain West,2751,Wyoming
+2000,Pac-10,12,Arizona
+2000,Pac-10,9,Arizona State
+2000,Pac-10,25,California
+2000,Pac-10,2483,Oregon
+2000,Pac-10,204,Oregon State
+2000,Pac-10,24,Stanford
+2000,Pac-10,26,UCLA
+2000,Pac-10,30,USC
+2000,Pac-10,264,Washington
+2000,Pac-10,265,Washington State
+2000,SEC,333,Alabama
+2000,SEC,8,Arkansas
+2000,SEC,2,Auburn
+2000,SEC,57,Florida
+2000,SEC,61,Georgia
+2000,SEC,96,Kentucky
+2000,SEC,99,LSU
+2000,SEC,344,Mississippi State
+2000,SEC,145,Ole Miss
+2000,SEC,2579,South Carolina
+2000,SEC,2633,Tennessee
+2000,SEC,238,Vanderbilt
+2000,Western Athletic,278,Fresno State
+2000,Western Athletic,62,Hawai'i
+2000,Western Athletic,2440,Nevada
+2000,Western Athletic,242,Rice
+2000,Western Athletic,2567,SMU
+2000,Western Athletic,23,San José State
+2000,Western Athletic,2628,TCU
+2000,Western Athletic,202,Tulsa
+2000,Western Athletic,2638,UTEP
+2001,ACC,228,Clemson
+2001,ACC,150,Duke
+2001,ACC,52,Florida State
+2001,ACC,59,Georgia Tech
+2001,ACC,120,Maryland
+2001,ACC,152,NC State
+2001,ACC,153,North Carolina
+2001,ACC,258,Virginia
+2001,ACC,154,Wake Forest
+2001,Big 12,239,Baylor
+2001,Big 12,38,Colorado
+2001,Big 12,66,Iowa State
+2001,Big 12,2305,Kansas
+2001,Big 12,2306,Kansas State
+2001,Big 12,142,Missouri
+2001,Big 12,158,Nebraska
+2001,Big 12,201,Oklahoma
+2001,Big 12,197,Oklahoma State
+2001,Big 12,251,Texas
+2001,Big 12,245,Texas A&M
+2001,Big 12,2641,Texas Tech
+2001,Big East,103,Boston College
+2001,Big East,2390,Miami
+2001,Big East,221,Pittsburgh
+2001,Big East,164,Rutgers
+2001,Big East,183,Syracuse
+2001,Big East,218,Temple
+2001,Big East,259,Virginia Tech
+2001,Big East,277,West Virginia
+2001,Big Ten,356,Illinois
+2001,Big Ten,84,Indiana
+2001,Big Ten,2294,Iowa
+2001,Big Ten,130,Michigan
+2001,Big Ten,127,Michigan State
+2001,Big Ten,135,Minnesota
+2001,Big Ten,77,Northwestern
+2001,Big Ten,194,Ohio State
+2001,Big Ten,213,Penn State
+2001,Big Ten,2509,Purdue
+2001,Big Ten,275,Wisconsin
+2001,Conference USA,349,Army
+2001,Conference USA,2132,Cincinnati
+2001,Conference USA,151,East Carolina
+2001,Conference USA,248,Houston
+2001,Conference USA,97,Louisville
+2001,Conference USA,235,Memphis
+2001,Conference USA,2572,Southern Miss
+2001,Conference USA,2628,TCU
+2001,Conference USA,2655,Tulane
+2001,Conference USA,5,UAB
+2001,FBS Independents,2426,Navy
+2001,FBS Independents,87,Notre Dame
+2001,FBS Independents,58,South Florida
+2001,FBS Independents,2653,Troy
+2001,FBS Independents,2116,UCF
+2001,FBS Independents,41,UConn
+2001,FBS Independents,328,Utah State
+2001,Mid-American,2006,Akron
+2001,Mid-American,2050,Ball State
+2001,Mid-American,189,Bowling Green
+2001,Mid-American,2084,Buffalo
+2001,Mid-American,2117,Central Michigan
+2001,Mid-American,2199,Eastern Michigan
+2001,Mid-American,2309,Kent State
+2001,Mid-American,276,Marshall
+2001,Mid-American,193,Miami (OH)
+2001,Mid-American,2459,Northern Illinois
+2001,Mid-American,195,Ohio
+2001,Mid-American,2649,Toledo
+2001,Mid-American,2711,Western Michigan
+2001,Mountain West,2005,Air Force
+2001,Mountain West,252,BYU
+2001,Mountain West,36,Colorado State
+2001,Mountain West,167,New Mexico
+2001,Mountain West,21,San Diego State
+2001,Mountain West,2439,UNLV
+2001,Mountain West,254,Utah
+2001,Mountain West,2751,Wyoming
+2001,Pac-10,12,Arizona
+2001,Pac-10,9,Arizona State
+2001,Pac-10,25,California
+2001,Pac-10,2483,Oregon
+2001,Pac-10,204,Oregon State
+2001,Pac-10,24,Stanford
+2001,Pac-10,26,UCLA
+2001,Pac-10,30,USC
+2001,Pac-10,264,Washington
+2001,Pac-10,265,Washington State
+2001,SEC,333,Alabama
+2001,SEC,8,Arkansas
+2001,SEC,2,Auburn
+2001,SEC,57,Florida
+2001,SEC,61,Georgia
+2001,SEC,96,Kentucky
+2001,SEC,99,LSU
+2001,SEC,344,Mississippi State
+2001,SEC,145,Ole Miss
+2001,SEC,2579,South Carolina
+2001,SEC,2633,Tennessee
+2001,SEC,238,Vanderbilt
+2001,Sun Belt,2032,Arkansas State
+2001,Sun Belt,70,Idaho
+2001,Sun Belt,309,Louisiana
+2001,Sun Belt,2393,Middle Tennessee
+2001,Sun Belt,166,New Mexico State
+2001,Sun Belt,249,North Texas
+2001,Sun Belt,2433,UL Monroe
+2001,Western Athletic,68,Boise State
+2001,Western Athletic,278,Fresno State
+2001,Western Athletic,62,Hawai'i
+2001,Western Athletic,2348,Louisiana Tech
+2001,Western Athletic,2440,Nevada
+2001,Western Athletic,242,Rice
+2001,Western Athletic,2567,SMU
+2001,Western Athletic,23,San José State
+2001,Western Athletic,202,Tulsa
+2001,Western Athletic,2638,UTEP
+2002,ACC,228,Clemson
+2002,ACC,150,Duke
+2002,ACC,52,Florida State
+2002,ACC,59,Georgia Tech
+2002,ACC,120,Maryland
+2002,ACC,152,NC State
+2002,ACC,153,North Carolina
+2002,ACC,258,Virginia
+2002,ACC,154,Wake Forest
+2002,Big 12,239,Baylor
+2002,Big 12,38,Colorado
+2002,Big 12,66,Iowa State
+2002,Big 12,2305,Kansas
+2002,Big 12,2306,Kansas State
+2002,Big 12,142,Missouri
+2002,Big 12,158,Nebraska
+2002,Big 12,201,Oklahoma
+2002,Big 12,197,Oklahoma State
+2002,Big 12,251,Texas
+2002,Big 12,245,Texas A&M
+2002,Big 12,2641,Texas Tech
+2002,Big East,103,Boston College
+2002,Big East,2390,Miami
+2002,Big East,221,Pittsburgh
+2002,Big East,164,Rutgers
+2002,Big East,183,Syracuse
+2002,Big East,218,Temple
+2002,Big East,259,Virginia Tech
+2002,Big East,277,West Virginia
+2002,Big Ten,356,Illinois
+2002,Big Ten,84,Indiana
+2002,Big Ten,2294,Iowa
+2002,Big Ten,130,Michigan
+2002,Big Ten,127,Michigan State
+2002,Big Ten,135,Minnesota
+2002,Big Ten,77,Northwestern
+2002,Big Ten,194,Ohio State
+2002,Big Ten,213,Penn State
+2002,Big Ten,2509,Purdue
+2002,Big Ten,275,Wisconsin
+2002,Conference USA,349,Army
+2002,Conference USA,2132,Cincinnati
+2002,Conference USA,151,East Carolina
+2002,Conference USA,248,Houston
+2002,Conference USA,97,Louisville
+2002,Conference USA,235,Memphis
+2002,Conference USA,2572,Southern Miss
+2002,Conference USA,2628,TCU
+2002,Conference USA,2655,Tulane
+2002,Conference USA,5,UAB
+2002,FBS Independents,2426,Navy
+2002,FBS Independents,87,Notre Dame
+2002,FBS Independents,58,South Florida
+2002,FBS Independents,2653,Troy
+2002,FBS Independents,41,UConn
+2002,FBS Independents,328,Utah State
+2002,Mid-American,2006,Akron
+2002,Mid-American,2050,Ball State
+2002,Mid-American,189,Bowling Green
+2002,Mid-American,2084,Buffalo
+2002,Mid-American,2117,Central Michigan
+2002,Mid-American,2199,Eastern Michigan
+2002,Mid-American,2309,Kent State
+2002,Mid-American,276,Marshall
+2002,Mid-American,193,Miami (OH)
+2002,Mid-American,2459,Northern Illinois
+2002,Mid-American,195,Ohio
+2002,Mid-American,2649,Toledo
+2002,Mid-American,2116,UCF
+2002,Mid-American,2711,Western Michigan
+2002,Mountain West,2005,Air Force
+2002,Mountain West,252,BYU
+2002,Mountain West,36,Colorado State
+2002,Mountain West,167,New Mexico
+2002,Mountain West,21,San Diego State
+2002,Mountain West,2439,UNLV
+2002,Mountain West,254,Utah
+2002,Mountain West,2751,Wyoming
+2002,Pac-10,12,Arizona
+2002,Pac-10,9,Arizona State
+2002,Pac-10,25,California
+2002,Pac-10,2483,Oregon
+2002,Pac-10,204,Oregon State
+2002,Pac-10,24,Stanford
+2002,Pac-10,26,UCLA
+2002,Pac-10,30,USC
+2002,Pac-10,264,Washington
+2002,Pac-10,265,Washington State
+2002,SEC,333,Alabama
+2002,SEC,8,Arkansas
+2002,SEC,2,Auburn
+2002,SEC,57,Florida
+2002,SEC,61,Georgia
+2002,SEC,96,Kentucky
+2002,SEC,99,LSU
+2002,SEC,344,Mississippi State
+2002,SEC,145,Ole Miss
+2002,SEC,2579,South Carolina
+2002,SEC,2633,Tennessee
+2002,SEC,238,Vanderbilt
+2002,Sun Belt,2032,Arkansas State
+2002,Sun Belt,70,Idaho
+2002,Sun Belt,309,Louisiana
+2002,Sun Belt,2393,Middle Tennessee
+2002,Sun Belt,166,New Mexico State
+2002,Sun Belt,249,North Texas
+2002,Sun Belt,2433,UL Monroe
+2002,Western Athletic,68,Boise State
+2002,Western Athletic,278,Fresno State
+2002,Western Athletic,62,Hawai'i
+2002,Western Athletic,2348,Louisiana Tech
+2002,Western Athletic,2440,Nevada
+2002,Western Athletic,242,Rice
+2002,Western Athletic,2567,SMU
+2002,Western Athletic,23,San José State
+2002,Western Athletic,202,Tulsa
+2002,Western Athletic,2638,UTEP
+2003,ACC,228,Clemson
+2003,ACC,150,Duke
+2003,ACC,52,Florida State
+2003,ACC,59,Georgia Tech
+2003,ACC,120,Maryland
+2003,ACC,152,NC State
+2003,ACC,153,North Carolina
+2003,ACC,258,Virginia
+2003,ACC,154,Wake Forest
+2003,Big 12,239,Baylor
+2003,Big 12,38,Colorado
+2003,Big 12,66,Iowa State
+2003,Big 12,2305,Kansas
+2003,Big 12,2306,Kansas State
+2003,Big 12,142,Missouri
+2003,Big 12,158,Nebraska
+2003,Big 12,201,Oklahoma
+2003,Big 12,197,Oklahoma State
+2003,Big 12,251,Texas
+2003,Big 12,245,Texas A&M
+2003,Big 12,2641,Texas Tech
+2003,Big East,103,Boston College
+2003,Big East,2390,Miami
+2003,Big East,221,Pittsburgh
+2003,Big East,164,Rutgers
+2003,Big East,183,Syracuse
+2003,Big East,218,Temple
+2003,Big East,259,Virginia Tech
+2003,Big East,277,West Virginia
+2003,Big Ten,356,Illinois
+2003,Big Ten,84,Indiana
+2003,Big Ten,2294,Iowa
+2003,Big Ten,130,Michigan
+2003,Big Ten,127,Michigan State
+2003,Big Ten,135,Minnesota
+2003,Big Ten,77,Northwestern
+2003,Big Ten,194,Ohio State
+2003,Big Ten,213,Penn State
+2003,Big Ten,2509,Purdue
+2003,Big Ten,275,Wisconsin
+2003,Conference USA,349,Army
+2003,Conference USA,2132,Cincinnati
+2003,Conference USA,151,East Carolina
+2003,Conference USA,248,Houston
+2003,Conference USA,97,Louisville
+2003,Conference USA,235,Memphis
+2003,Conference USA,58,South Florida
+2003,Conference USA,2572,Southern Miss
+2003,Conference USA,2628,TCU
+2003,Conference USA,2655,Tulane
+2003,Conference USA,5,UAB
+2003,FBS Independents,2426,Navy
+2003,FBS Independents,87,Notre Dame
+2003,FBS Independents,2653,Troy
+2003,FBS Independents,41,UConn
+2003,Mid-American,2006,Akron
+2003,Mid-American,2050,Ball State
+2003,Mid-American,189,Bowling Green
+2003,Mid-American,2084,Buffalo
+2003,Mid-American,2117,Central Michigan
+2003,Mid-American,2199,Eastern Michigan
+2003,Mid-American,2309,Kent State
+2003,Mid-American,276,Marshall
+2003,Mid-American,193,Miami (OH)
+2003,Mid-American,2459,Northern Illinois
+2003,Mid-American,195,Ohio
+2003,Mid-American,2649,Toledo
+2003,Mid-American,2116,UCF
+2003,Mid-American,2711,Western Michigan
+2003,Mountain West,2005,Air Force
+2003,Mountain West,252,BYU
+2003,Mountain West,36,Colorado State
+2003,Mountain West,167,New Mexico
+2003,Mountain West,21,San Diego State
+2003,Mountain West,2439,UNLV
+2003,Mountain West,254,Utah
+2003,Mountain West,2751,Wyoming
+2003,Pac-10,12,Arizona
+2003,Pac-10,9,Arizona State
+2003,Pac-10,25,California
+2003,Pac-10,2483,Oregon
+2003,Pac-10,204,Oregon State
+2003,Pac-10,24,Stanford
+2003,Pac-10,26,UCLA
+2003,Pac-10,30,USC
+2003,Pac-10,264,Washington
+2003,Pac-10,265,Washington State
+2003,SEC,333,Alabama
+2003,SEC,8,Arkansas
+2003,SEC,2,Auburn
+2003,SEC,57,Florida
+2003,SEC,61,Georgia
+2003,SEC,96,Kentucky
+2003,SEC,99,LSU
+2003,SEC,344,Mississippi State
+2003,SEC,145,Ole Miss
+2003,SEC,2579,South Carolina
+2003,SEC,2633,Tennessee
+2003,SEC,238,Vanderbilt
+2003,Sun Belt,2032,Arkansas State
+2003,Sun Belt,70,Idaho
+2003,Sun Belt,309,Louisiana
+2003,Sun Belt,2393,Middle Tennessee
+2003,Sun Belt,166,New Mexico State
+2003,Sun Belt,249,North Texas
+2003,Sun Belt,2433,UL Monroe
+2003,Sun Belt,328,Utah State
+2003,Western Athletic,68,Boise State
+2003,Western Athletic,278,Fresno State
+2003,Western Athletic,62,Hawai'i
+2003,Western Athletic,2348,Louisiana Tech
+2003,Western Athletic,2440,Nevada
+2003,Western Athletic,242,Rice
+2003,Western Athletic,2567,SMU
+2003,Western Athletic,23,San José State
+2003,Western Athletic,202,Tulsa
+2003,Western Athletic,2638,UTEP
+2004,ACC,228,Clemson
+2004,ACC,150,Duke
+2004,ACC,52,Florida State
+2004,ACC,59,Georgia Tech
+2004,ACC,120,Maryland
+2004,ACC,2390,Miami
+2004,ACC,152,NC State
+2004,ACC,153,North Carolina
+2004,ACC,258,Virginia
+2004,ACC,259,Virginia Tech
+2004,ACC,154,Wake Forest
+2004,Big 12,239,Baylor
+2004,Big 12,38,Colorado
+2004,Big 12,66,Iowa State
+2004,Big 12,2305,Kansas
+2004,Big 12,2306,Kansas State
+2004,Big 12,142,Missouri
+2004,Big 12,158,Nebraska
+2004,Big 12,201,Oklahoma
+2004,Big 12,197,Oklahoma State
+2004,Big 12,251,Texas
+2004,Big 12,245,Texas A&M
+2004,Big 12,2641,Texas Tech
+2004,Big East,103,Boston College
+2004,Big East,221,Pittsburgh
+2004,Big East,164,Rutgers
+2004,Big East,183,Syracuse
+2004,Big East,218,Temple
+2004,Big East,41,UConn
+2004,Big East,277,West Virginia
+2004,Big Ten,356,Illinois
+2004,Big Ten,84,Indiana
+2004,Big Ten,2294,Iowa
+2004,Big Ten,130,Michigan
+2004,Big Ten,127,Michigan State
+2004,Big Ten,135,Minnesota
+2004,Big Ten,77,Northwestern
+2004,Big Ten,194,Ohio State
+2004,Big Ten,213,Penn State
+2004,Big Ten,2509,Purdue
+2004,Big Ten,275,Wisconsin
+2004,Conference USA,349,Army
+2004,Conference USA,2132,Cincinnati
+2004,Conference USA,151,East Carolina
+2004,Conference USA,248,Houston
+2004,Conference USA,97,Louisville
+2004,Conference USA,235,Memphis
+2004,Conference USA,58,South Florida
+2004,Conference USA,2572,Southern Miss
+2004,Conference USA,2628,TCU
+2004,Conference USA,2655,Tulane
+2004,Conference USA,5,UAB
+2004,FBS Independents,50,Florida A&M
+2004,FBS Independents,2226,Florida Atlantic
+2004,FBS Independents,2426,Navy
+2004,FBS Independents,87,Notre Dame
+2004,Mid-American,2006,Akron
+2004,Mid-American,2050,Ball State
+2004,Mid-American,189,Bowling Green
+2004,Mid-American,2084,Buffalo
+2004,Mid-American,2117,Central Michigan
+2004,Mid-American,2199,Eastern Michigan
+2004,Mid-American,2309,Kent State
+2004,Mid-American,276,Marshall
+2004,Mid-American,193,Miami (OH)
+2004,Mid-American,2459,Northern Illinois
+2004,Mid-American,195,Ohio
+2004,Mid-American,2649,Toledo
+2004,Mid-American,2116,UCF
+2004,Mid-American,2711,Western Michigan
+2004,Mountain West,2005,Air Force
+2004,Mountain West,252,BYU
+2004,Mountain West,36,Colorado State
+2004,Mountain West,167,New Mexico
+2004,Mountain West,21,San Diego State
+2004,Mountain West,2439,UNLV
+2004,Mountain West,254,Utah
+2004,Mountain West,2751,Wyoming
+2004,Pac-10,12,Arizona
+2004,Pac-10,9,Arizona State
+2004,Pac-10,25,California
+2004,Pac-10,2483,Oregon
+2004,Pac-10,204,Oregon State
+2004,Pac-10,24,Stanford
+2004,Pac-10,26,UCLA
+2004,Pac-10,30,USC
+2004,Pac-10,264,Washington
+2004,Pac-10,265,Washington State
+2004,SEC,333,Alabama
+2004,SEC,8,Arkansas
+2004,SEC,2,Auburn
+2004,SEC,57,Florida
+2004,SEC,61,Georgia
+2004,SEC,96,Kentucky
+2004,SEC,99,LSU
+2004,SEC,344,Mississippi State
+2004,SEC,145,Ole Miss
+2004,SEC,2579,South Carolina
+2004,SEC,2633,Tennessee
+2004,SEC,238,Vanderbilt
+2004,Sun Belt,2032,Arkansas State
+2004,Sun Belt,70,Idaho
+2004,Sun Belt,309,Louisiana
+2004,Sun Belt,2393,Middle Tennessee
+2004,Sun Belt,166,New Mexico State
+2004,Sun Belt,249,North Texas
+2004,Sun Belt,2653,Troy
+2004,Sun Belt,2433,UL Monroe
+2004,Sun Belt,328,Utah State
+2004,Western Athletic,68,Boise State
+2004,Western Athletic,278,Fresno State
+2004,Western Athletic,62,Hawai'i
+2004,Western Athletic,2348,Louisiana Tech
+2004,Western Athletic,2440,Nevada
+2004,Western Athletic,242,Rice
+2004,Western Athletic,2567,SMU
+2004,Western Athletic,23,San José State
+2004,Western Athletic,202,Tulsa
+2004,Western Athletic,2638,UTEP
+2005,ACC,103,Boston College
+2005,ACC,228,Clemson
+2005,ACC,150,Duke
+2005,ACC,52,Florida State
+2005,ACC,59,Georgia Tech
+2005,ACC,120,Maryland
+2005,ACC,2390,Miami
+2005,ACC,152,NC State
+2005,ACC,153,North Carolina
+2005,ACC,258,Virginia
+2005,ACC,259,Virginia Tech
+2005,ACC,154,Wake Forest
+2005,Big 12,239,Baylor
+2005,Big 12,38,Colorado
+2005,Big 12,66,Iowa State
+2005,Big 12,2305,Kansas
+2005,Big 12,2306,Kansas State
+2005,Big 12,142,Missouri
+2005,Big 12,158,Nebraska
+2005,Big 12,201,Oklahoma
+2005,Big 12,197,Oklahoma State
+2005,Big 12,251,Texas
+2005,Big 12,245,Texas A&M
+2005,Big 12,2641,Texas Tech
+2005,Big East,2132,Cincinnati
+2005,Big East,97,Louisville
+2005,Big East,221,Pittsburgh
+2005,Big East,164,Rutgers
+2005,Big East,58,South Florida
+2005,Big East,183,Syracuse
+2005,Big East,41,UConn
+2005,Big East,277,West Virginia
+2005,Big Ten,356,Illinois
+2005,Big Ten,84,Indiana
+2005,Big Ten,2294,Iowa
+2005,Big Ten,130,Michigan
+2005,Big Ten,127,Michigan State
+2005,Big Ten,135,Minnesota
+2005,Big Ten,77,Northwestern
+2005,Big Ten,194,Ohio State
+2005,Big Ten,213,Penn State
+2005,Big Ten,2509,Purdue
+2005,Big Ten,275,Wisconsin
+2005,Conference USA,151,East Carolina
+2005,Conference USA,248,Houston
+2005,Conference USA,276,Marshall
+2005,Conference USA,235,Memphis
+2005,Conference USA,242,Rice
+2005,Conference USA,2567,SMU
+2005,Conference USA,2572,Southern Miss
+2005,Conference USA,2655,Tulane
+2005,Conference USA,202,Tulsa
+2005,Conference USA,5,UAB
+2005,Conference USA,2116,UCF
+2005,Conference USA,2638,UTEP
+2005,FBS Independents,349,Army
+2005,FBS Independents,2426,Navy
+2005,FBS Independents,87,Notre Dame
+2005,FBS Independents,218,Temple
+2005,Mid-American,2006,Akron
+2005,Mid-American,2050,Ball State
+2005,Mid-American,189,Bowling Green
+2005,Mid-American,2084,Buffalo
+2005,Mid-American,2117,Central Michigan
+2005,Mid-American,2199,Eastern Michigan
+2005,Mid-American,2309,Kent State
+2005,Mid-American,193,Miami (OH)
+2005,Mid-American,2459,Northern Illinois
+2005,Mid-American,195,Ohio
+2005,Mid-American,2649,Toledo
+2005,Mid-American,2711,Western Michigan
+2005,Mountain West,2005,Air Force
+2005,Mountain West,252,BYU
+2005,Mountain West,36,Colorado State
+2005,Mountain West,167,New Mexico
+2005,Mountain West,21,San Diego State
+2005,Mountain West,2628,TCU
+2005,Mountain West,2439,UNLV
+2005,Mountain West,254,Utah
+2005,Mountain West,2751,Wyoming
+2005,Pac-10,12,Arizona
+2005,Pac-10,9,Arizona State
+2005,Pac-10,25,California
+2005,Pac-10,2483,Oregon
+2005,Pac-10,204,Oregon State
+2005,Pac-10,24,Stanford
+2005,Pac-10,26,UCLA
+2005,Pac-10,30,USC
+2005,Pac-10,264,Washington
+2005,Pac-10,265,Washington State
+2005,SEC,333,Alabama
+2005,SEC,8,Arkansas
+2005,SEC,2,Auburn
+2005,SEC,57,Florida
+2005,SEC,61,Georgia
+2005,SEC,96,Kentucky
+2005,SEC,99,LSU
+2005,SEC,344,Mississippi State
+2005,SEC,145,Ole Miss
+2005,SEC,2579,South Carolina
+2005,SEC,2633,Tennessee
+2005,SEC,238,Vanderbilt
+2005,Sun Belt,2032,Arkansas State
+2005,Sun Belt,2226,Florida Atlantic
+2005,Sun Belt,2229,Florida International
+2005,Sun Belt,309,Louisiana
+2005,Sun Belt,2393,Middle Tennessee
+2005,Sun Belt,249,North Texas
+2005,Sun Belt,2653,Troy
+2005,Sun Belt,2433,UL Monroe
+2005,Western Athletic,68,Boise State
+2005,Western Athletic,278,Fresno State
+2005,Western Athletic,62,Hawai'i
+2005,Western Athletic,70,Idaho
+2005,Western Athletic,2348,Louisiana Tech
+2005,Western Athletic,2440,Nevada
+2005,Western Athletic,166,New Mexico State
+2005,Western Athletic,23,San José State
+2005,Western Athletic,328,Utah State
+2006,ACC,103,Boston College
+2006,ACC,228,Clemson
+2006,ACC,150,Duke
+2006,ACC,52,Florida State
+2006,ACC,59,Georgia Tech
+2006,ACC,120,Maryland
+2006,ACC,2390,Miami
+2006,ACC,152,NC State
+2006,ACC,153,North Carolina
+2006,ACC,258,Virginia
+2006,ACC,259,Virginia Tech
+2006,ACC,154,Wake Forest
+2006,Big 12,239,Baylor
+2006,Big 12,38,Colorado
+2006,Big 12,66,Iowa State
+2006,Big 12,2305,Kansas
+2006,Big 12,2306,Kansas State
+2006,Big 12,142,Missouri
+2006,Big 12,158,Nebraska
+2006,Big 12,201,Oklahoma
+2006,Big 12,197,Oklahoma State
+2006,Big 12,251,Texas
+2006,Big 12,245,Texas A&M
+2006,Big 12,2641,Texas Tech
+2006,Big East,2132,Cincinnati
+2006,Big East,97,Louisville
+2006,Big East,221,Pittsburgh
+2006,Big East,164,Rutgers
+2006,Big East,58,South Florida
+2006,Big East,183,Syracuse
+2006,Big East,41,UConn
+2006,Big East,277,West Virginia
+2006,Big Ten,356,Illinois
+2006,Big Ten,84,Indiana
+2006,Big Ten,2294,Iowa
+2006,Big Ten,130,Michigan
+2006,Big Ten,127,Michigan State
+2006,Big Ten,135,Minnesota
+2006,Big Ten,77,Northwestern
+2006,Big Ten,194,Ohio State
+2006,Big Ten,213,Penn State
+2006,Big Ten,2509,Purdue
+2006,Big Ten,275,Wisconsin
+2006,Conference USA,151,East Carolina
+2006,Conference USA,248,Houston
+2006,Conference USA,276,Marshall
+2006,Conference USA,235,Memphis
+2006,Conference USA,242,Rice
+2006,Conference USA,2567,SMU
+2006,Conference USA,2572,Southern Miss
+2006,Conference USA,2655,Tulane
+2006,Conference USA,202,Tulsa
+2006,Conference USA,5,UAB
+2006,Conference USA,2116,UCF
+2006,Conference USA,2638,UTEP
+2006,FBS Independents,349,Army
+2006,FBS Independents,2426,Navy
+2006,FBS Independents,87,Notre Dame
+2006,FBS Independents,218,Temple
+2006,Mid-American,2006,Akron
+2006,Mid-American,2050,Ball State
+2006,Mid-American,189,Bowling Green
+2006,Mid-American,2084,Buffalo
+2006,Mid-American,2117,Central Michigan
+2006,Mid-American,2199,Eastern Michigan
+2006,Mid-American,2309,Kent State
+2006,Mid-American,193,Miami (OH)
+2006,Mid-American,2459,Northern Illinois
+2006,Mid-American,195,Ohio
+2006,Mid-American,2649,Toledo
+2006,Mid-American,2711,Western Michigan
+2006,Mountain West,2005,Air Force
+2006,Mountain West,252,BYU
+2006,Mountain West,36,Colorado State
+2006,Mountain West,167,New Mexico
+2006,Mountain West,21,San Diego State
+2006,Mountain West,2628,TCU
+2006,Mountain West,2439,UNLV
+2006,Mountain West,254,Utah
+2006,Mountain West,2751,Wyoming
+2006,Pac-10,12,Arizona
+2006,Pac-10,9,Arizona State
+2006,Pac-10,25,California
+2006,Pac-10,2483,Oregon
+2006,Pac-10,204,Oregon State
+2006,Pac-10,24,Stanford
+2006,Pac-10,26,UCLA
+2006,Pac-10,30,USC
+2006,Pac-10,264,Washington
+2006,Pac-10,265,Washington State
+2006,SEC,333,Alabama
+2006,SEC,8,Arkansas
+2006,SEC,2,Auburn
+2006,SEC,57,Florida
+2006,SEC,61,Georgia
+2006,SEC,96,Kentucky
+2006,SEC,99,LSU
+2006,SEC,344,Mississippi State
+2006,SEC,145,Ole Miss
+2006,SEC,2579,South Carolina
+2006,SEC,2633,Tennessee
+2006,SEC,238,Vanderbilt
+2006,Sun Belt,2032,Arkansas State
+2006,Sun Belt,2226,Florida Atlantic
+2006,Sun Belt,2229,Florida International
+2006,Sun Belt,309,Louisiana
+2006,Sun Belt,2393,Middle Tennessee
+2006,Sun Belt,249,North Texas
+2006,Sun Belt,2653,Troy
+2006,Sun Belt,2433,UL Monroe
+2006,Western Athletic,68,Boise State
+2006,Western Athletic,278,Fresno State
+2006,Western Athletic,62,Hawai'i
+2006,Western Athletic,70,Idaho
+2006,Western Athletic,2348,Louisiana Tech
+2006,Western Athletic,2440,Nevada
+2006,Western Athletic,166,New Mexico State
+2006,Western Athletic,23,San José State
+2006,Western Athletic,328,Utah State
+2007,ACC,103,Boston College
+2007,ACC,228,Clemson
+2007,ACC,150,Duke
+2007,ACC,52,Florida State
+2007,ACC,59,Georgia Tech
+2007,ACC,120,Maryland
+2007,ACC,2390,Miami
+2007,ACC,152,NC State
+2007,ACC,153,North Carolina
+2007,ACC,258,Virginia
+2007,ACC,259,Virginia Tech
+2007,ACC,154,Wake Forest
+2007,Big 12,239,Baylor
+2007,Big 12,38,Colorado
+2007,Big 12,66,Iowa State
+2007,Big 12,2305,Kansas
+2007,Big 12,2306,Kansas State
+2007,Big 12,142,Missouri
+2007,Big 12,158,Nebraska
+2007,Big 12,201,Oklahoma
+2007,Big 12,197,Oklahoma State
+2007,Big 12,251,Texas
+2007,Big 12,245,Texas A&M
+2007,Big 12,2641,Texas Tech
+2007,Big East,2132,Cincinnati
+2007,Big East,97,Louisville
+2007,Big East,221,Pittsburgh
+2007,Big East,164,Rutgers
+2007,Big East,58,South Florida
+2007,Big East,183,Syracuse
+2007,Big East,41,UConn
+2007,Big East,277,West Virginia
+2007,Big Ten,356,Illinois
+2007,Big Ten,84,Indiana
+2007,Big Ten,2294,Iowa
+2007,Big Ten,130,Michigan
+2007,Big Ten,127,Michigan State
+2007,Big Ten,135,Minnesota
+2007,Big Ten,77,Northwestern
+2007,Big Ten,194,Ohio State
+2007,Big Ten,213,Penn State
+2007,Big Ten,2509,Purdue
+2007,Big Ten,275,Wisconsin
+2007,Conference USA,151,East Carolina
+2007,Conference USA,248,Houston
+2007,Conference USA,276,Marshall
+2007,Conference USA,235,Memphis
+2007,Conference USA,242,Rice
+2007,Conference USA,2567,SMU
+2007,Conference USA,2572,Southern Miss
+2007,Conference USA,2655,Tulane
+2007,Conference USA,202,Tulsa
+2007,Conference USA,5,UAB
+2007,Conference USA,2116,UCF
+2007,Conference USA,2638,UTEP
+2007,FBS Independents,349,Army
+2007,FBS Independents,2426,Navy
+2007,FBS Independents,87,Notre Dame
+2007,Mid-American,2006,Akron
+2007,Mid-American,2050,Ball State
+2007,Mid-American,189,Bowling Green
+2007,Mid-American,2084,Buffalo
+2007,Mid-American,2117,Central Michigan
+2007,Mid-American,2199,Eastern Michigan
+2007,Mid-American,2309,Kent State
+2007,Mid-American,193,Miami (OH)
+2007,Mid-American,2459,Northern Illinois
+2007,Mid-American,195,Ohio
+2007,Mid-American,218,Temple
+2007,Mid-American,2649,Toledo
+2007,Mid-American,2711,Western Michigan
+2007,Mountain West,2005,Air Force
+2007,Mountain West,252,BYU
+2007,Mountain West,36,Colorado State
+2007,Mountain West,167,New Mexico
+2007,Mountain West,21,San Diego State
+2007,Mountain West,2628,TCU
+2007,Mountain West,2439,UNLV
+2007,Mountain West,254,Utah
+2007,Mountain West,2751,Wyoming
+2007,Pac-10,12,Arizona
+2007,Pac-10,9,Arizona State
+2007,Pac-10,25,California
+2007,Pac-10,2483,Oregon
+2007,Pac-10,204,Oregon State
+2007,Pac-10,24,Stanford
+2007,Pac-10,26,UCLA
+2007,Pac-10,30,USC
+2007,Pac-10,264,Washington
+2007,Pac-10,265,Washington State
+2007,SEC,333,Alabama
+2007,SEC,8,Arkansas
+2007,SEC,2,Auburn
+2007,SEC,57,Florida
+2007,SEC,61,Georgia
+2007,SEC,96,Kentucky
+2007,SEC,99,LSU
+2007,SEC,344,Mississippi State
+2007,SEC,145,Ole Miss
+2007,SEC,2579,South Carolina
+2007,SEC,2633,Tennessee
+2007,SEC,238,Vanderbilt
+2007,Sun Belt,2032,Arkansas State
+2007,Sun Belt,2226,Florida Atlantic
+2007,Sun Belt,2229,Florida International
+2007,Sun Belt,309,Louisiana
+2007,Sun Belt,2393,Middle Tennessee
+2007,Sun Belt,249,North Texas
+2007,Sun Belt,2653,Troy
+2007,Sun Belt,2433,UL Monroe
+2007,Western Athletic,68,Boise State
+2007,Western Athletic,278,Fresno State
+2007,Western Athletic,62,Hawai'i
+2007,Western Athletic,70,Idaho
+2007,Western Athletic,2348,Louisiana Tech
+2007,Western Athletic,2440,Nevada
+2007,Western Athletic,166,New Mexico State
+2007,Western Athletic,23,San José State
+2007,Western Athletic,328,Utah State
+2008,ACC,103,Boston College
+2008,ACC,228,Clemson
+2008,ACC,150,Duke
+2008,ACC,52,Florida State
+2008,ACC,59,Georgia Tech
+2008,ACC,120,Maryland
+2008,ACC,2390,Miami
+2008,ACC,152,NC State
+2008,ACC,153,North Carolina
+2008,ACC,258,Virginia
+2008,ACC,259,Virginia Tech
+2008,ACC,154,Wake Forest
+2008,Big 12,239,Baylor
+2008,Big 12,38,Colorado
+2008,Big 12,66,Iowa State
+2008,Big 12,2305,Kansas
+2008,Big 12,2306,Kansas State
+2008,Big 12,142,Missouri
+2008,Big 12,158,Nebraska
+2008,Big 12,201,Oklahoma
+2008,Big 12,197,Oklahoma State
+2008,Big 12,251,Texas
+2008,Big 12,245,Texas A&M
+2008,Big 12,2641,Texas Tech
+2008,Big East,2132,Cincinnati
+2008,Big East,97,Louisville
+2008,Big East,221,Pittsburgh
+2008,Big East,164,Rutgers
+2008,Big East,58,South Florida
+2008,Big East,183,Syracuse
+2008,Big East,41,UConn
+2008,Big East,277,West Virginia
+2008,Big Ten,356,Illinois
+2008,Big Ten,84,Indiana
+2008,Big Ten,2294,Iowa
+2008,Big Ten,130,Michigan
+2008,Big Ten,127,Michigan State
+2008,Big Ten,135,Minnesota
+2008,Big Ten,77,Northwestern
+2008,Big Ten,194,Ohio State
+2008,Big Ten,213,Penn State
+2008,Big Ten,2509,Purdue
+2008,Big Ten,275,Wisconsin
+2008,Conference USA,151,East Carolina
+2008,Conference USA,248,Houston
+2008,Conference USA,276,Marshall
+2008,Conference USA,235,Memphis
+2008,Conference USA,242,Rice
+2008,Conference USA,2567,SMU
+2008,Conference USA,2572,Southern Miss
+2008,Conference USA,2655,Tulane
+2008,Conference USA,202,Tulsa
+2008,Conference USA,5,UAB
+2008,Conference USA,2116,UCF
+2008,Conference USA,2638,UTEP
+2008,FBS Independents,349,Army
+2008,FBS Independents,2426,Navy
+2008,FBS Independents,87,Notre Dame
+2008,FBS Independents,98,Western Kentucky
+2008,Mid-American,2006,Akron
+2008,Mid-American,2050,Ball State
+2008,Mid-American,189,Bowling Green
+2008,Mid-American,2084,Buffalo
+2008,Mid-American,2117,Central Michigan
+2008,Mid-American,2199,Eastern Michigan
+2008,Mid-American,2309,Kent State
+2008,Mid-American,193,Miami (OH)
+2008,Mid-American,2459,Northern Illinois
+2008,Mid-American,195,Ohio
+2008,Mid-American,218,Temple
+2008,Mid-American,2649,Toledo
+2008,Mid-American,2711,Western Michigan
+2008,Mountain West,2005,Air Force
+2008,Mountain West,252,BYU
+2008,Mountain West,36,Colorado State
+2008,Mountain West,167,New Mexico
+2008,Mountain West,21,San Diego State
+2008,Mountain West,2628,TCU
+2008,Mountain West,2439,UNLV
+2008,Mountain West,254,Utah
+2008,Mountain West,2751,Wyoming
+2008,Pac-10,12,Arizona
+2008,Pac-10,9,Arizona State
+2008,Pac-10,25,California
+2008,Pac-10,2483,Oregon
+2008,Pac-10,204,Oregon State
+2008,Pac-10,24,Stanford
+2008,Pac-10,26,UCLA
+2008,Pac-10,30,USC
+2008,Pac-10,264,Washington
+2008,Pac-10,265,Washington State
+2008,SEC,333,Alabama
+2008,SEC,8,Arkansas
+2008,SEC,2,Auburn
+2008,SEC,57,Florida
+2008,SEC,61,Georgia
+2008,SEC,96,Kentucky
+2008,SEC,99,LSU
+2008,SEC,344,Mississippi State
+2008,SEC,145,Ole Miss
+2008,SEC,2579,South Carolina
+2008,SEC,2633,Tennessee
+2008,SEC,238,Vanderbilt
+2008,Sun Belt,2032,Arkansas State
+2008,Sun Belt,2226,Florida Atlantic
+2008,Sun Belt,2229,Florida International
+2008,Sun Belt,309,Louisiana
+2008,Sun Belt,2393,Middle Tennessee
+2008,Sun Belt,249,North Texas
+2008,Sun Belt,2653,Troy
+2008,Sun Belt,2433,UL Monroe
+2008,Western Athletic,68,Boise State
+2008,Western Athletic,278,Fresno State
+2008,Western Athletic,62,Hawai'i
+2008,Western Athletic,70,Idaho
+2008,Western Athletic,2348,Louisiana Tech
+2008,Western Athletic,2440,Nevada
+2008,Western Athletic,166,New Mexico State
+2008,Western Athletic,23,San José State
+2008,Western Athletic,328,Utah State
+2009,ACC,103,Boston College
+2009,ACC,228,Clemson
+2009,ACC,150,Duke
+2009,ACC,52,Florida State
+2009,ACC,59,Georgia Tech
+2009,ACC,120,Maryland
+2009,ACC,2390,Miami
+2009,ACC,152,NC State
+2009,ACC,153,North Carolina
+2009,ACC,258,Virginia
+2009,ACC,259,Virginia Tech
+2009,ACC,154,Wake Forest
+2009,Big 12,239,Baylor
+2009,Big 12,38,Colorado
+2009,Big 12,66,Iowa State
+2009,Big 12,2305,Kansas
+2009,Big 12,2306,Kansas State
+2009,Big 12,142,Missouri
+2009,Big 12,158,Nebraska
+2009,Big 12,201,Oklahoma
+2009,Big 12,197,Oklahoma State
+2009,Big 12,251,Texas
+2009,Big 12,245,Texas A&M
+2009,Big 12,2641,Texas Tech
+2009,Big East,2132,Cincinnati
+2009,Big East,97,Louisville
+2009,Big East,221,Pittsburgh
+2009,Big East,164,Rutgers
+2009,Big East,58,South Florida
+2009,Big East,183,Syracuse
+2009,Big East,41,UConn
+2009,Big East,277,West Virginia
+2009,Big Ten,356,Illinois
+2009,Big Ten,84,Indiana
+2009,Big Ten,2294,Iowa
+2009,Big Ten,130,Michigan
+2009,Big Ten,127,Michigan State
+2009,Big Ten,135,Minnesota
+2009,Big Ten,77,Northwestern
+2009,Big Ten,194,Ohio State
+2009,Big Ten,213,Penn State
+2009,Big Ten,2509,Purdue
+2009,Big Ten,275,Wisconsin
+2009,Conference USA,151,East Carolina
+2009,Conference USA,248,Houston
+2009,Conference USA,276,Marshall
+2009,Conference USA,235,Memphis
+2009,Conference USA,242,Rice
+2009,Conference USA,2567,SMU
+2009,Conference USA,2572,Southern Miss
+2009,Conference USA,2655,Tulane
+2009,Conference USA,202,Tulsa
+2009,Conference USA,5,UAB
+2009,Conference USA,2116,UCF
+2009,Conference USA,2638,UTEP
+2009,FBS Independents,349,Army
+2009,FBS Independents,2426,Navy
+2009,FBS Independents,87,Notre Dame
+2009,Mid-American,2006,Akron
+2009,Mid-American,2050,Ball State
+2009,Mid-American,189,Bowling Green
+2009,Mid-American,2084,Buffalo
+2009,Mid-American,2117,Central Michigan
+2009,Mid-American,2199,Eastern Michigan
+2009,Mid-American,2309,Kent State
+2009,Mid-American,193,Miami (OH)
+2009,Mid-American,2459,Northern Illinois
+2009,Mid-American,195,Ohio
+2009,Mid-American,218,Temple
+2009,Mid-American,2649,Toledo
+2009,Mid-American,2711,Western Michigan
+2009,Mountain West,2005,Air Force
+2009,Mountain West,252,BYU
+2009,Mountain West,36,Colorado State
+2009,Mountain West,167,New Mexico
+2009,Mountain West,21,San Diego State
+2009,Mountain West,2628,TCU
+2009,Mountain West,2439,UNLV
+2009,Mountain West,254,Utah
+2009,Mountain West,2751,Wyoming
+2009,Pac-10,12,Arizona
+2009,Pac-10,9,Arizona State
+2009,Pac-10,25,California
+2009,Pac-10,2483,Oregon
+2009,Pac-10,204,Oregon State
+2009,Pac-10,24,Stanford
+2009,Pac-10,26,UCLA
+2009,Pac-10,30,USC
+2009,Pac-10,264,Washington
+2009,Pac-10,265,Washington State
+2009,SEC,333,Alabama
+2009,SEC,8,Arkansas
+2009,SEC,2,Auburn
+2009,SEC,57,Florida
+2009,SEC,61,Georgia
+2009,SEC,96,Kentucky
+2009,SEC,99,LSU
+2009,SEC,344,Mississippi State
+2009,SEC,145,Ole Miss
+2009,SEC,2579,South Carolina
+2009,SEC,2633,Tennessee
+2009,SEC,238,Vanderbilt
+2009,Sun Belt,2032,Arkansas State
+2009,Sun Belt,2226,Florida Atlantic
+2009,Sun Belt,2229,Florida International
+2009,Sun Belt,309,Louisiana
+2009,Sun Belt,2393,Middle Tennessee
+2009,Sun Belt,249,North Texas
+2009,Sun Belt,2653,Troy
+2009,Sun Belt,2433,UL Monroe
+2009,Sun Belt,98,Western Kentucky
+2009,Western Athletic,68,Boise State
+2009,Western Athletic,278,Fresno State
+2009,Western Athletic,62,Hawai'i
+2009,Western Athletic,70,Idaho
+2009,Western Athletic,2348,Louisiana Tech
+2009,Western Athletic,2440,Nevada
+2009,Western Athletic,166,New Mexico State
+2009,Western Athletic,23,San José State
+2009,Western Athletic,328,Utah State
+2010,ACC,103,Boston College
+2010,ACC,228,Clemson
+2010,ACC,150,Duke
+2010,ACC,52,Florida State
+2010,ACC,59,Georgia Tech
+2010,ACC,120,Maryland
+2010,ACC,2390,Miami
+2010,ACC,152,NC State
+2010,ACC,153,North Carolina
+2010,ACC,258,Virginia
+2010,ACC,259,Virginia Tech
+2010,ACC,154,Wake Forest
+2010,Big 12,239,Baylor
+2010,Big 12,38,Colorado
+2010,Big 12,66,Iowa State
+2010,Big 12,2305,Kansas
+2010,Big 12,2306,Kansas State
+2010,Big 12,142,Missouri
+2010,Big 12,158,Nebraska
+2010,Big 12,201,Oklahoma
+2010,Big 12,197,Oklahoma State
+2010,Big 12,251,Texas
+2010,Big 12,245,Texas A&M
+2010,Big 12,2641,Texas Tech
+2010,Big East,2132,Cincinnati
+2010,Big East,97,Louisville
+2010,Big East,221,Pittsburgh
+2010,Big East,164,Rutgers
+2010,Big East,58,South Florida
+2010,Big East,183,Syracuse
+2010,Big East,41,UConn
+2010,Big East,277,West Virginia
+2010,Big Ten,356,Illinois
+2010,Big Ten,84,Indiana
+2010,Big Ten,2294,Iowa
+2010,Big Ten,130,Michigan
+2010,Big Ten,127,Michigan State
+2010,Big Ten,135,Minnesota
+2010,Big Ten,77,Northwestern
+2010,Big Ten,194,Ohio State
+2010,Big Ten,213,Penn State
+2010,Big Ten,2509,Purdue
+2010,Big Ten,275,Wisconsin
+2010,Conference USA,151,East Carolina
+2010,Conference USA,248,Houston
+2010,Conference USA,276,Marshall
+2010,Conference USA,235,Memphis
+2010,Conference USA,242,Rice
+2010,Conference USA,2567,SMU
+2010,Conference USA,2572,Southern Miss
+2010,Conference USA,2655,Tulane
+2010,Conference USA,202,Tulsa
+2010,Conference USA,5,UAB
+2010,Conference USA,2116,UCF
+2010,Conference USA,2638,UTEP
+2010,FBS Independents,349,Army
+2010,FBS Independents,2426,Navy
+2010,FBS Independents,87,Notre Dame
+2010,Mid-American,2006,Akron
+2010,Mid-American,2050,Ball State
+2010,Mid-American,189,Bowling Green
+2010,Mid-American,2084,Buffalo
+2010,Mid-American,2117,Central Michigan
+2010,Mid-American,2199,Eastern Michigan
+2010,Mid-American,2309,Kent State
+2010,Mid-American,193,Miami (OH)
+2010,Mid-American,2459,Northern Illinois
+2010,Mid-American,195,Ohio
+2010,Mid-American,218,Temple
+2010,Mid-American,2649,Toledo
+2010,Mid-American,2711,Western Michigan
+2010,Mountain West,2005,Air Force
+2010,Mountain West,252,BYU
+2010,Mountain West,36,Colorado State
+2010,Mountain West,167,New Mexico
+2010,Mountain West,21,San Diego State
+2010,Mountain West,2628,TCU
+2010,Mountain West,2439,UNLV
+2010,Mountain West,254,Utah
+2010,Mountain West,2751,Wyoming
+2010,Pac-10,12,Arizona
+2010,Pac-10,9,Arizona State
+2010,Pac-10,25,California
+2010,Pac-10,2483,Oregon
+2010,Pac-10,204,Oregon State
+2010,Pac-10,24,Stanford
+2010,Pac-10,26,UCLA
+2010,Pac-10,30,USC
+2010,Pac-10,264,Washington
+2010,Pac-10,265,Washington State
+2010,SEC,333,Alabama
+2010,SEC,8,Arkansas
+2010,SEC,2,Auburn
+2010,SEC,57,Florida
+2010,SEC,61,Georgia
+2010,SEC,96,Kentucky
+2010,SEC,99,LSU
+2010,SEC,344,Mississippi State
+2010,SEC,145,Ole Miss
+2010,SEC,2579,South Carolina
+2010,SEC,2633,Tennessee
+2010,SEC,238,Vanderbilt
+2010,Sun Belt,2032,Arkansas State
+2010,Sun Belt,2226,Florida Atlantic
+2010,Sun Belt,2229,Florida International
+2010,Sun Belt,309,Louisiana
+2010,Sun Belt,2393,Middle Tennessee
+2010,Sun Belt,249,North Texas
+2010,Sun Belt,2653,Troy
+2010,Sun Belt,2433,UL Monroe
+2010,Sun Belt,98,Western Kentucky
+2010,Western Athletic,68,Boise State
+2010,Western Athletic,278,Fresno State
+2010,Western Athletic,62,Hawai'i
+2010,Western Athletic,70,Idaho
+2010,Western Athletic,2348,Louisiana Tech
+2010,Western Athletic,2440,Nevada
+2010,Western Athletic,166,New Mexico State
+2010,Western Athletic,23,San José State
+2010,Western Athletic,328,Utah State
+2011,ACC,103,Boston College
+2011,ACC,228,Clemson
+2011,ACC,150,Duke
+2011,ACC,52,Florida State
+2011,ACC,59,Georgia Tech
+2011,ACC,120,Maryland
+2011,ACC,2390,Miami
+2011,ACC,152,NC State
+2011,ACC,153,North Carolina
+2011,ACC,258,Virginia
+2011,ACC,259,Virginia Tech
+2011,ACC,154,Wake Forest
+2011,Big 12,239,Baylor
+2011,Big 12,66,Iowa State
+2011,Big 12,2305,Kansas
+2011,Big 12,2306,Kansas State
+2011,Big 12,142,Missouri
+2011,Big 12,201,Oklahoma
+2011,Big 12,197,Oklahoma State
+2011,Big 12,251,Texas
+2011,Big 12,245,Texas A&M
+2011,Big 12,2641,Texas Tech
+2011,Big East,2132,Cincinnati
+2011,Big East,97,Louisville
+2011,Big East,221,Pittsburgh
+2011,Big East,164,Rutgers
+2011,Big East,58,South Florida
+2011,Big East,183,Syracuse
+2011,Big East,41,UConn
+2011,Big East,277,West Virginia
+2011,Big Ten,356,Illinois
+2011,Big Ten,84,Indiana
+2011,Big Ten,2294,Iowa
+2011,Big Ten,130,Michigan
+2011,Big Ten,127,Michigan State
+2011,Big Ten,135,Minnesota
+2011,Big Ten,158,Nebraska
+2011,Big Ten,77,Northwestern
+2011,Big Ten,194,Ohio State
+2011,Big Ten,213,Penn State
+2011,Big Ten,2509,Purdue
+2011,Big Ten,275,Wisconsin
+2011,Conference USA,151,East Carolina
+2011,Conference USA,248,Houston
+2011,Conference USA,276,Marshall
+2011,Conference USA,235,Memphis
+2011,Conference USA,242,Rice
+2011,Conference USA,2567,SMU
+2011,Conference USA,2572,Southern Miss
+2011,Conference USA,2655,Tulane
+2011,Conference USA,202,Tulsa
+2011,Conference USA,5,UAB
+2011,Conference USA,2116,UCF
+2011,Conference USA,2638,UTEP
+2011,FBS Independents,349,Army
+2011,FBS Independents,252,BYU
+2011,FBS Independents,2426,Navy
+2011,FBS Independents,87,Notre Dame
+2011,Mid-American,2006,Akron
+2011,Mid-American,2050,Ball State
+2011,Mid-American,189,Bowling Green
+2011,Mid-American,2084,Buffalo
+2011,Mid-American,2117,Central Michigan
+2011,Mid-American,2199,Eastern Michigan
+2011,Mid-American,2309,Kent State
+2011,Mid-American,193,Miami (OH)
+2011,Mid-American,2459,Northern Illinois
+2011,Mid-American,195,Ohio
+2011,Mid-American,218,Temple
+2011,Mid-American,2649,Toledo
+2011,Mid-American,2711,Western Michigan
+2011,Mountain West,2005,Air Force
+2011,Mountain West,68,Boise State
+2011,Mountain West,36,Colorado State
+2011,Mountain West,167,New Mexico
+2011,Mountain West,21,San Diego State
+2011,Mountain West,2628,TCU
+2011,Mountain West,2439,UNLV
+2011,Mountain West,2751,Wyoming
+2011,Pac-12,12,Arizona
+2011,Pac-12,9,Arizona State
+2011,Pac-12,25,California
+2011,Pac-12,38,Colorado
+2011,Pac-12,2483,Oregon
+2011,Pac-12,204,Oregon State
+2011,Pac-12,24,Stanford
+2011,Pac-12,26,UCLA
+2011,Pac-12,30,USC
+2011,Pac-12,254,Utah
+2011,Pac-12,264,Washington
+2011,Pac-12,265,Washington State
+2011,SEC,333,Alabama
+2011,SEC,8,Arkansas
+2011,SEC,2,Auburn
+2011,SEC,57,Florida
+2011,SEC,61,Georgia
+2011,SEC,96,Kentucky
+2011,SEC,99,LSU
+2011,SEC,344,Mississippi State
+2011,SEC,145,Ole Miss
+2011,SEC,2579,South Carolina
+2011,SEC,2633,Tennessee
+2011,SEC,238,Vanderbilt
+2011,Sun Belt,2032,Arkansas State
+2011,Sun Belt,2226,Florida Atlantic
+2011,Sun Belt,2229,Florida International
+2011,Sun Belt,309,Louisiana
+2011,Sun Belt,2393,Middle Tennessee
+2011,Sun Belt,249,North Texas
+2011,Sun Belt,2653,Troy
+2011,Sun Belt,2433,UL Monroe
+2011,Sun Belt,98,Western Kentucky
+2011,Western Athletic,278,Fresno State
+2011,Western Athletic,62,Hawai'i
+2011,Western Athletic,70,Idaho
+2011,Western Athletic,2348,Louisiana Tech
+2011,Western Athletic,2440,Nevada
+2011,Western Athletic,166,New Mexico State
+2011,Western Athletic,23,San José State
+2011,Western Athletic,328,Utah State
+2012,ACC,103,Boston College
+2012,ACC,228,Clemson
+2012,ACC,150,Duke
+2012,ACC,52,Florida State
+2012,ACC,59,Georgia Tech
+2012,ACC,120,Maryland
+2012,ACC,2390,Miami
+2012,ACC,152,NC State
+2012,ACC,153,North Carolina
+2012,ACC,258,Virginia
+2012,ACC,259,Virginia Tech
+2012,ACC,154,Wake Forest
+2012,Big 12,239,Baylor
+2012,Big 12,66,Iowa State
+2012,Big 12,2305,Kansas
+2012,Big 12,2306,Kansas State
+2012,Big 12,201,Oklahoma
+2012,Big 12,197,Oklahoma State
+2012,Big 12,2628,TCU
+2012,Big 12,251,Texas
+2012,Big 12,2641,Texas Tech
+2012,Big 12,277,West Virginia
+2012,Big East,2132,Cincinnati
+2012,Big East,97,Louisville
+2012,Big East,221,Pittsburgh
+2012,Big East,164,Rutgers
+2012,Big East,58,South Florida
+2012,Big East,183,Syracuse
+2012,Big East,218,Temple
+2012,Big East,41,UConn
+2012,Big Ten,356,Illinois
+2012,Big Ten,84,Indiana
+2012,Big Ten,2294,Iowa
+2012,Big Ten,130,Michigan
+2012,Big Ten,127,Michigan State
+2012,Big Ten,135,Minnesota
+2012,Big Ten,158,Nebraska
+2012,Big Ten,77,Northwestern
+2012,Big Ten,194,Ohio State
+2012,Big Ten,213,Penn State
+2012,Big Ten,2509,Purdue
+2012,Big Ten,275,Wisconsin
+2012,Conference USA,151,East Carolina
+2012,Conference USA,248,Houston
+2012,Conference USA,276,Marshall
+2012,Conference USA,235,Memphis
+2012,Conference USA,242,Rice
+2012,Conference USA,2567,SMU
+2012,Conference USA,2572,Southern Miss
+2012,Conference USA,2655,Tulane
+2012,Conference USA,202,Tulsa
+2012,Conference USA,5,UAB
+2012,Conference USA,2116,UCF
+2012,Conference USA,2638,UTEP
+2012,FBS Independents,349,Army
+2012,FBS Independents,252,BYU
+2012,FBS Independents,2426,Navy
+2012,FBS Independents,87,Notre Dame
+2012,Mid-American,2006,Akron
+2012,Mid-American,2050,Ball State
+2012,Mid-American,189,Bowling Green
+2012,Mid-American,2084,Buffalo
+2012,Mid-American,2117,Central Michigan
+2012,Mid-American,2199,Eastern Michigan
+2012,Mid-American,2309,Kent State
+2012,Mid-American,113,Massachusetts
+2012,Mid-American,193,Miami (OH)
+2012,Mid-American,2459,Northern Illinois
+2012,Mid-American,195,Ohio
+2012,Mid-American,2649,Toledo
+2012,Mid-American,2711,Western Michigan
+2012,Mountain West,2005,Air Force
+2012,Mountain West,68,Boise State
+2012,Mountain West,36,Colorado State
+2012,Mountain West,278,Fresno State
+2012,Mountain West,62,Hawai'i
+2012,Mountain West,2440,Nevada
+2012,Mountain West,167,New Mexico
+2012,Mountain West,21,San Diego State
+2012,Mountain West,2439,UNLV
+2012,Mountain West,2751,Wyoming
+2012,Pac-12,12,Arizona
+2012,Pac-12,9,Arizona State
+2012,Pac-12,25,California
+2012,Pac-12,38,Colorado
+2012,Pac-12,2483,Oregon
+2012,Pac-12,204,Oregon State
+2012,Pac-12,24,Stanford
+2012,Pac-12,26,UCLA
+2012,Pac-12,30,USC
+2012,Pac-12,254,Utah
+2012,Pac-12,264,Washington
+2012,Pac-12,265,Washington State
+2012,SEC,333,Alabama
+2012,SEC,8,Arkansas
+2012,SEC,2,Auburn
+2012,SEC,57,Florida
+2012,SEC,61,Georgia
+2012,SEC,96,Kentucky
+2012,SEC,99,LSU
+2012,SEC,344,Mississippi State
+2012,SEC,142,Missouri
+2012,SEC,145,Ole Miss
+2012,SEC,2579,South Carolina
+2012,SEC,2633,Tennessee
+2012,SEC,245,Texas A&M
+2012,SEC,238,Vanderbilt
+2012,Sun Belt,2032,Arkansas State
+2012,Sun Belt,2226,Florida Atlantic
+2012,Sun Belt,2229,Florida International
+2012,Sun Belt,309,Louisiana
+2012,Sun Belt,2393,Middle Tennessee
+2012,Sun Belt,249,North Texas
+2012,Sun Belt,6,South Alabama
+2012,Sun Belt,2653,Troy
+2012,Sun Belt,2433,UL Monroe
+2012,Sun Belt,98,Western Kentucky
+2012,Western Athletic,70,Idaho
+2012,Western Athletic,2348,Louisiana Tech
+2012,Western Athletic,166,New Mexico State
+2012,Western Athletic,23,San José State
+2012,Western Athletic,326,Texas State
+2012,Western Athletic,2636,UTSA
+2012,Western Athletic,328,Utah State
+2013,ACC,103,Boston College
+2013,ACC,228,Clemson
+2013,ACC,150,Duke
+2013,ACC,52,Florida State
+2013,ACC,59,Georgia Tech
+2013,ACC,120,Maryland
+2013,ACC,2390,Miami
+2013,ACC,152,NC State
+2013,ACC,153,North Carolina
+2013,ACC,221,Pittsburgh
+2013,ACC,183,Syracuse
+2013,ACC,258,Virginia
+2013,ACC,259,Virginia Tech
+2013,ACC,154,Wake Forest
+2013,American Athletic,2132,Cincinnati
+2013,American Athletic,248,Houston
+2013,American Athletic,97,Louisville
+2013,American Athletic,235,Memphis
+2013,American Athletic,164,Rutgers
+2013,American Athletic,2567,SMU
+2013,American Athletic,58,South Florida
+2013,American Athletic,218,Temple
+2013,American Athletic,2116,UCF
+2013,American Athletic,41,UConn
+2013,Big 12,239,Baylor
+2013,Big 12,66,Iowa State
+2013,Big 12,2305,Kansas
+2013,Big 12,2306,Kansas State
+2013,Big 12,201,Oklahoma
+2013,Big 12,197,Oklahoma State
+2013,Big 12,2628,TCU
+2013,Big 12,251,Texas
+2013,Big 12,2641,Texas Tech
+2013,Big 12,277,West Virginia
+2013,Big Ten,356,Illinois
+2013,Big Ten,84,Indiana
+2013,Big Ten,2294,Iowa
+2013,Big Ten,130,Michigan
+2013,Big Ten,127,Michigan State
+2013,Big Ten,135,Minnesota
+2013,Big Ten,158,Nebraska
+2013,Big Ten,77,Northwestern
+2013,Big Ten,194,Ohio State
+2013,Big Ten,213,Penn State
+2013,Big Ten,2509,Purdue
+2013,Big Ten,275,Wisconsin
+2013,Conference USA,151,East Carolina
+2013,Conference USA,2226,Florida Atlantic
+2013,Conference USA,2229,Florida International
+2013,Conference USA,2348,Louisiana Tech
+2013,Conference USA,276,Marshall
+2013,Conference USA,2393,Middle Tennessee
+2013,Conference USA,249,North Texas
+2013,Conference USA,242,Rice
+2013,Conference USA,2572,Southern Miss
+2013,Conference USA,2655,Tulane
+2013,Conference USA,202,Tulsa
+2013,Conference USA,5,UAB
+2013,Conference USA,2638,UTEP
+2013,Conference USA,2636,UTSA
+2013,FBS Independents,349,Army
+2013,FBS Independents,252,BYU
+2013,FBS Independents,70,Idaho
+2013,FBS Independents,2426,Navy
+2013,FBS Independents,166,New Mexico State
+2013,FBS Independents,87,Notre Dame
+2013,Mid-American,2006,Akron
+2013,Mid-American,2050,Ball State
+2013,Mid-American,189,Bowling Green
+2013,Mid-American,2084,Buffalo
+2013,Mid-American,2117,Central Michigan
+2013,Mid-American,2199,Eastern Michigan
+2013,Mid-American,2309,Kent State
+2013,Mid-American,113,Massachusetts
+2013,Mid-American,193,Miami (OH)
+2013,Mid-American,2459,Northern Illinois
+2013,Mid-American,195,Ohio
+2013,Mid-American,2649,Toledo
+2013,Mid-American,2711,Western Michigan
+2013,Mountain West,2005,Air Force
+2013,Mountain West,68,Boise State
+2013,Mountain West,36,Colorado State
+2013,Mountain West,278,Fresno State
+2013,Mountain West,62,Hawai'i
+2013,Mountain West,2440,Nevada
+2013,Mountain West,167,New Mexico
+2013,Mountain West,21,San Diego State
+2013,Mountain West,23,San José State
+2013,Mountain West,2439,UNLV
+2013,Mountain West,328,Utah State
+2013,Mountain West,2751,Wyoming
+2013,Pac-12,12,Arizona
+2013,Pac-12,9,Arizona State
+2013,Pac-12,25,California
+2013,Pac-12,38,Colorado
+2013,Pac-12,2483,Oregon
+2013,Pac-12,204,Oregon State
+2013,Pac-12,24,Stanford
+2013,Pac-12,26,UCLA
+2013,Pac-12,30,USC
+2013,Pac-12,254,Utah
+2013,Pac-12,264,Washington
+2013,Pac-12,265,Washington State
+2013,SEC,333,Alabama
+2013,SEC,8,Arkansas
+2013,SEC,2,Auburn
+2013,SEC,57,Florida
+2013,SEC,61,Georgia
+2013,SEC,96,Kentucky
+2013,SEC,99,LSU
+2013,SEC,344,Mississippi State
+2013,SEC,142,Missouri
+2013,SEC,145,Ole Miss
+2013,SEC,2579,South Carolina
+2013,SEC,2633,Tennessee
+2013,SEC,245,Texas A&M
+2013,SEC,238,Vanderbilt
+2013,Sun Belt,2032,Arkansas State
+2013,Sun Belt,2247,Georgia State
+2013,Sun Belt,309,Louisiana
+2013,Sun Belt,6,South Alabama
+2013,Sun Belt,326,Texas State
+2013,Sun Belt,2653,Troy
+2013,Sun Belt,2433,UL Monroe
+2013,Sun Belt,98,Western Kentucky
+2014,ACC,103,Boston College
+2014,ACC,228,Clemson
+2014,ACC,150,Duke
+2014,ACC,52,Florida State
+2014,ACC,59,Georgia Tech
+2014,ACC,97,Louisville
+2014,ACC,2390,Miami
+2014,ACC,152,NC State
+2014,ACC,153,North Carolina
+2014,ACC,221,Pittsburgh
+2014,ACC,183,Syracuse
+2014,ACC,258,Virginia
+2014,ACC,259,Virginia Tech
+2014,ACC,154,Wake Forest
+2014,American Athletic,2132,Cincinnati
+2014,American Athletic,151,East Carolina
+2014,American Athletic,248,Houston
+2014,American Athletic,235,Memphis
+2014,American Athletic,2567,SMU
+2014,American Athletic,58,South Florida
+2014,American Athletic,218,Temple
+2014,American Athletic,2655,Tulane
+2014,American Athletic,202,Tulsa
+2014,American Athletic,2116,UCF
+2014,American Athletic,41,UConn
+2014,Big 12,239,Baylor
+2014,Big 12,66,Iowa State
+2014,Big 12,2305,Kansas
+2014,Big 12,2306,Kansas State
+2014,Big 12,201,Oklahoma
+2014,Big 12,197,Oklahoma State
+2014,Big 12,2628,TCU
+2014,Big 12,251,Texas
+2014,Big 12,2641,Texas Tech
+2014,Big 12,277,West Virginia
+2014,Big Ten,356,Illinois
+2014,Big Ten,84,Indiana
+2014,Big Ten,2294,Iowa
+2014,Big Ten,120,Maryland
+2014,Big Ten,130,Michigan
+2014,Big Ten,127,Michigan State
+2014,Big Ten,135,Minnesota
+2014,Big Ten,158,Nebraska
+2014,Big Ten,77,Northwestern
+2014,Big Ten,194,Ohio State
+2014,Big Ten,213,Penn State
+2014,Big Ten,2509,Purdue
+2014,Big Ten,164,Rutgers
+2014,Big Ten,275,Wisconsin
+2014,Conference USA,2226,Florida Atlantic
+2014,Conference USA,2229,Florida International
+2014,Conference USA,2348,Louisiana Tech
+2014,Conference USA,276,Marshall
+2014,Conference USA,2393,Middle Tennessee
+2014,Conference USA,249,North Texas
+2014,Conference USA,295,Old Dominion
+2014,Conference USA,242,Rice
+2014,Conference USA,2572,Southern Miss
+2014,Conference USA,5,UAB
+2014,Conference USA,2638,UTEP
+2014,Conference USA,2636,UTSA
+2014,Conference USA,98,Western Kentucky
+2014,FBS Independents,349,Army
+2014,FBS Independents,252,BYU
+2014,FBS Independents,2426,Navy
+2014,FBS Independents,87,Notre Dame
+2014,Mid-American,2006,Akron
+2014,Mid-American,2050,Ball State
+2014,Mid-American,189,Bowling Green
+2014,Mid-American,2084,Buffalo
+2014,Mid-American,2117,Central Michigan
+2014,Mid-American,2199,Eastern Michigan
+2014,Mid-American,2309,Kent State
+2014,Mid-American,113,Massachusetts
+2014,Mid-American,193,Miami (OH)
+2014,Mid-American,2459,Northern Illinois
+2014,Mid-American,195,Ohio
+2014,Mid-American,2649,Toledo
+2014,Mid-American,2711,Western Michigan
+2014,Mountain West,2005,Air Force
+2014,Mountain West,68,Boise State
+2014,Mountain West,36,Colorado State
+2014,Mountain West,278,Fresno State
+2014,Mountain West,62,Hawai'i
+2014,Mountain West,2440,Nevada
+2014,Mountain West,167,New Mexico
+2014,Mountain West,21,San Diego State
+2014,Mountain West,23,San José State
+2014,Mountain West,2439,UNLV
+2014,Mountain West,328,Utah State
+2014,Mountain West,2751,Wyoming
+2014,Pac-12,12,Arizona
+2014,Pac-12,9,Arizona State
+2014,Pac-12,25,California
+2014,Pac-12,38,Colorado
+2014,Pac-12,2483,Oregon
+2014,Pac-12,204,Oregon State
+2014,Pac-12,24,Stanford
+2014,Pac-12,26,UCLA
+2014,Pac-12,30,USC
+2014,Pac-12,254,Utah
+2014,Pac-12,264,Washington
+2014,Pac-12,265,Washington State
+2014,SEC,333,Alabama
+2014,SEC,8,Arkansas
+2014,SEC,2,Auburn
+2014,SEC,57,Florida
+2014,SEC,61,Georgia
+2014,SEC,96,Kentucky
+2014,SEC,99,LSU
+2014,SEC,344,Mississippi State
+2014,SEC,142,Missouri
+2014,SEC,145,Ole Miss
+2014,SEC,2579,South Carolina
+2014,SEC,2633,Tennessee
+2014,SEC,245,Texas A&M
+2014,SEC,238,Vanderbilt
+2014,Sun Belt,2026,App State
+2014,Sun Belt,2032,Arkansas State
+2014,Sun Belt,290,Georgia Southern
+2014,Sun Belt,2247,Georgia State
+2014,Sun Belt,70,Idaho
+2014,Sun Belt,309,Louisiana
+2014,Sun Belt,166,New Mexico State
+2014,Sun Belt,6,South Alabama
+2014,Sun Belt,326,Texas State
+2014,Sun Belt,2653,Troy
+2014,Sun Belt,2433,UL Monroe
+2015,ACC,103,Boston College
+2015,ACC,228,Clemson
+2015,ACC,150,Duke
+2015,ACC,52,Florida State
+2015,ACC,59,Georgia Tech
+2015,ACC,97,Louisville
+2015,ACC,2390,Miami
+2015,ACC,152,NC State
+2015,ACC,153,North Carolina
+2015,ACC,221,Pittsburgh
+2015,ACC,183,Syracuse
+2015,ACC,258,Virginia
+2015,ACC,259,Virginia Tech
+2015,ACC,154,Wake Forest
+2015,American Athletic,2132,Cincinnati
+2015,American Athletic,151,East Carolina
+2015,American Athletic,248,Houston
+2015,American Athletic,235,Memphis
+2015,American Athletic,2426,Navy
+2015,American Athletic,2567,SMU
+2015,American Athletic,58,South Florida
+2015,American Athletic,218,Temple
+2015,American Athletic,2655,Tulane
+2015,American Athletic,202,Tulsa
+2015,American Athletic,2116,UCF
+2015,American Athletic,41,UConn
+2015,Big 12,239,Baylor
+2015,Big 12,66,Iowa State
+2015,Big 12,2305,Kansas
+2015,Big 12,2306,Kansas State
+2015,Big 12,201,Oklahoma
+2015,Big 12,197,Oklahoma State
+2015,Big 12,2628,TCU
+2015,Big 12,251,Texas
+2015,Big 12,2641,Texas Tech
+2015,Big 12,277,West Virginia
+2015,Big Ten,356,Illinois
+2015,Big Ten,84,Indiana
+2015,Big Ten,2294,Iowa
+2015,Big Ten,120,Maryland
+2015,Big Ten,130,Michigan
+2015,Big Ten,127,Michigan State
+2015,Big Ten,135,Minnesota
+2015,Big Ten,158,Nebraska
+2015,Big Ten,77,Northwestern
+2015,Big Ten,194,Ohio State
+2015,Big Ten,213,Penn State
+2015,Big Ten,2509,Purdue
+2015,Big Ten,164,Rutgers
+2015,Big Ten,275,Wisconsin
+2015,Conference USA,2429,Charlotte
+2015,Conference USA,2226,Florida Atlantic
+2015,Conference USA,2229,Florida International
+2015,Conference USA,2348,Louisiana Tech
+2015,Conference USA,276,Marshall
+2015,Conference USA,2393,Middle Tennessee
+2015,Conference USA,249,North Texas
+2015,Conference USA,295,Old Dominion
+2015,Conference USA,242,Rice
+2015,Conference USA,2572,Southern Miss
+2015,Conference USA,2638,UTEP
+2015,Conference USA,2636,UTSA
+2015,Conference USA,98,Western Kentucky
+2015,FBS Independents,349,Army
+2015,FBS Independents,252,BYU
+2015,FBS Independents,87,Notre Dame
+2015,Mid-American,2006,Akron
+2015,Mid-American,2050,Ball State
+2015,Mid-American,189,Bowling Green
+2015,Mid-American,2084,Buffalo
+2015,Mid-American,2117,Central Michigan
+2015,Mid-American,2199,Eastern Michigan
+2015,Mid-American,2309,Kent State
+2015,Mid-American,113,Massachusetts
+2015,Mid-American,193,Miami (OH)
+2015,Mid-American,2459,Northern Illinois
+2015,Mid-American,195,Ohio
+2015,Mid-American,2649,Toledo
+2015,Mid-American,2711,Western Michigan
+2015,Mountain West,2005,Air Force
+2015,Mountain West,68,Boise State
+2015,Mountain West,36,Colorado State
+2015,Mountain West,278,Fresno State
+2015,Mountain West,62,Hawai'i
+2015,Mountain West,2440,Nevada
+2015,Mountain West,167,New Mexico
+2015,Mountain West,21,San Diego State
+2015,Mountain West,23,San José State
+2015,Mountain West,2439,UNLV
+2015,Mountain West,328,Utah State
+2015,Mountain West,2751,Wyoming
+2015,Pac-12,12,Arizona
+2015,Pac-12,9,Arizona State
+2015,Pac-12,25,California
+2015,Pac-12,38,Colorado
+2015,Pac-12,2483,Oregon
+2015,Pac-12,204,Oregon State
+2015,Pac-12,24,Stanford
+2015,Pac-12,26,UCLA
+2015,Pac-12,30,USC
+2015,Pac-12,254,Utah
+2015,Pac-12,264,Washington
+2015,Pac-12,265,Washington State
+2015,SEC,333,Alabama
+2015,SEC,8,Arkansas
+2015,SEC,2,Auburn
+2015,SEC,57,Florida
+2015,SEC,61,Georgia
+2015,SEC,96,Kentucky
+2015,SEC,99,LSU
+2015,SEC,344,Mississippi State
+2015,SEC,142,Missouri
+2015,SEC,145,Ole Miss
+2015,SEC,2579,South Carolina
+2015,SEC,2633,Tennessee
+2015,SEC,245,Texas A&M
+2015,SEC,238,Vanderbilt
+2015,Sun Belt,2026,App State
+2015,Sun Belt,2032,Arkansas State
+2015,Sun Belt,290,Georgia Southern
+2015,Sun Belt,2247,Georgia State
+2015,Sun Belt,70,Idaho
+2015,Sun Belt,309,Louisiana
+2015,Sun Belt,166,New Mexico State
+2015,Sun Belt,6,South Alabama
+2015,Sun Belt,326,Texas State
+2015,Sun Belt,2653,Troy
+2015,Sun Belt,2433,UL Monroe
+2016,ACC,103,Boston College
+2016,ACC,228,Clemson
+2016,ACC,150,Duke
+2016,ACC,52,Florida State
+2016,ACC,59,Georgia Tech
+2016,ACC,97,Louisville
+2016,ACC,2390,Miami
+2016,ACC,152,NC State
+2016,ACC,153,North Carolina
+2016,ACC,221,Pittsburgh
+2016,ACC,183,Syracuse
+2016,ACC,258,Virginia
+2016,ACC,259,Virginia Tech
+2016,ACC,154,Wake Forest
+2016,American Athletic,2132,Cincinnati
+2016,American Athletic,151,East Carolina
+2016,American Athletic,248,Houston
+2016,American Athletic,235,Memphis
+2016,American Athletic,2426,Navy
+2016,American Athletic,2567,SMU
+2016,American Athletic,58,South Florida
+2016,American Athletic,218,Temple
+2016,American Athletic,2655,Tulane
+2016,American Athletic,202,Tulsa
+2016,American Athletic,2116,UCF
+2016,American Athletic,41,UConn
+2016,Big 12,239,Baylor
+2016,Big 12,66,Iowa State
+2016,Big 12,2305,Kansas
+2016,Big 12,2306,Kansas State
+2016,Big 12,201,Oklahoma
+2016,Big 12,197,Oklahoma State
+2016,Big 12,2628,TCU
+2016,Big 12,251,Texas
+2016,Big 12,2641,Texas Tech
+2016,Big 12,277,West Virginia
+2016,Big Ten,356,Illinois
+2016,Big Ten,84,Indiana
+2016,Big Ten,2294,Iowa
+2016,Big Ten,120,Maryland
+2016,Big Ten,130,Michigan
+2016,Big Ten,127,Michigan State
+2016,Big Ten,135,Minnesota
+2016,Big Ten,158,Nebraska
+2016,Big Ten,77,Northwestern
+2016,Big Ten,194,Ohio State
+2016,Big Ten,213,Penn State
+2016,Big Ten,2509,Purdue
+2016,Big Ten,164,Rutgers
+2016,Big Ten,275,Wisconsin
+2016,Conference USA,2429,Charlotte
+2016,Conference USA,2226,Florida Atlantic
+2016,Conference USA,2229,Florida International
+2016,Conference USA,2348,Louisiana Tech
+2016,Conference USA,276,Marshall
+2016,Conference USA,2393,Middle Tennessee
+2016,Conference USA,249,North Texas
+2016,Conference USA,295,Old Dominion
+2016,Conference USA,242,Rice
+2016,Conference USA,2572,Southern Miss
+2016,Conference USA,2638,UTEP
+2016,Conference USA,2636,UTSA
+2016,Conference USA,98,Western Kentucky
+2016,FBS Independents,349,Army
+2016,FBS Independents,252,BYU
+2016,FBS Independents,113,Massachusetts
+2016,FBS Independents,87,Notre Dame
+2016,Mid-American,2006,Akron
+2016,Mid-American,2050,Ball State
+2016,Mid-American,189,Bowling Green
+2016,Mid-American,2084,Buffalo
+2016,Mid-American,2117,Central Michigan
+2016,Mid-American,2199,Eastern Michigan
+2016,Mid-American,2309,Kent State
+2016,Mid-American,193,Miami (OH)
+2016,Mid-American,2459,Northern Illinois
+2016,Mid-American,195,Ohio
+2016,Mid-American,2649,Toledo
+2016,Mid-American,2711,Western Michigan
+2016,Mountain West,2005,Air Force
+2016,Mountain West,68,Boise State
+2016,Mountain West,36,Colorado State
+2016,Mountain West,278,Fresno State
+2016,Mountain West,62,Hawai'i
+2016,Mountain West,2440,Nevada
+2016,Mountain West,167,New Mexico
+2016,Mountain West,21,San Diego State
+2016,Mountain West,23,San José State
+2016,Mountain West,2439,UNLV
+2016,Mountain West,328,Utah State
+2016,Mountain West,2751,Wyoming
+2016,Pac-12,12,Arizona
+2016,Pac-12,9,Arizona State
+2016,Pac-12,25,California
+2016,Pac-12,38,Colorado
+2016,Pac-12,2483,Oregon
+2016,Pac-12,204,Oregon State
+2016,Pac-12,24,Stanford
+2016,Pac-12,26,UCLA
+2016,Pac-12,30,USC
+2016,Pac-12,254,Utah
+2016,Pac-12,264,Washington
+2016,Pac-12,265,Washington State
+2016,SEC,333,Alabama
+2016,SEC,8,Arkansas
+2016,SEC,2,Auburn
+2016,SEC,57,Florida
+2016,SEC,61,Georgia
+2016,SEC,96,Kentucky
+2016,SEC,99,LSU
+2016,SEC,344,Mississippi State
+2016,SEC,142,Missouri
+2016,SEC,145,Ole Miss
+2016,SEC,2579,South Carolina
+2016,SEC,2633,Tennessee
+2016,SEC,245,Texas A&M
+2016,SEC,238,Vanderbilt
+2016,Sun Belt,2026,App State
+2016,Sun Belt,2032,Arkansas State
+2016,Sun Belt,290,Georgia Southern
+2016,Sun Belt,2247,Georgia State
+2016,Sun Belt,70,Idaho
+2016,Sun Belt,309,Louisiana
+2016,Sun Belt,166,New Mexico State
+2016,Sun Belt,6,South Alabama
+2016,Sun Belt,326,Texas State
+2016,Sun Belt,2653,Troy
+2016,Sun Belt,2433,UL Monroe
+2017,ACC,103,Boston College
+2017,ACC,228,Clemson
+2017,ACC,150,Duke
+2017,ACC,52,Florida State
+2017,ACC,59,Georgia Tech
+2017,ACC,97,Louisville
+2017,ACC,2390,Miami
+2017,ACC,152,NC State
+2017,ACC,153,North Carolina
+2017,ACC,221,Pittsburgh
+2017,ACC,183,Syracuse
+2017,ACC,258,Virginia
+2017,ACC,259,Virginia Tech
+2017,ACC,154,Wake Forest
+2017,American Athletic,2132,Cincinnati
+2017,American Athletic,151,East Carolina
+2017,American Athletic,248,Houston
+2017,American Athletic,235,Memphis
+2017,American Athletic,2426,Navy
+2017,American Athletic,2567,SMU
+2017,American Athletic,58,South Florida
+2017,American Athletic,218,Temple
+2017,American Athletic,2655,Tulane
+2017,American Athletic,202,Tulsa
+2017,American Athletic,2116,UCF
+2017,American Athletic,41,UConn
+2017,Big 12,239,Baylor
+2017,Big 12,66,Iowa State
+2017,Big 12,2305,Kansas
+2017,Big 12,2306,Kansas State
+2017,Big 12,201,Oklahoma
+2017,Big 12,197,Oklahoma State
+2017,Big 12,2628,TCU
+2017,Big 12,251,Texas
+2017,Big 12,2641,Texas Tech
+2017,Big 12,277,West Virginia
+2017,Big Ten,356,Illinois
+2017,Big Ten,84,Indiana
+2017,Big Ten,2294,Iowa
+2017,Big Ten,120,Maryland
+2017,Big Ten,130,Michigan
+2017,Big Ten,127,Michigan State
+2017,Big Ten,135,Minnesota
+2017,Big Ten,158,Nebraska
+2017,Big Ten,77,Northwestern
+2017,Big Ten,194,Ohio State
+2017,Big Ten,213,Penn State
+2017,Big Ten,2509,Purdue
+2017,Big Ten,164,Rutgers
+2017,Big Ten,275,Wisconsin
+2017,Conference USA,2429,Charlotte
+2017,Conference USA,2226,Florida Atlantic
+2017,Conference USA,2229,Florida International
+2017,Conference USA,2348,Louisiana Tech
+2017,Conference USA,276,Marshall
+2017,Conference USA,2393,Middle Tennessee
+2017,Conference USA,249,North Texas
+2017,Conference USA,295,Old Dominion
+2017,Conference USA,242,Rice
+2017,Conference USA,2572,Southern Miss
+2017,Conference USA,5,UAB
+2017,Conference USA,2638,UTEP
+2017,Conference USA,2636,UTSA
+2017,Conference USA,98,Western Kentucky
+2017,FBS Independents,349,Army
+2017,FBS Independents,252,BYU
+2017,FBS Independents,113,Massachusetts
+2017,FBS Independents,87,Notre Dame
+2017,Mid-American,2006,Akron
+2017,Mid-American,2050,Ball State
+2017,Mid-American,189,Bowling Green
+2017,Mid-American,2084,Buffalo
+2017,Mid-American,2117,Central Michigan
+2017,Mid-American,2199,Eastern Michigan
+2017,Mid-American,2309,Kent State
+2017,Mid-American,193,Miami (OH)
+2017,Mid-American,2459,Northern Illinois
+2017,Mid-American,195,Ohio
+2017,Mid-American,2649,Toledo
+2017,Mid-American,2711,Western Michigan
+2017,Mountain West,2005,Air Force
+2017,Mountain West,68,Boise State
+2017,Mountain West,36,Colorado State
+2017,Mountain West,278,Fresno State
+2017,Mountain West,62,Hawai'i
+2017,Mountain West,2440,Nevada
+2017,Mountain West,167,New Mexico
+2017,Mountain West,21,San Diego State
+2017,Mountain West,23,San José State
+2017,Mountain West,2439,UNLV
+2017,Mountain West,328,Utah State
+2017,Mountain West,2751,Wyoming
+2017,Pac-12,12,Arizona
+2017,Pac-12,9,Arizona State
+2017,Pac-12,25,California
+2017,Pac-12,38,Colorado
+2017,Pac-12,2483,Oregon
+2017,Pac-12,204,Oregon State
+2017,Pac-12,24,Stanford
+2017,Pac-12,26,UCLA
+2017,Pac-12,30,USC
+2017,Pac-12,254,Utah
+2017,Pac-12,264,Washington
+2017,Pac-12,265,Washington State
+2017,SEC,333,Alabama
+2017,SEC,8,Arkansas
+2017,SEC,2,Auburn
+2017,SEC,57,Florida
+2017,SEC,61,Georgia
+2017,SEC,96,Kentucky
+2017,SEC,99,LSU
+2017,SEC,344,Mississippi State
+2017,SEC,142,Missouri
+2017,SEC,145,Ole Miss
+2017,SEC,2579,South Carolina
+2017,SEC,2633,Tennessee
+2017,SEC,245,Texas A&M
+2017,SEC,238,Vanderbilt
+2017,Sun Belt,2026,App State
+2017,Sun Belt,2032,Arkansas State
+2017,Sun Belt,324,Coastal Carolina
+2017,Sun Belt,290,Georgia Southern
+2017,Sun Belt,2247,Georgia State
+2017,Sun Belt,70,Idaho
+2017,Sun Belt,309,Louisiana
+2017,Sun Belt,166,New Mexico State
+2017,Sun Belt,6,South Alabama
+2017,Sun Belt,326,Texas State
+2017,Sun Belt,2653,Troy
+2017,Sun Belt,2433,UL Monroe
+2018,ACC,103,Boston College
+2018,ACC,228,Clemson
+2018,ACC,150,Duke
+2018,ACC,52,Florida State
+2018,ACC,59,Georgia Tech
+2018,ACC,97,Louisville
+2018,ACC,2390,Miami
+2018,ACC,152,NC State
+2018,ACC,153,North Carolina
+2018,ACC,221,Pittsburgh
+2018,ACC,183,Syracuse
+2018,ACC,258,Virginia
+2018,ACC,259,Virginia Tech
+2018,ACC,154,Wake Forest
+2018,American Athletic,2132,Cincinnati
+2018,American Athletic,151,East Carolina
+2018,American Athletic,248,Houston
+2018,American Athletic,235,Memphis
+2018,American Athletic,2426,Navy
+2018,American Athletic,2567,SMU
+2018,American Athletic,58,South Florida
+2018,American Athletic,218,Temple
+2018,American Athletic,2655,Tulane
+2018,American Athletic,202,Tulsa
+2018,American Athletic,2116,UCF
+2018,American Athletic,41,UConn
+2018,Big 12,239,Baylor
+2018,Big 12,66,Iowa State
+2018,Big 12,2305,Kansas
+2018,Big 12,2306,Kansas State
+2018,Big 12,201,Oklahoma
+2018,Big 12,197,Oklahoma State
+2018,Big 12,2628,TCU
+2018,Big 12,251,Texas
+2018,Big 12,2641,Texas Tech
+2018,Big 12,277,West Virginia
+2018,Big Ten,356,Illinois
+2018,Big Ten,84,Indiana
+2018,Big Ten,2294,Iowa
+2018,Big Ten,120,Maryland
+2018,Big Ten,130,Michigan
+2018,Big Ten,127,Michigan State
+2018,Big Ten,135,Minnesota
+2018,Big Ten,158,Nebraska
+2018,Big Ten,77,Northwestern
+2018,Big Ten,194,Ohio State
+2018,Big Ten,213,Penn State
+2018,Big Ten,2509,Purdue
+2018,Big Ten,164,Rutgers
+2018,Big Ten,275,Wisconsin
+2018,Conference USA,2429,Charlotte
+2018,Conference USA,2226,Florida Atlantic
+2018,Conference USA,2229,Florida International
+2018,Conference USA,2348,Louisiana Tech
+2018,Conference USA,276,Marshall
+2018,Conference USA,2393,Middle Tennessee
+2018,Conference USA,249,North Texas
+2018,Conference USA,295,Old Dominion
+2018,Conference USA,242,Rice
+2018,Conference USA,2572,Southern Miss
+2018,Conference USA,5,UAB
+2018,Conference USA,2638,UTEP
+2018,Conference USA,2636,UTSA
+2018,Conference USA,98,Western Kentucky
+2018,FBS Independents,349,Army
+2018,FBS Independents,252,BYU
+2018,FBS Independents,2335,Liberty
+2018,FBS Independents,113,Massachusetts
+2018,FBS Independents,166,New Mexico State
+2018,FBS Independents,87,Notre Dame
+2018,Mid-American,2006,Akron
+2018,Mid-American,2050,Ball State
+2018,Mid-American,189,Bowling Green
+2018,Mid-American,2084,Buffalo
+2018,Mid-American,2117,Central Michigan
+2018,Mid-American,2199,Eastern Michigan
+2018,Mid-American,2309,Kent State
+2018,Mid-American,193,Miami (OH)
+2018,Mid-American,2459,Northern Illinois
+2018,Mid-American,195,Ohio
+2018,Mid-American,2649,Toledo
+2018,Mid-American,2711,Western Michigan
+2018,Mountain West,2005,Air Force
+2018,Mountain West,68,Boise State
+2018,Mountain West,36,Colorado State
+2018,Mountain West,278,Fresno State
+2018,Mountain West,62,Hawai'i
+2018,Mountain West,2440,Nevada
+2018,Mountain West,167,New Mexico
+2018,Mountain West,21,San Diego State
+2018,Mountain West,23,San José State
+2018,Mountain West,2439,UNLV
+2018,Mountain West,328,Utah State
+2018,Mountain West,2751,Wyoming
+2018,Pac-12,12,Arizona
+2018,Pac-12,9,Arizona State
+2018,Pac-12,25,California
+2018,Pac-12,38,Colorado
+2018,Pac-12,2483,Oregon
+2018,Pac-12,204,Oregon State
+2018,Pac-12,24,Stanford
+2018,Pac-12,26,UCLA
+2018,Pac-12,30,USC
+2018,Pac-12,254,Utah
+2018,Pac-12,264,Washington
+2018,Pac-12,265,Washington State
+2018,SEC,333,Alabama
+2018,SEC,8,Arkansas
+2018,SEC,2,Auburn
+2018,SEC,57,Florida
+2018,SEC,61,Georgia
+2018,SEC,96,Kentucky
+2018,SEC,99,LSU
+2018,SEC,344,Mississippi State
+2018,SEC,142,Missouri
+2018,SEC,145,Ole Miss
+2018,SEC,2579,South Carolina
+2018,SEC,2633,Tennessee
+2018,SEC,245,Texas A&M
+2018,SEC,238,Vanderbilt
+2018,Sun Belt,2026,App State
+2018,Sun Belt,2032,Arkansas State
+2018,Sun Belt,324,Coastal Carolina
+2018,Sun Belt,290,Georgia Southern
+2018,Sun Belt,2247,Georgia State
+2018,Sun Belt,309,Louisiana
+2018,Sun Belt,6,South Alabama
+2018,Sun Belt,326,Texas State
+2018,Sun Belt,2653,Troy
+2018,Sun Belt,2433,UL Monroe
+2019,ACC,103,Boston College
+2019,ACC,228,Clemson
+2019,ACC,150,Duke
+2019,ACC,52,Florida State
+2019,ACC,59,Georgia Tech
+2019,ACC,97,Louisville
+2019,ACC,2390,Miami
+2019,ACC,152,NC State
+2019,ACC,153,North Carolina
+2019,ACC,221,Pittsburgh
+2019,ACC,183,Syracuse
+2019,ACC,258,Virginia
+2019,ACC,259,Virginia Tech
+2019,ACC,154,Wake Forest
+2019,American Athletic,2132,Cincinnati
+2019,American Athletic,151,East Carolina
+2019,American Athletic,248,Houston
+2019,American Athletic,235,Memphis
+2019,American Athletic,2426,Navy
+2019,American Athletic,2567,SMU
+2019,American Athletic,58,South Florida
+2019,American Athletic,218,Temple
+2019,American Athletic,2655,Tulane
+2019,American Athletic,202,Tulsa
+2019,American Athletic,2116,UCF
+2019,American Athletic,41,UConn
+2019,Big 12,239,Baylor
+2019,Big 12,66,Iowa State
+2019,Big 12,2305,Kansas
+2019,Big 12,2306,Kansas State
+2019,Big 12,201,Oklahoma
+2019,Big 12,197,Oklahoma State
+2019,Big 12,2628,TCU
+2019,Big 12,251,Texas
+2019,Big 12,2641,Texas Tech
+2019,Big 12,277,West Virginia
+2019,Big Ten,356,Illinois
+2019,Big Ten,84,Indiana
+2019,Big Ten,2294,Iowa
+2019,Big Ten,120,Maryland
+2019,Big Ten,130,Michigan
+2019,Big Ten,127,Michigan State
+2019,Big Ten,135,Minnesota
+2019,Big Ten,158,Nebraska
+2019,Big Ten,77,Northwestern
+2019,Big Ten,194,Ohio State
+2019,Big Ten,213,Penn State
+2019,Big Ten,2509,Purdue
+2019,Big Ten,164,Rutgers
+2019,Big Ten,275,Wisconsin
+2019,Conference USA,2429,Charlotte
+2019,Conference USA,2226,Florida Atlantic
+2019,Conference USA,2229,Florida International
+2019,Conference USA,2348,Louisiana Tech
+2019,Conference USA,276,Marshall
+2019,Conference USA,2393,Middle Tennessee
+2019,Conference USA,249,North Texas
+2019,Conference USA,295,Old Dominion
+2019,Conference USA,242,Rice
+2019,Conference USA,2572,Southern Miss
+2019,Conference USA,5,UAB
+2019,Conference USA,2638,UTEP
+2019,Conference USA,2636,UTSA
+2019,Conference USA,98,Western Kentucky
+2019,FBS Independents,349,Army
+2019,FBS Independents,252,BYU
+2019,FBS Independents,2335,Liberty
+2019,FBS Independents,113,Massachusetts
+2019,FBS Independents,166,New Mexico State
+2019,FBS Independents,87,Notre Dame
+2019,Mid-American,2006,Akron
+2019,Mid-American,2050,Ball State
+2019,Mid-American,189,Bowling Green
+2019,Mid-American,2084,Buffalo
+2019,Mid-American,2117,Central Michigan
+2019,Mid-American,2199,Eastern Michigan
+2019,Mid-American,2309,Kent State
+2019,Mid-American,193,Miami (OH)
+2019,Mid-American,2459,Northern Illinois
+2019,Mid-American,195,Ohio
+2019,Mid-American,2649,Toledo
+2019,Mid-American,2711,Western Michigan
+2019,Mountain West,2005,Air Force
+2019,Mountain West,68,Boise State
+2019,Mountain West,36,Colorado State
+2019,Mountain West,278,Fresno State
+2019,Mountain West,62,Hawai'i
+2019,Mountain West,2440,Nevada
+2019,Mountain West,167,New Mexico
+2019,Mountain West,21,San Diego State
+2019,Mountain West,23,San José State
+2019,Mountain West,2439,UNLV
+2019,Mountain West,328,Utah State
+2019,Mountain West,2751,Wyoming
+2019,Pac-12,12,Arizona
+2019,Pac-12,9,Arizona State
+2019,Pac-12,25,California
+2019,Pac-12,38,Colorado
+2019,Pac-12,2483,Oregon
+2019,Pac-12,204,Oregon State
+2019,Pac-12,24,Stanford
+2019,Pac-12,26,UCLA
+2019,Pac-12,30,USC
+2019,Pac-12,254,Utah
+2019,Pac-12,264,Washington
+2019,Pac-12,265,Washington State
+2019,SEC,333,Alabama
+2019,SEC,8,Arkansas
+2019,SEC,2,Auburn
+2019,SEC,57,Florida
+2019,SEC,61,Georgia
+2019,SEC,96,Kentucky
+2019,SEC,99,LSU
+2019,SEC,344,Mississippi State
+2019,SEC,142,Missouri
+2019,SEC,145,Ole Miss
+2019,SEC,2579,South Carolina
+2019,SEC,2633,Tennessee
+2019,SEC,245,Texas A&M
+2019,SEC,238,Vanderbilt
+2019,Sun Belt,2026,App State
+2019,Sun Belt,2032,Arkansas State
+2019,Sun Belt,324,Coastal Carolina
+2019,Sun Belt,290,Georgia Southern
+2019,Sun Belt,2247,Georgia State
+2019,Sun Belt,309,Louisiana
+2019,Sun Belt,6,South Alabama
+2019,Sun Belt,326,Texas State
+2019,Sun Belt,2653,Troy
+2019,Sun Belt,2433,UL Monroe
+2020,ACC,103,Boston College
+2020,ACC,228,Clemson
+2020,ACC,150,Duke
+2020,ACC,52,Florida State
+2020,ACC,59,Georgia Tech
+2020,ACC,97,Louisville
+2020,ACC,2390,Miami
+2020,ACC,152,NC State
+2020,ACC,153,North Carolina
+2020,ACC,87,Notre Dame
+2020,ACC,221,Pittsburgh
+2020,ACC,183,Syracuse
+2020,ACC,258,Virginia
+2020,ACC,259,Virginia Tech
+2020,ACC,154,Wake Forest
+2020,American Athletic,2132,Cincinnati
+2020,American Athletic,151,East Carolina
+2020,American Athletic,248,Houston
+2020,American Athletic,235,Memphis
+2020,American Athletic,2426,Navy
+2020,American Athletic,2567,SMU
+2020,American Athletic,58,South Florida
+2020,American Athletic,218,Temple
+2020,American Athletic,2655,Tulane
+2020,American Athletic,202,Tulsa
+2020,American Athletic,2116,UCF
+2020,Big 12,239,Baylor
+2020,Big 12,66,Iowa State
+2020,Big 12,2305,Kansas
+2020,Big 12,2306,Kansas State
+2020,Big 12,201,Oklahoma
+2020,Big 12,197,Oklahoma State
+2020,Big 12,2628,TCU
+2020,Big 12,251,Texas
+2020,Big 12,2641,Texas Tech
+2020,Big 12,277,West Virginia
+2020,Big Ten,356,Illinois
+2020,Big Ten,84,Indiana
+2020,Big Ten,2294,Iowa
+2020,Big Ten,120,Maryland
+2020,Big Ten,130,Michigan
+2020,Big Ten,127,Michigan State
+2020,Big Ten,135,Minnesota
+2020,Big Ten,158,Nebraska
+2020,Big Ten,77,Northwestern
+2020,Big Ten,194,Ohio State
+2020,Big Ten,213,Penn State
+2020,Big Ten,2509,Purdue
+2020,Big Ten,164,Rutgers
+2020,Big Ten,275,Wisconsin
+2020,Conference USA,2429,Charlotte
+2020,Conference USA,2226,Florida Atlantic
+2020,Conference USA,2229,Florida International
+2020,Conference USA,2348,Louisiana Tech
+2020,Conference USA,276,Marshall
+2020,Conference USA,2393,Middle Tennessee
+2020,Conference USA,249,North Texas
+2020,Conference USA,242,Rice
+2020,Conference USA,2572,Southern Miss
+2020,Conference USA,5,UAB
+2020,Conference USA,2638,UTEP
+2020,Conference USA,2636,UTSA
+2020,Conference USA,98,Western Kentucky
+2020,FBS Independents,349,Army
+2020,FBS Independents,252,BYU
+2020,FBS Independents,2335,Liberty
+2020,FBS Independents,113,Massachusetts
+2020,FBS Independents,166,New Mexico State
+2020,Mid-American,2006,Akron
+2020,Mid-American,2050,Ball State
+2020,Mid-American,189,Bowling Green
+2020,Mid-American,2084,Buffalo
+2020,Mid-American,2117,Central Michigan
+2020,Mid-American,2199,Eastern Michigan
+2020,Mid-American,2309,Kent State
+2020,Mid-American,193,Miami (OH)
+2020,Mid-American,2459,Northern Illinois
+2020,Mid-American,195,Ohio
+2020,Mid-American,2649,Toledo
+2020,Mid-American,2711,Western Michigan
+2020,Mountain West,2005,Air Force
+2020,Mountain West,68,Boise State
+2020,Mountain West,36,Colorado State
+2020,Mountain West,278,Fresno State
+2020,Mountain West,62,Hawai'i
+2020,Mountain West,2440,Nevada
+2020,Mountain West,167,New Mexico
+2020,Mountain West,21,San Diego State
+2020,Mountain West,23,San José State
+2020,Mountain West,2439,UNLV
+2020,Mountain West,328,Utah State
+2020,Mountain West,2751,Wyoming
+2020,Pac-12,12,Arizona
+2020,Pac-12,9,Arizona State
+2020,Pac-12,25,California
+2020,Pac-12,38,Colorado
+2020,Pac-12,2483,Oregon
+2020,Pac-12,204,Oregon State
+2020,Pac-12,24,Stanford
+2020,Pac-12,26,UCLA
+2020,Pac-12,30,USC
+2020,Pac-12,254,Utah
+2020,Pac-12,264,Washington
+2020,Pac-12,265,Washington State
+2020,SEC,333,Alabama
+2020,SEC,8,Arkansas
+2020,SEC,2,Auburn
+2020,SEC,57,Florida
+2020,SEC,61,Georgia
+2020,SEC,96,Kentucky
+2020,SEC,99,LSU
+2020,SEC,344,Mississippi State
+2020,SEC,142,Missouri
+2020,SEC,145,Ole Miss
+2020,SEC,2579,South Carolina
+2020,SEC,2633,Tennessee
+2020,SEC,245,Texas A&M
+2020,SEC,238,Vanderbilt
+2020,Sun Belt,2026,App State
+2020,Sun Belt,2032,Arkansas State
+2020,Sun Belt,324,Coastal Carolina
+2020,Sun Belt,290,Georgia Southern
+2020,Sun Belt,2247,Georgia State
+2020,Sun Belt,309,Louisiana
+2020,Sun Belt,6,South Alabama
+2020,Sun Belt,326,Texas State
+2020,Sun Belt,2653,Troy
+2020,Sun Belt,2433,UL Monroe
+2021,ACC,103,Boston College
+2021,ACC,228,Clemson
+2021,ACC,150,Duke
+2021,ACC,52,Florida State
+2021,ACC,59,Georgia Tech
+2021,ACC,97,Louisville
+2021,ACC,2390,Miami
+2021,ACC,152,NC State
+2021,ACC,153,North Carolina
+2021,ACC,221,Pittsburgh
+2021,ACC,183,Syracuse
+2021,ACC,258,Virginia
+2021,ACC,259,Virginia Tech
+2021,ACC,154,Wake Forest
+2021,American Athletic,2132,Cincinnati
+2021,American Athletic,151,East Carolina
+2021,American Athletic,248,Houston
+2021,American Athletic,235,Memphis
+2021,American Athletic,2426,Navy
+2021,American Athletic,2567,SMU
+2021,American Athletic,58,South Florida
+2021,American Athletic,218,Temple
+2021,American Athletic,2655,Tulane
+2021,American Athletic,202,Tulsa
+2021,American Athletic,2116,UCF
+2021,Big 12,239,Baylor
+2021,Big 12,66,Iowa State
+2021,Big 12,2305,Kansas
+2021,Big 12,2306,Kansas State
+2021,Big 12,201,Oklahoma
+2021,Big 12,197,Oklahoma State
+2021,Big 12,2628,TCU
+2021,Big 12,251,Texas
+2021,Big 12,2641,Texas Tech
+2021,Big 12,277,West Virginia
+2021,Big Ten,356,Illinois
+2021,Big Ten,84,Indiana
+2021,Big Ten,2294,Iowa
+2021,Big Ten,120,Maryland
+2021,Big Ten,130,Michigan
+2021,Big Ten,127,Michigan State
+2021,Big Ten,135,Minnesota
+2021,Big Ten,158,Nebraska
+2021,Big Ten,77,Northwestern
+2021,Big Ten,194,Ohio State
+2021,Big Ten,213,Penn State
+2021,Big Ten,2509,Purdue
+2021,Big Ten,164,Rutgers
+2021,Big Ten,275,Wisconsin
+2021,Conference USA,2429,Charlotte
+2021,Conference USA,2226,Florida Atlantic
+2021,Conference USA,2229,Florida International
+2021,Conference USA,2348,Louisiana Tech
+2021,Conference USA,276,Marshall
+2021,Conference USA,2393,Middle Tennessee
+2021,Conference USA,249,North Texas
+2021,Conference USA,295,Old Dominion
+2021,Conference USA,242,Rice
+2021,Conference USA,2572,Southern Miss
+2021,Conference USA,5,UAB
+2021,Conference USA,2638,UTEP
+2021,Conference USA,2636,UTSA
+2021,Conference USA,98,Western Kentucky
+2021,FBS Independents,349,Army
+2021,FBS Independents,252,BYU
+2021,FBS Independents,2335,Liberty
+2021,FBS Independents,113,Massachusetts
+2021,FBS Independents,166,New Mexico State
+2021,FBS Independents,87,Notre Dame
+2021,FBS Independents,41,UConn
+2021,Mid-American,2006,Akron
+2021,Mid-American,2050,Ball State
+2021,Mid-American,189,Bowling Green
+2021,Mid-American,2084,Buffalo
+2021,Mid-American,2117,Central Michigan
+2021,Mid-American,2199,Eastern Michigan
+2021,Mid-American,2309,Kent State
+2021,Mid-American,193,Miami (OH)
+2021,Mid-American,2459,Northern Illinois
+2021,Mid-American,195,Ohio
+2021,Mid-American,2649,Toledo
+2021,Mid-American,2711,Western Michigan
+2021,Mountain West,2005,Air Force
+2021,Mountain West,68,Boise State
+2021,Mountain West,36,Colorado State
+2021,Mountain West,278,Fresno State
+2021,Mountain West,62,Hawai'i
+2021,Mountain West,2440,Nevada
+2021,Mountain West,167,New Mexico
+2021,Mountain West,21,San Diego State
+2021,Mountain West,23,San José State
+2021,Mountain West,2439,UNLV
+2021,Mountain West,328,Utah State
+2021,Mountain West,2751,Wyoming
+2021,Pac-12,12,Arizona
+2021,Pac-12,9,Arizona State
+2021,Pac-12,25,California
+2021,Pac-12,38,Colorado
+2021,Pac-12,2483,Oregon
+2021,Pac-12,204,Oregon State
+2021,Pac-12,24,Stanford
+2021,Pac-12,26,UCLA
+2021,Pac-12,30,USC
+2021,Pac-12,254,Utah
+2021,Pac-12,264,Washington
+2021,Pac-12,265,Washington State
+2021,SEC,333,Alabama
+2021,SEC,8,Arkansas
+2021,SEC,2,Auburn
+2021,SEC,57,Florida
+2021,SEC,61,Georgia
+2021,SEC,96,Kentucky
+2021,SEC,99,LSU
+2021,SEC,344,Mississippi State
+2021,SEC,142,Missouri
+2021,SEC,145,Ole Miss
+2021,SEC,2579,South Carolina
+2021,SEC,2633,Tennessee
+2021,SEC,245,Texas A&M
+2021,SEC,238,Vanderbilt
+2021,Sun Belt,2026,App State
+2021,Sun Belt,2032,Arkansas State
+2021,Sun Belt,324,Coastal Carolina
+2021,Sun Belt,290,Georgia Southern
+2021,Sun Belt,2247,Georgia State
+2021,Sun Belt,309,Louisiana
+2021,Sun Belt,6,South Alabama
+2021,Sun Belt,326,Texas State
+2021,Sun Belt,2653,Troy
+2021,Sun Belt,2433,UL Monroe
+2022,ACC,103,Boston College
+2022,ACC,228,Clemson
+2022,ACC,150,Duke
+2022,ACC,52,Florida State
+2022,ACC,59,Georgia Tech
+2022,ACC,97,Louisville
+2022,ACC,2390,Miami
+2022,ACC,152,NC State
+2022,ACC,153,North Carolina
+2022,ACC,221,Pittsburgh
+2022,ACC,183,Syracuse
+2022,ACC,258,Virginia
+2022,ACC,259,Virginia Tech
+2022,ACC,154,Wake Forest
+2022,American Athletic,2132,Cincinnati
+2022,American Athletic,151,East Carolina
+2022,American Athletic,248,Houston
+2022,American Athletic,235,Memphis
+2022,American Athletic,2426,Navy
+2022,American Athletic,2567,SMU
+2022,American Athletic,58,South Florida
+2022,American Athletic,218,Temple
+2022,American Athletic,2655,Tulane
+2022,American Athletic,202,Tulsa
+2022,American Athletic,2116,UCF
+2022,Big 12,239,Baylor
+2022,Big 12,66,Iowa State
+2022,Big 12,2305,Kansas
+2022,Big 12,2306,Kansas State
+2022,Big 12,201,Oklahoma
+2022,Big 12,197,Oklahoma State
+2022,Big 12,2628,TCU
+2022,Big 12,251,Texas
+2022,Big 12,2641,Texas Tech
+2022,Big 12,277,West Virginia
+2022,Big Ten,356,Illinois
+2022,Big Ten,84,Indiana
+2022,Big Ten,2294,Iowa
+2022,Big Ten,120,Maryland
+2022,Big Ten,130,Michigan
+2022,Big Ten,127,Michigan State
+2022,Big Ten,135,Minnesota
+2022,Big Ten,158,Nebraska
+2022,Big Ten,77,Northwestern
+2022,Big Ten,194,Ohio State
+2022,Big Ten,213,Penn State
+2022,Big Ten,2509,Purdue
+2022,Big Ten,164,Rutgers
+2022,Big Ten,275,Wisconsin
+2022,Conference USA,2429,Charlotte
+2022,Conference USA,2226,Florida Atlantic
+2022,Conference USA,2229,Florida International
+2022,Conference USA,2348,Louisiana Tech
+2022,Conference USA,2393,Middle Tennessee
+2022,Conference USA,249,North Texas
+2022,Conference USA,242,Rice
+2022,Conference USA,5,UAB
+2022,Conference USA,2638,UTEP
+2022,Conference USA,2636,UTSA
+2022,Conference USA,98,Western Kentucky
+2022,FBS Independents,349,Army
+2022,FBS Independents,252,BYU
+2022,FBS Independents,2335,Liberty
+2022,FBS Independents,113,Massachusetts
+2022,FBS Independents,166,New Mexico State
+2022,FBS Independents,87,Notre Dame
+2022,FBS Independents,41,UConn
+2022,Mid-American,2006,Akron
+2022,Mid-American,2050,Ball State
+2022,Mid-American,189,Bowling Green
+2022,Mid-American,2084,Buffalo
+2022,Mid-American,2117,Central Michigan
+2022,Mid-American,2199,Eastern Michigan
+2022,Mid-American,2309,Kent State
+2022,Mid-American,193,Miami (OH)
+2022,Mid-American,2459,Northern Illinois
+2022,Mid-American,195,Ohio
+2022,Mid-American,2649,Toledo
+2022,Mid-American,2711,Western Michigan
+2022,Mountain West,2005,Air Force
+2022,Mountain West,68,Boise State
+2022,Mountain West,36,Colorado State
+2022,Mountain West,278,Fresno State
+2022,Mountain West,62,Hawai'i
+2022,Mountain West,2440,Nevada
+2022,Mountain West,167,New Mexico
+2022,Mountain West,21,San Diego State
+2022,Mountain West,23,San José State
+2022,Mountain West,2439,UNLV
+2022,Mountain West,328,Utah State
+2022,Mountain West,2751,Wyoming
+2022,Pac-12,12,Arizona
+2022,Pac-12,9,Arizona State
+2022,Pac-12,25,California
+2022,Pac-12,38,Colorado
+2022,Pac-12,2483,Oregon
+2022,Pac-12,204,Oregon State
+2022,Pac-12,24,Stanford
+2022,Pac-12,26,UCLA
+2022,Pac-12,30,USC
+2022,Pac-12,254,Utah
+2022,Pac-12,264,Washington
+2022,Pac-12,265,Washington State
+2022,SEC,333,Alabama
+2022,SEC,8,Arkansas
+2022,SEC,2,Auburn
+2022,SEC,57,Florida
+2022,SEC,61,Georgia
+2022,SEC,96,Kentucky
+2022,SEC,99,LSU
+2022,SEC,344,Mississippi State
+2022,SEC,142,Missouri
+2022,SEC,145,Ole Miss
+2022,SEC,2579,South Carolina
+2022,SEC,2633,Tennessee
+2022,SEC,245,Texas A&M
+2022,SEC,238,Vanderbilt
+2022,Sun Belt,2026,App State
+2022,Sun Belt,2032,Arkansas State
+2022,Sun Belt,324,Coastal Carolina
+2022,Sun Belt,290,Georgia Southern
+2022,Sun Belt,2247,Georgia State
+2022,Sun Belt,256,James Madison
+2022,Sun Belt,309,Louisiana
+2022,Sun Belt,276,Marshall
+2022,Sun Belt,295,Old Dominion
+2022,Sun Belt,6,South Alabama
+2022,Sun Belt,2572,Southern Miss
+2022,Sun Belt,326,Texas State
+2022,Sun Belt,2653,Troy
+2022,Sun Belt,2433,UL Monroe
+2023,ACC,103,Boston College
+2023,ACC,228,Clemson
+2023,ACC,150,Duke
+2023,ACC,52,Florida State
+2023,ACC,59,Georgia Tech
+2023,ACC,97,Louisville
+2023,ACC,2390,Miami
+2023,ACC,152,NC State
+2023,ACC,153,North Carolina
+2023,ACC,221,Pittsburgh
+2023,ACC,183,Syracuse
+2023,ACC,258,Virginia
+2023,ACC,259,Virginia Tech
+2023,ACC,154,Wake Forest
+2023,American Athletic,2429,Charlotte
+2023,American Athletic,151,East Carolina
+2023,American Athletic,2226,Florida Atlantic
+2023,American Athletic,235,Memphis
+2023,American Athletic,2426,Navy
+2023,American Athletic,249,North Texas
+2023,American Athletic,242,Rice
+2023,American Athletic,2567,SMU
+2023,American Athletic,58,South Florida
+2023,American Athletic,218,Temple
+2023,American Athletic,2655,Tulane
+2023,American Athletic,202,Tulsa
+2023,American Athletic,5,UAB
+2023,American Athletic,2636,UTSA
+2023,Big 12,252,BYU
+2023,Big 12,239,Baylor
+2023,Big 12,2132,Cincinnati
+2023,Big 12,248,Houston
+2023,Big 12,66,Iowa State
+2023,Big 12,2305,Kansas
+2023,Big 12,2306,Kansas State
+2023,Big 12,201,Oklahoma
+2023,Big 12,197,Oklahoma State
+2023,Big 12,2628,TCU
+2023,Big 12,251,Texas
+2023,Big 12,2641,Texas Tech
+2023,Big 12,2116,UCF
+2023,Big 12,277,West Virginia
+2023,Big Ten,356,Illinois
+2023,Big Ten,84,Indiana
+2023,Big Ten,2294,Iowa
+2023,Big Ten,120,Maryland
+2023,Big Ten,130,Michigan
+2023,Big Ten,127,Michigan State
+2023,Big Ten,135,Minnesota
+2023,Big Ten,158,Nebraska
+2023,Big Ten,77,Northwestern
+2023,Big Ten,194,Ohio State
+2023,Big Ten,213,Penn State
+2023,Big Ten,2509,Purdue
+2023,Big Ten,164,Rutgers
+2023,Big Ten,275,Wisconsin
+2023,Conference USA,2229,Florida International
+2023,Conference USA,55,Jacksonville State
+2023,Conference USA,2335,Liberty
+2023,Conference USA,2348,Louisiana Tech
+2023,Conference USA,2393,Middle Tennessee
+2023,Conference USA,166,New Mexico State
+2023,Conference USA,2534,Sam Houston
+2023,Conference USA,2638,UTEP
+2023,Conference USA,98,Western Kentucky
+2023,FBS Independents,349,Army
+2023,FBS Independents,113,Massachusetts
+2023,FBS Independents,87,Notre Dame
+2023,FBS Independents,41,UConn
+2023,Mid-American,2006,Akron
+2023,Mid-American,2050,Ball State
+2023,Mid-American,189,Bowling Green
+2023,Mid-American,2084,Buffalo
+2023,Mid-American,2117,Central Michigan
+2023,Mid-American,2199,Eastern Michigan
+2023,Mid-American,2309,Kent State
+2023,Mid-American,193,Miami (OH)
+2023,Mid-American,2459,Northern Illinois
+2023,Mid-American,195,Ohio
+2023,Mid-American,2649,Toledo
+2023,Mid-American,2711,Western Michigan
+2023,Mountain West,2005,Air Force
+2023,Mountain West,68,Boise State
+2023,Mountain West,36,Colorado State
+2023,Mountain West,278,Fresno State
+2023,Mountain West,62,Hawai'i
+2023,Mountain West,2440,Nevada
+2023,Mountain West,167,New Mexico
+2023,Mountain West,21,San Diego State
+2023,Mountain West,23,San José State
+2023,Mountain West,2439,UNLV
+2023,Mountain West,328,Utah State
+2023,Mountain West,2751,Wyoming
+2023,Pac-12,12,Arizona
+2023,Pac-12,9,Arizona State
+2023,Pac-12,25,California
+2023,Pac-12,38,Colorado
+2023,Pac-12,2483,Oregon
+2023,Pac-12,204,Oregon State
+2023,Pac-12,24,Stanford
+2023,Pac-12,26,UCLA
+2023,Pac-12,30,USC
+2023,Pac-12,254,Utah
+2023,Pac-12,264,Washington
+2023,Pac-12,265,Washington State
+2023,SEC,333,Alabama
+2023,SEC,8,Arkansas
+2023,SEC,2,Auburn
+2023,SEC,57,Florida
+2023,SEC,61,Georgia
+2023,SEC,96,Kentucky
+2023,SEC,99,LSU
+2023,SEC,344,Mississippi State
+2023,SEC,142,Missouri
+2023,SEC,145,Ole Miss
+2023,SEC,2579,South Carolina
+2023,SEC,2633,Tennessee
+2023,SEC,245,Texas A&M
+2023,SEC,238,Vanderbilt
+2023,Sun Belt,2026,App State
+2023,Sun Belt,2032,Arkansas State
+2023,Sun Belt,324,Coastal Carolina
+2023,Sun Belt,290,Georgia Southern
+2023,Sun Belt,2247,Georgia State
+2023,Sun Belt,256,James Madison
+2023,Sun Belt,309,Louisiana
+2023,Sun Belt,276,Marshall
+2023,Sun Belt,295,Old Dominion
+2023,Sun Belt,6,South Alabama
+2023,Sun Belt,2572,Southern Miss
+2023,Sun Belt,326,Texas State
+2023,Sun Belt,2653,Troy
+2023,Sun Belt,2433,UL Monroe
+2024,ACC,103,Boston College
+2024,ACC,25,California
+2024,ACC,228,Clemson
+2024,ACC,150,Duke
+2024,ACC,52,Florida State
+2024,ACC,59,Georgia Tech
+2024,ACC,97,Louisville
+2024,ACC,2390,Miami
+2024,ACC,152,NC State
+2024,ACC,153,North Carolina
+2024,ACC,221,Pittsburgh
+2024,ACC,2567,SMU
+2024,ACC,24,Stanford
+2024,ACC,183,Syracuse
+2024,ACC,258,Virginia
+2024,ACC,259,Virginia Tech
+2024,ACC,154,Wake Forest
+2024,American Athletic,349,Army
+2024,American Athletic,2429,Charlotte
+2024,American Athletic,151,East Carolina
+2024,American Athletic,2226,Florida Atlantic
+2024,American Athletic,235,Memphis
+2024,American Athletic,2426,Navy
+2024,American Athletic,249,North Texas
+2024,American Athletic,242,Rice
+2024,American Athletic,58,South Florida
+2024,American Athletic,218,Temple
+2024,American Athletic,2655,Tulane
+2024,American Athletic,202,Tulsa
+2024,American Athletic,5,UAB
+2024,American Athletic,2636,UTSA
+2024,Big 12,12,Arizona
+2024,Big 12,9,Arizona State
+2024,Big 12,252,BYU
+2024,Big 12,239,Baylor
+2024,Big 12,2132,Cincinnati
+2024,Big 12,38,Colorado
+2024,Big 12,248,Houston
+2024,Big 12,66,Iowa State
+2024,Big 12,2305,Kansas
+2024,Big 12,2306,Kansas State
+2024,Big 12,197,Oklahoma State
+2024,Big 12,2628,TCU
+2024,Big 12,2641,Texas Tech
+2024,Big 12,2116,UCF
+2024,Big 12,254,Utah
+2024,Big 12,277,West Virginia
+2024,Big Ten,356,Illinois
+2024,Big Ten,84,Indiana
+2024,Big Ten,2294,Iowa
+2024,Big Ten,120,Maryland
+2024,Big Ten,130,Michigan
+2024,Big Ten,127,Michigan State
+2024,Big Ten,135,Minnesota
+2024,Big Ten,158,Nebraska
+2024,Big Ten,77,Northwestern
+2024,Big Ten,194,Ohio State
+2024,Big Ten,2483,Oregon
+2024,Big Ten,213,Penn State
+2024,Big Ten,2509,Purdue
+2024,Big Ten,164,Rutgers
+2024,Big Ten,26,UCLA
+2024,Big Ten,30,USC
+2024,Big Ten,264,Washington
+2024,Big Ten,275,Wisconsin
+2024,Conference USA,2229,Florida International
+2024,Conference USA,55,Jacksonville State
+2024,Conference USA,338,Kennesaw State
+2024,Conference USA,2335,Liberty
+2024,Conference USA,2348,Louisiana Tech
+2024,Conference USA,2393,Middle Tennessee
+2024,Conference USA,166,New Mexico State
+2024,Conference USA,2534,Sam Houston
+2024,Conference USA,2638,UTEP
+2024,Conference USA,98,Western Kentucky
+2024,FBS Independents,113,Massachusetts
+2024,FBS Independents,87,Notre Dame
+2024,FBS Independents,41,UConn
+2024,Mid-American,2006,Akron
+2024,Mid-American,2050,Ball State
+2024,Mid-American,189,Bowling Green
+2024,Mid-American,2084,Buffalo
+2024,Mid-American,2117,Central Michigan
+2024,Mid-American,2199,Eastern Michigan
+2024,Mid-American,2309,Kent State
+2024,Mid-American,193,Miami (OH)
+2024,Mid-American,2459,Northern Illinois
+2024,Mid-American,195,Ohio
+2024,Mid-American,2649,Toledo
+2024,Mid-American,2711,Western Michigan
+2024,Mountain West,2005,Air Force
+2024,Mountain West,68,Boise State
+2024,Mountain West,36,Colorado State
+2024,Mountain West,278,Fresno State
+2024,Mountain West,62,Hawai'i
+2024,Mountain West,2440,Nevada
+2024,Mountain West,167,New Mexico
+2024,Mountain West,21,San Diego State
+2024,Mountain West,23,San José State
+2024,Mountain West,2439,UNLV
+2024,Mountain West,328,Utah State
+2024,Mountain West,2751,Wyoming
+2024,Pac-12,204,Oregon State
+2024,Pac-12,265,Washington State
+2024,SEC,333,Alabama
+2024,SEC,8,Arkansas
+2024,SEC,2,Auburn
+2024,SEC,57,Florida
+2024,SEC,61,Georgia
+2024,SEC,96,Kentucky
+2024,SEC,99,LSU
+2024,SEC,344,Mississippi State
+2024,SEC,142,Missouri
+2024,SEC,201,Oklahoma
+2024,SEC,145,Ole Miss
+2024,SEC,2579,South Carolina
+2024,SEC,2633,Tennessee
+2024,SEC,251,Texas
+2024,SEC,245,Texas A&M
+2024,SEC,238,Vanderbilt
+2024,Sun Belt,2026,App State
+2024,Sun Belt,2032,Arkansas State
+2024,Sun Belt,324,Coastal Carolina
+2024,Sun Belt,290,Georgia Southern
+2024,Sun Belt,2247,Georgia State
+2024,Sun Belt,256,James Madison
+2024,Sun Belt,309,Louisiana
+2024,Sun Belt,276,Marshall
+2024,Sun Belt,295,Old Dominion
+2024,Sun Belt,6,South Alabama
+2024,Sun Belt,2572,Southern Miss
+2024,Sun Belt,326,Texas State
+2024,Sun Belt,2653,Troy
+2024,Sun Belt,2433,UL Monroe
+2025,ACC,103,Boston College
+2025,ACC,25,California
+2025,ACC,228,Clemson
+2025,ACC,150,Duke
+2025,ACC,52,Florida State
+2025,ACC,59,Georgia Tech
+2025,ACC,97,Louisville
+2025,ACC,2390,Miami
+2025,ACC,152,NC State
+2025,ACC,153,North Carolina
+2025,ACC,221,Pittsburgh
+2025,ACC,2567,SMU
+2025,ACC,24,Stanford
+2025,ACC,183,Syracuse
+2025,ACC,258,Virginia
+2025,ACC,259,Virginia Tech
+2025,ACC,154,Wake Forest
+2025,American Athletic,349,Army
+2025,American Athletic,2429,Charlotte
+2025,American Athletic,151,East Carolina
+2025,American Athletic,2226,Florida Atlantic
+2025,American Athletic,235,Memphis
+2025,American Athletic,2426,Navy
+2025,American Athletic,249,North Texas
+2025,American Athletic,242,Rice
+2025,American Athletic,58,South Florida
+2025,American Athletic,218,Temple
+2025,American Athletic,2655,Tulane
+2025,American Athletic,202,Tulsa
+2025,American Athletic,5,UAB
+2025,American Athletic,2636,UTSA
+2025,Big 12,12,Arizona
+2025,Big 12,9,Arizona State
+2025,Big 12,252,BYU
+2025,Big 12,239,Baylor
+2025,Big 12,2132,Cincinnati
+2025,Big 12,38,Colorado
+2025,Big 12,248,Houston
+2025,Big 12,66,Iowa State
+2025,Big 12,2305,Kansas
+2025,Big 12,2306,Kansas State
+2025,Big 12,197,Oklahoma State
+2025,Big 12,2628,TCU
+2025,Big 12,2641,Texas Tech
+2025,Big 12,2116,UCF
+2025,Big 12,254,Utah
+2025,Big 12,277,West Virginia
+2025,Big Ten,356,Illinois
+2025,Big Ten,84,Indiana
+2025,Big Ten,2294,Iowa
+2025,Big Ten,120,Maryland
+2025,Big Ten,130,Michigan
+2025,Big Ten,127,Michigan State
+2025,Big Ten,135,Minnesota
+2025,Big Ten,158,Nebraska
+2025,Big Ten,77,Northwestern
+2025,Big Ten,194,Ohio State
+2025,Big Ten,2483,Oregon
+2025,Big Ten,213,Penn State
+2025,Big Ten,2509,Purdue
+2025,Big Ten,164,Rutgers
+2025,Big Ten,26,UCLA
+2025,Big Ten,30,USC
+2025,Big Ten,264,Washington
+2025,Big Ten,275,Wisconsin
+2025,Conference USA,48,Delaware
+2025,Conference USA,2229,Florida International
+2025,Conference USA,55,Jacksonville State
+2025,Conference USA,338,Kennesaw State
+2025,Conference USA,2335,Liberty
+2025,Conference USA,2348,Louisiana Tech
+2025,Conference USA,2393,Middle Tennessee
+2025,Conference USA,2623,Missouri State
+2025,Conference USA,166,New Mexico State
+2025,Conference USA,2534,Sam Houston
+2025,Conference USA,2638,UTEP
+2025,Conference USA,98,Western Kentucky
+2025,FBS Independents,87,Notre Dame
+2025,FBS Independents,41,UConn
+2025,Mid-American,2006,Akron
+2025,Mid-American,2050,Ball State
+2025,Mid-American,189,Bowling Green
+2025,Mid-American,2084,Buffalo
+2025,Mid-American,2117,Central Michigan
+2025,Mid-American,2199,Eastern Michigan
+2025,Mid-American,2309,Kent State
+2025,Mid-American,113,Massachusetts
+2025,Mid-American,193,Miami (OH)
+2025,Mid-American,2459,Northern Illinois
+2025,Mid-American,195,Ohio
+2025,Mid-American,2649,Toledo
+2025,Mid-American,2711,Western Michigan
+2025,Mountain West,2005,Air Force
+2025,Mountain West,68,Boise State
+2025,Mountain West,36,Colorado State
+2025,Mountain West,278,Fresno State
+2025,Mountain West,62,Hawai'i
+2025,Mountain West,2440,Nevada
+2025,Mountain West,167,New Mexico
+2025,Mountain West,21,San Diego State
+2025,Mountain West,23,San José State
+2025,Mountain West,2439,UNLV
+2025,Mountain West,328,Utah State
+2025,Mountain West,2751,Wyoming
+2025,Pac-12,204,Oregon State
+2025,Pac-12,265,Washington State
+2025,SEC,333,Alabama
+2025,SEC,8,Arkansas
+2025,SEC,2,Auburn
+2025,SEC,57,Florida
+2025,SEC,61,Georgia
+2025,SEC,96,Kentucky
+2025,SEC,99,LSU
+2025,SEC,344,Mississippi State
+2025,SEC,142,Missouri
+2025,SEC,201,Oklahoma
+2025,SEC,145,Ole Miss
+2025,SEC,2579,South Carolina
+2025,SEC,2633,Tennessee
+2025,SEC,251,Texas
+2025,SEC,245,Texas A&M
+2025,SEC,238,Vanderbilt
+2025,Sun Belt,2026,App State
+2025,Sun Belt,2032,Arkansas State
+2025,Sun Belt,324,Coastal Carolina
+2025,Sun Belt,290,Georgia Southern
+2025,Sun Belt,2247,Georgia State
+2025,Sun Belt,256,James Madison
+2025,Sun Belt,309,Louisiana
+2025,Sun Belt,276,Marshall
+2025,Sun Belt,295,Old Dominion
+2025,Sun Belt,6,South Alabama
+2025,Sun Belt,2572,Southern Miss
+2025,Sun Belt,326,Texas State
+2025,Sun Belt,2653,Troy
+2025,Sun Belt,2433,UL Monroe
+2026,ACC,103,Boston College
+2026,ACC,25,California
+2026,ACC,228,Clemson
+2026,ACC,150,Duke
+2026,ACC,52,Florida State
+2026,ACC,59,Georgia Tech
+2026,ACC,97,Louisville
+2026,ACC,2390,Miami
+2026,ACC,152,NC State
+2026,ACC,153,North Carolina
+2026,ACC,221,Pittsburgh
+2026,ACC,2567,SMU
+2026,ACC,24,Stanford
+2026,ACC,183,Syracuse
+2026,ACC,258,Virginia
+2026,ACC,259,Virginia Tech
+2026,ACC,154,Wake Forest
+2026,American Athletic,349,Army
+2026,American Athletic,2429,Charlotte
+2026,American Athletic,151,East Carolina
+2026,American Athletic,2226,Florida Atlantic
+2026,American Athletic,235,Memphis
+2026,American Athletic,2426,Navy
+2026,American Athletic,249,North Texas
+2026,American Athletic,242,Rice
+2026,American Athletic,58,South Florida
+2026,American Athletic,218,Temple
+2026,American Athletic,2655,Tulane
+2026,American Athletic,202,Tulsa
+2026,American Athletic,5,UAB
+2026,American Athletic,2636,UTSA
+2026,Big 12,12,Arizona
+2026,Big 12,9,Arizona State
+2026,Big 12,252,BYU
+2026,Big 12,239,Baylor
+2026,Big 12,2132,Cincinnati
+2026,Big 12,38,Colorado
+2026,Big 12,248,Houston
+2026,Big 12,66,Iowa State
+2026,Big 12,2305,Kansas
+2026,Big 12,2306,Kansas State
+2026,Big 12,197,Oklahoma State
+2026,Big 12,2628,TCU
+2026,Big 12,2641,Texas Tech
+2026,Big 12,2116,UCF
+2026,Big 12,254,Utah
+2026,Big 12,277,West Virginia
+2026,Big Ten,356,Illinois
+2026,Big Ten,84,Indiana
+2026,Big Ten,2294,Iowa
+2026,Big Ten,120,Maryland
+2026,Big Ten,130,Michigan
+2026,Big Ten,127,Michigan State
+2026,Big Ten,135,Minnesota
+2026,Big Ten,158,Nebraska
+2026,Big Ten,77,Northwestern
+2026,Big Ten,194,Ohio State
+2026,Big Ten,2483,Oregon
+2026,Big Ten,213,Penn State
+2026,Big Ten,2509,Purdue
+2026,Big Ten,164,Rutgers
+2026,Big Ten,26,UCLA
+2026,Big Ten,30,USC
+2026,Big Ten,264,Washington
+2026,Big Ten,275,Wisconsin
+2026,Conference USA,48,Delaware
+2026,Conference USA,2229,Florida International
+2026,Conference USA,55,Jacksonville State
+2026,Conference USA,338,Kennesaw State
+2026,Conference USA,2335,Liberty
+2026,Conference USA,2393,Middle Tennessee
+2026,Conference USA,2623,Missouri State
+2026,Conference USA,166,New Mexico State
+2026,Conference USA,2534,Sam Houston
+2026,Conference USA,98,Western Kentucky
+2026,FBS Independents,87,Notre Dame
+2026,FBS Independents,41,UConn
+2026,Mid-American,2006,Akron
+2026,Mid-American,2050,Ball State
+2026,Mid-American,189,Bowling Green
+2026,Mid-American,2084,Buffalo
+2026,Mid-American,2117,Central Michigan
+2026,Mid-American,2199,Eastern Michigan
+2026,Mid-American,2309,Kent State
+2026,Mid-American,113,Massachusetts
+2026,Mid-American,193,Miami (OH)
+2026,Mid-American,195,Ohio
+2026,Mid-American,16,Sacramento State
+2026,Mid-American,2649,Toledo
+2026,Mid-American,2711,Western Michigan
+2026,Mountain West,2005,Air Force
+2026,Mountain West,62,Hawai'i
+2026,Mountain West,2440,Nevada
+2026,Mountain West,167,New Mexico
+2026,Mountain West,2449,North Dakota State
+2026,Mountain West,2459,Northern Illinois
+2026,Mountain West,23,San José State
+2026,Mountain West,2439,UNLV
+2026,Mountain West,2638,UTEP
+2026,Mountain West,2751,Wyoming
+2026,Pac-12,68,Boise State
+2026,Pac-12,36,Colorado State
+2026,Pac-12,278,Fresno State
+2026,Pac-12,204,Oregon State
+2026,Pac-12,21,San Diego State
+2026,Pac-12,326,Texas State
+2026,Pac-12,328,Utah State
+2026,Pac-12,265,Washington State
+2026,SEC,333,Alabama
+2026,SEC,8,Arkansas
+2026,SEC,2,Auburn
+2026,SEC,57,Florida
+2026,SEC,61,Georgia
+2026,SEC,96,Kentucky
+2026,SEC,99,LSU
+2026,SEC,344,Mississippi State
+2026,SEC,142,Missouri
+2026,SEC,201,Oklahoma
+2026,SEC,145,Ole Miss
+2026,SEC,2579,South Carolina
+2026,SEC,2633,Tennessee
+2026,SEC,251,Texas
+2026,SEC,245,Texas A&M
+2026,SEC,238,Vanderbilt
+2026,Sun Belt,2026,App State
+2026,Sun Belt,2032,Arkansas State
+2026,Sun Belt,324,Coastal Carolina
+2026,Sun Belt,290,Georgia Southern
+2026,Sun Belt,2247,Georgia State
+2026,Sun Belt,256,James Madison
+2026,Sun Belt,309,Louisiana
+2026,Sun Belt,2348,Louisiana Tech
+2026,Sun Belt,276,Marshall
+2026,Sun Belt,295,Old Dominion
+2026,Sun Belt,6,South Alabama
+2026,Sun Belt,2572,Southern Miss
+2026,Sun Belt,2653,Troy
+2026,Sun Belt,2433,UL Monroe

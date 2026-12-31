@@ -49,6 +49,8 @@ The 25 games and 750 miles are where each score reaches 50. They were chosen by 
 | `raw/valuations.csv` | $ millions. [The Athletic, via On3](https://www.on3.com/news/the-athletic-ranks-most-valuable-college-football-programs-top-10-conference-breakdown-entering-2026-season/); [CNBC](https://www.cnbc.com/2025/12/19/cnbc-official-college-sports-valuations-2025-top-75-athletic-programs.html) | By hand |
 | `raw/sagarin.csv` | Jeff Sagarin's ratings, 1998–2025, from a compiled workbook | `import_sagarin.py` |
 | `raw/pageviews.csv` | Wikipedia page views, 2016–2026. Not used in the score: they didn't improve the fan estimate | `fetch_pageviews.py` |
+| `raw/conferences.csv`, `raw/former_teams.csv` | [CollegeFootballData](https://collegefootballdata.com/), conference lineups since 1978, when Division I-A (now FBS) began. Same API key | `fetch_conferences.py` |
+| `js/seasons.js` for the site | From `raw/conferences.csv` and `raw/former_teams.csv` | `seasons.py` |
 | `js/matchups.js` for the site | Counted from `raw/game_history.csv` and `raw/campus_locations.csv` | `matchups.py` |
 | `margin_curve.csv` | Fitted from the game scores | `fit_margins.py` |
 | `fans.csv`, `fans_by_metro.csv` | Modeled | `fans.py` |

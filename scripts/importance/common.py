@@ -2,6 +2,7 @@
 import csv
 import html
 import json
+import os
 import re
 import time
 import unicodedata
@@ -38,6 +39,43 @@ def write_csv(path, header, rows):
         w.writerow(header)
         w.writerows(rows)
     print(f"Wrote {path.relative_to(ROOT)}")
+
+
+# Former FBS schools that dropped football: ESPN's id for their other sports' logo, abbreviation, campus
+NO_FOOTBALL = {
+    "Cal State Fullerton": ("2239", "CSUF", 33.8826, -117.8851),
+    "Long Beach State": ("299", "LBSU", 33.7838, -118.1141),
+    "Pacific": ("279", "PAC", 37.9797, -121.3110),
+    "Texas-Arlington": ("250", "UTA", 32.7299, -97.1140),
+    "Wichita State": ("2724", "WICH", 37.7190, -97.2930),
+}
+
+
+def former_teams():
+    """Schools that were in FBS in some season since 1978 but aren't now."""
+    teams = []
+    for r in read_csv(RAW / "former_teams.csv"):
+        logo, abbr, lat, lon = NO_FOOTBALL.get(r["team"], (r["team_id"], r["abbreviation"], r["lat"], r["lon"]))
+        teams.append({"id": r["team_id"], "logo": logo, "school": r["team"], "mascot": r["mascot"], "abbr": abbr,
+                      "campus": [round(float(lat), 4), round(float(lon), 4)]})
+    return teams
+
+
+def cfbd_client():
+    """Connect to CollegeFootballData.
+
+    Needs a free API key from https://collegefootballdata.com/key, in the CFBD_API_KEY environment variable
+    or in a file named .cfbd_key in the repo folder (ignored by git) or your home folder.
+    """
+    import cfbd
+
+    key = os.environ.get("CFBD_API_KEY", "")
+    for folder in (ROOT, Path.home()):
+        if not key and (folder / ".cfbd_key").exists():
+            key = (folder / ".cfbd_key").read_text("utf-8-sig").strip()
+    if not key:
+        raise SystemExit(cfbd_client.__doc__)
+    return cfbd.ApiClient(cfbd.Configuration(access_token=key))
 
 
 def fetch(url, data=None, tries=4):
