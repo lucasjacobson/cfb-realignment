@@ -167,10 +167,11 @@ def valuations(column, predictors):
 def all_measures(history=25, performance=10):
     """Everything except the fan estimate. Arguments are half-lives in years."""
     games = read_csv(RAW / "games.csv")
+    past_games = [g for g in read_csv(RAW / "game_history.csv") if g["home_id"] in BY_ID or g["away_id"] in BY_ID]
     m = {
         "tv": tv_draw(games), "attendance": attendance(games, performance), "polls": poll_points(history),
         "draft": draft_points(history), "sagarin": sagarin(performance),
-        "score_rating": score_rating(games, performance), "academics": academics(), "research": research(),
+        "score_rating": score_rating(past_games, history), "academics": academics(), "research": research(),
     }
     predictors = np.c_[tuple(scale(m[k]) / 100 for k in ("tv", "attendance", "polls", "score_rating"))]
     football, football_estimated = valuations("football_value_musd", predictors)

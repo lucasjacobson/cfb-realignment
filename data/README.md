@@ -10,19 +10,22 @@
 | Fans | 10% | Modeled, see below |
 | Attendance | 10% | Average home crowd since 2002, excluding 2020 |
 | TV | 5% | Networks a team's games were on since 2016, credit shared with the opponent |
-| Strength | 10% | Sagarin ratings since 1998 (7%) and a rating from game scores since 2002 (3%) |
+| Strength | 10% | Sagarin ratings since 1998 (7%) and a rating from every game score since 1869 (3%) |
 | NFL draft | 10% | Picks since 1970, early picks worth more |
 | Academics | 5% | US News national rank blended with four global rankings |
 | Research | 5% | Total R&D spending, 2010–2025 |
 
-Older seasons count less. A season's weight halves every 25 years for polls and the draft, every 10 for attendance, strength and research, and every 5 for TV.
+Older seasons count less. A season's weight halves every 25 years for polls, the draft and the game-score rating, every 10 for attendance, Sagarin and research, and every 5 for TV.
+
+These were chosen by judgment, then checked. Against The Athletic's valuations, polls fit best at about 25 years, the draft at about 15 and game scores at about 25, but nearby values do almost as well. For predicting future results alone, 3 to 5 years works best.
 
 ## Files
 
 | File | Source | Collected by |
 |---|---|---|
 | `schools.csv` | Names each source uses for our schools | By hand |
-| `raw/games.csv` | ESPN | `fetch_games.py` |
+| `raw/games.csv` | ESPN, since 2002, with attendance and TV networks | `fetch_games.py` |
+| `raw/game_history.csv` | [CollegeFootballData](https://collegefootballdata.com/), every score since 1869. Needs a free API key, see the script | `fetch_history.py` |
 | `raw/draft_picks.csv` | Wikipedia | `fetch_draft.py` |
 | `raw/academic_rankings.csv`, `raw/campus_locations.csv` | Wikipedia | `fetch_schools.py` |
 | `raw/counties.csv` | [US Census Bureau](https://www2.census.gov/geo/docs/reference/cenpop2020/county/CenPop2020_Mean_CO.txt), 2020 | `fetch_counties.py` |
@@ -38,9 +41,13 @@ Older seasons count less. A season's weight halves every 25 years for polls and 
 
 ## Rebuild
 
+    python -m venv .venv
+    .venv\Scripts\activate
     pip install -r scripts/importance/requirements.txt
     python scripts/importance/fans.py
     python scripts/importance/score.py
+
+On Mac or Linux, activate with `source .venv/bin/activate`.
 
 Run `fans.py` first: `score.py` reads its output. Add `--test` to either to check how reliable the results are. To refresh the raw data, run the `fetch_` and `import_` scripts first. ESPN, Wikipedia and Google Trends change over time, so new downloads won't match these files exactly.
 
