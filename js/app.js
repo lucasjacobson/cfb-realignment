@@ -1,0 +1,357 @@
+"use strict";
+
+const STORAGE_KEY = "cfb-realignment:v1";
+const MAX_CONFERENCES = 40;
+const MAX_UNDO = 100;
+
+const $ = (id) => document.getElementById(id);
+const board = $("board");
+const pool = $("pool");
+const teamById = new Map(TEAMS.map((t) => [t.id, t]));
+
+// ---------- State ----------
+// conferences: [{ id, name }], in board order
+// placement:   { teamId: conferenceId }; a team with no entry has no conference
+
+let state = load() ?? defaultState();
+const undoStack = [];
+const selected = new Set();
+
+function defaultState() {
+  const placement = {};
+  for (const t of TEAMS) if (t.conference) placement[t.id] = t.conference;
+  return { conferences: DEFAULT_CONFERENCES.map((c) => ({ ...c })), placement };
+}
+
+function load() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+    const conferences = saved.conferences
+      .slice(0, MAX_CONFERENCES)
+      .map((c) => ({ id: String(c.id), name: String(c.name) }));
+    if (!conferences.length) return null;
+    const ids = new Set(conferences.map((c) => c.id));
+    const placement = {};
+    for (const [team, conf] of Object.entries(saved.placement)) {
+      if (teamById.has(team) && ids.has(conf)) placement[team] = conf;
+    }
+    return { conferences, placement };
+  } catch {
+    return null; // nothing saved, or unreadable
+  }
+}
+
+function save() {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  } catch {
+    // Storage unavailable (e.g. private browsing): the board still works.
+  }
+}
+
+/** Apply a change to the state, making it undoable. */
+function change(mutate, message) {
+  const before = JSON.stringify(state);
+  mutate(state);
+  if (JSON.stringify(state) === before) return;
+  undoStack.push(before);
+  if (undoStack.length > MAX_UNDO) undoStack.shift();
+  save();
+  render();
+  if (message) $("status").textContent = message;
+}
+
+function undo() {
+  if (!undoStack.length) return;
+  state = JSON.parse(undoStack.pop());
+  save();
+  render();
+  $("status").textContent = "Undone";
+}
+
+// ---------- Actions ----------
+
+function moveTeams(teamIds, confId) {
+  const target = state.conferences.find((c) => c.id === confId)?.name ?? "No conference";
+  const label = teamIds.length === 1 ? teamById.get(teamIds[0]).school : `${teamIds.length} teams`;
+  selected.clear();
+  change((s) => {
+    for (const id of teamIds) {
+      if (confId) s.placement[id] = confId;
+      else delete s.placement[id];
+    }
+  }, `${label} moved to ${target}`);
+  renderSelection();
+}
+
+function dropConferences(s, removed) {
+  const ids = new Set(removed.map((c) => c.id));
+  s.conferences = s.conferences.filter((c) => !ids.has(c.id));
+  for (const [team, conf] of Object.entries(s.placement)) {
+    if (ids.has(conf)) delete s.placement[team];
+  }
+}
+
+function newConference(s) {
+  const names = new Set(s.conferences.map((c) => c.name));
+  let n = s.conferences.length + 1;
+  while (names.has(`Conference ${n}`)) n++;
+  const ids = new Set(s.conferences.map((c) => c.id));
+  let i = 1;
+  while (ids.has(`new-${i}`)) i++;
+  return { id: `new-${i}`, name: `Conference ${n}` };
+}
+
+function setCount(value) {
+  const n = Math.min(MAX_CONFERENCES, Math.max(1, Math.round(value)));
+  if (Number.isFinite(n)) {
+    change((s) => {
+      while (s.conferences.length < n) s.conferences.push(newConference(s));
+      dropConferences(s, s.conferences.slice(n));
+    }, `${n} conferences`);
+  }
+  $("count").value = state.conferences.length;
+}
+
+// ---------- Rendering ----------
+
+function el(tag, props = {}, ...children) {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+}
+
+// ESPN's image resizer; 128px stays sharp on high-density screens.
+const logoUrl = (id) =>
+  `https://a.espncdn.com/combiner/i?img=/i/teamlogos/ncaa/500/${id}.png&w=128&h=128`;
+
+// Team tiles are created once and moved between conferences, so logos never reload.
+const tiles = new Map(
+  TEAMS.map((t) => {
+    const img = el("img", { src: logoUrl(t.id), alt: "", draggable: false });
+    const tile = el("button", { type: "button", className: "team", title: `${t.school} ${t.mascot}` }, img, el("span", { textContent: t.school }));
+    tile.dataset.team = t.id;
+    return [t.id, tile];
+  })
+);
+
+function conferenceCard(conf, teamIds) {
+  const name = el("input", { className: "conf-name", value: conf.name, maxLength: 40, spellcheck: false });
+  name.setAttribute("aria-label", "Conference name");
+  name.addEventListener("change", () => {
+    const value = name.value.trim();
+    if (!value) return void (name.value = conf.name);
+    change((s) => (s.conferences.find((c) => c.id === conf.id).name = value));
+  });
+  name.addEventListener("keydown", (e) => e.key === "Enter" && name.blur());
+
+  const move = el("button", { type: "button", className: "move-here", textContent: "Move here" });
+  move.dataset.move = conf.id;
+  move.setAttribute("aria-label", `Move selected teams to ${conf.name}`);
+
+  const remove = el("button", { type: "button", className: "remove", textContent: "×", title: "Remove conference" });
+  remove.setAttribute("aria-label", `Remove ${conf.name}`);
+  remove.disabled = state.conferences.length === 1;
+  remove.addEventListener("click", () => change((s) => dropConferences(s, [conf]), `${conf.name} removed`));
+
+  const size = el("span", { className: "size", textContent: teamCount(teamIds.length) });
+  const card = el(
+    "section",
+    { className: "conf" },
+    el("div", { className: "conf-head" }, name, size, move, remove),
+    el("div", { className: "teams" }, ...teamIds.map((id) => tiles.get(id)))
+  );
+  card.dataset.conf = conf.id;
+  card.setAttribute("aria-label", conf.name);
+  return card;
+}
+
+const teamCount = (n) => `${n} ${n === 1 ? "team" : "teams"}`;
+
+function render() {
+  const members = new Map(state.conferences.map((c) => [c.id, []]));
+  const unplaced = [];
+  // TEAMS is alphabetical, so every group comes out alphabetical too.
+  for (const t of TEAMS) (members.get(state.placement[t.id]) ?? unplaced).push(t.id);
+
+  const scroll = board.scrollTop;
+  $("pool-teams").replaceChildren(...unplaced.map((id) => tiles.get(id)));
+  board.replaceChildren(...state.conferences.map((c) => conferenceCard(c, members.get(c.id))));
+  board.scrollTop = scroll;
+
+  $("pool-size").textContent = teamCount(unplaced.length);
+  $("pool-empty").hidden = unplaced.length > 0;
+  $("count").value = state.conferences.length;
+  $("fewer").disabled = state.conferences.length <= 1;
+  $("more").disabled = state.conferences.length >= MAX_CONFERENCES;
+  $("undo").disabled = !undoStack.length;
+  renderSelection();
+  renderSearch();
+}
+
+function renderSelection() {
+  for (const [id, tile] of tiles) tile.setAttribute("aria-pressed", selected.has(id));
+  document.body.classList.toggle("has-selection", selected.size > 0);
+}
+
+const plain = (s) => s.normalize("NFD").replace(/[^\p{L}\p{N}& ]/gu, "").toLowerCase();
+
+/** Hide non-matching teams in the pool; fade them on the board. */
+function renderSearch() {
+  const query = plain($("search").value.trim());
+  for (const t of TEAMS) {
+    const miss = query !== "" && !plain(`${t.school} ${t.mascot} ${t.abbr}`).includes(query);
+    const tile = tiles.get(t.id);
+    tile.hidden = miss && !state.placement[t.id];
+    tile.classList.toggle("miss", miss);
+  }
+}
+
+// ---------- Drag and drop ----------
+// Pointer events rather than HTML5 drag and drop, which doesn't work on touch screens.
+// Mouse: drag starts after a few pixels. Touch: after a short hold, so swiping still scrolls.
+
+const MOUSE_THRESHOLD = 4;
+const TOUCH_TOLERANCE = 10;
+const HOLD_MS = 200;
+const EDGE = 60; // px from a pane's edge where auto-scroll begins
+
+let drag = null;
+let suppressClick = false;
+
+function startDrag() {
+  clearTimeout(drag.timer);
+  drag.active = true;
+  suppressClick = true;
+  // Dragging a selected team brings the whole selection along.
+  drag.teams = selected.has(drag.team) ? [...selected] : [drag.team];
+  drag.ghost = el("div", { className: "ghost" }, tiles.get(drag.team).querySelector("img").cloneNode());
+  if (drag.teams.length > 1) drag.ghost.append(el("b", { textContent: drag.teams.length }));
+  document.body.append(drag.ghost);
+  document.body.classList.add("dragging");
+  for (const id of drag.teams) tiles.get(id).classList.add("lifted");
+  updateDrag();
+  drag.frame = requestAnimationFrame(autoScroll);
+}
+
+function updateDrag() {
+  drag.ghost.style.transform = `translate(${drag.x - 32}px, ${drag.y - 32}px)`;
+  const zone = document.elementFromPoint(drag.x, drag.y)?.closest("[data-conf]") ?? null;
+  if (zone === drag.zone) return;
+  drag.zone?.classList.remove("drop");
+  zone?.classList.add("drop");
+  drag.zone = zone;
+}
+
+function autoScroll() {
+  if (!drag?.active) return;
+  const under = document.elementFromPoint(drag.x, drag.y);
+  const pane = under?.closest(".scroll");
+  if (pane) {
+    const { top, bottom } = pane.getBoundingClientRect();
+    const up = Math.max(0, top + EDGE - drag.y);
+    const down = Math.max(0, drag.y - (bottom - EDGE));
+    if (up || down) {
+      pane.scrollTop += (down - up) / 4;
+      updateDrag();
+    }
+  }
+  drag.frame = requestAnimationFrame(autoScroll);
+}
+
+function endDrag(drop) {
+  if (!drag) return;
+  const { active, teams, zone, ghost, timer, frame } = drag;
+  clearTimeout(timer);
+  drag = null;
+  if (!active) return;
+  cancelAnimationFrame(frame);
+  // The browser fires any click for this gesture right away; later ones are real.
+  setTimeout(() => (suppressClick = false));
+  ghost.remove();
+  zone?.classList.remove("drop");
+  document.body.classList.remove("dragging");
+  for (const id of teams) tiles.get(id).classList.remove("lifted");
+  if (drop && zone) moveTeams(teams, zone.dataset.conf);
+}
+
+document.addEventListener("pointerdown", (e) => {
+  if (!e.isPrimary) return;
+  suppressClick = false;
+  const tile = e.target.closest(".team");
+  if (!tile || e.button !== 0) return;
+  endDrag(false);
+  drag = { team: tile.dataset.team, x: e.clientX, y: e.clientY, startX: e.clientX, startY: e.clientY, touch: e.pointerType === "touch", zone: null };
+  if (drag.touch) {
+    drag.timer = setTimeout(startDrag, HOLD_MS);
+  }
+});
+
+document.addEventListener("pointermove", (e) => {
+  if (!drag || !e.isPrimary) return;
+  drag.x = e.clientX;
+  drag.y = e.clientY;
+  if (!drag.active) {
+    const distance = Math.hypot(e.clientX - drag.startX, e.clientY - drag.startY);
+    if (drag.touch) {
+      if (distance > TOUCH_TOLERANCE) endDrag(false); // it's a scroll
+      return;
+    }
+    if (distance < MOUSE_THRESHOLD) return;
+    startDrag();
+  }
+  updateDrag();
+});
+
+document.addEventListener("pointerup", (e) => e.isPrimary && endDrag(true));
+document.addEventListener("pointercancel", (e) => e.isPrimary && endDrag(false));
+window.addEventListener("blur", () => endDrag(false));
+// Keep the page from scrolling under an active touch drag.
+document.addEventListener("touchmove", (e) => drag?.active && e.preventDefault(), { passive: false });
+document.addEventListener("contextmenu", (e) => drag?.touch && e.preventDefault());
+
+// ---------- Clicks and keyboard ----------
+// Click (or tap, or Enter) selects teams; "Move here" then places them all.
+
+document.addEventListener("click", (e) => {
+  const tile = e.target.closest(".team");
+  if (tile) {
+    if (suppressClick) return;
+    const id = tile.dataset.team;
+    if (!selected.delete(id)) selected.add(id);
+    renderSelection();
+    return;
+  }
+  const move = e.target.closest("[data-move]");
+  if (move && selected.size) {
+    const teams = [...selected];
+    moveTeams(teams, move.dataset.move);
+    tiles.get(teams[0]).focus({ preventScroll: true });
+  }
+});
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") {
+    if (drag) return endDrag(false);
+    selected.clear();
+    renderSelection();
+  } else if ((e.ctrlKey || e.metaKey) && !e.shiftKey && e.key.toLowerCase() === "z" && !e.target.closest("input")) {
+    e.preventDefault();
+    endDrag(false);
+    undo();
+  }
+});
+
+$("fewer").addEventListener("click", () => setCount(state.conferences.length - 1));
+$("more").addEventListener("click", () => {
+  setCount(state.conferences.length + 1);
+  board.lastElementChild.scrollIntoView({ block: "nearest" });
+});
+$("count").addEventListener("change", (e) => setCount(e.target.value === "" ? NaN : Number(e.target.value)));
+$("undo").addEventListener("click", undo);
+$("clear").addEventListener("click", () => change((s) => (s.placement = {}), "All teams removed from conferences"));
+$("reset").textContent = `Reset to ${SEASON}`;
+$("reset").addEventListener("click", () => change((s) => Object.assign(s, defaultState()), `Reset to ${SEASON} conferences`));
+$("search").addEventListener("input", renderSearch);
+
+render();

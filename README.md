@@ -1,0 +1,25 @@
+# CFB Realignment
+
+Build your own college football conferences. Pick how many conferences there are, then drag team logos between them.
+
+- **Move a team:** drag its logo. On a touch screen, press and hold first.
+- **Move several at once:** click teams to select them, then drag any one of them or press **Move here** on a conference.
+- **Conferences:** set the number at the top, click a name to rename it, or press × to remove one. Teams from removed conferences go to **No conference**.
+
+The board is saved in your browser.
+
+## Run locally
+
+It's a static site with no build step: open `index.html`, or run `python -m http.server` and visit http://localhost:8000.
+
+## Publish with GitHub Pages
+
+In the repository, go to **Settings → Pages**, choose **Deploy from a branch**, and select `main` and `/ (root)`.
+
+## Team data
+
+`js/teams.js` holds the 138 FBS teams and their 2026 conferences. To regenerate it from ESPN:
+
+    python scripts/build_teams.py 2026
+
+Logos load from ESPN's servers and are trademarks of their schools. This project is not affiliated with ESPN, the NCAA, or any school or conference.
