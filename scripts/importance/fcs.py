@@ -174,7 +174,7 @@ def figures(parts, rated):
         "attendance": f'{parts["attendance"][i]:,.0f}' if on_tv[i] else "–",
         "tv": f"{100 * shown[i] / on_tv[i]:.0f}%" if on_tv[i] else "–",
         "sagarin": ("" if rated[i] else "~") + f'{parts["sagarin"][i]:.1f}',
-        "score_rating": f'{parts["score_rating"][i]:+.2f}',
+        "score_rating": m.in_points(parts["score_rating"][i]),
         "draft": str(picks[i]),
         "awards": str(honored[i]),
         "academics": f'#{np.exp(-parts["academics"][i]):.0f}',

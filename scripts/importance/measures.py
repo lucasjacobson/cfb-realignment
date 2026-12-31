@@ -75,6 +75,14 @@ def margin_transform():
     return transformed
 
 
+def in_points(rating):
+    """A game-score rating as the latest season's margin against an average FBS team, such as "+22 pts"."""
+    curve = next(r for r in read_csv(DATA / "margin_curve.csv") if int(r["season"]) == LATEST)
+    power, typical = float(curve["power"]), float(curve["typical_size"])
+    points = round(float(np.sign(rating) * ((1 + power * typical * abs(rating)) ** (1 / power) - 1)))
+    return f"{points:+d} pts" if points else "0 pts"
+
+
 def score_rating(games, half_life):
     """SRS-style rating: margin adjusted for opponent and home field."""
     transformed = margin_transform()

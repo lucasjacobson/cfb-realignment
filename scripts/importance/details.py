@@ -8,7 +8,7 @@ from collections import defaultdict
 import numpy as np
 
 from common import BY_ID, RAW, ROOT, SCHOOLS, TEAMS, find_school, read_csv
-from measures import AUDIENCE, scale
+from measures import AUDIENCE, in_points, scale
 
 # Part of the score: (label in the table, title of its pop-up, how it's calculated)
 PARTS = {
@@ -38,8 +38,9 @@ PARTS = {
         "Average of Jeff Sagarin's computer ratings, 1998–2025, which measure how strong a team was each "
         "season. A season's weight halves every 10 years."),
     "score_rating": ("Game rating", "Rating from game scores",
-        "Our own rating from the score of every game on record back to 1869, adjusted for opponent and home field, with "
-        "blowouts counting a little less. Higher is better. A season's weight halves every 25 years. "
+        "Roughly how many points better or worse than an average FBS team, on a neutral field. It's our own "
+        "rating from the score of every game on record back to 1869, adjusted for opponent and home field, with "
+        "blowouts counting a little less. A season's weight halves every 25 years. "
         "Source: CollegeFootballData."),
     "draft": ("NFL draft picks", "NFL draft picks",
         "Players drafted since 1970, including supplemental drafts. For the score, early picks are worth more, and a draft's weight halves "
@@ -85,7 +86,7 @@ def figures(measures, estimated, fans):
         "attendance": [f"{v:,.0f}" for v in measures["attendance"]],
         "tv": [f"{100 * a / b:.0f}%" for a, b in zip(shown, played)],
         "sagarin": [f"{v:.1f}" for v in measures["sagarin"]],
-        "score_rating": [f"{v:+.2f}" for v in measures["score_rating"]],
+        "score_rating": [in_points(v) for v in measures["score_rating"]],
         "draft": [str(n) for n in count(
             find_school(r["college"]) for r in read_csv(RAW / "draft_picks.csv"))],
         "awards": [str(n) for n in count(find_school(r["school"]) for r in read_csv(RAW / "all_americans.csv"))],
