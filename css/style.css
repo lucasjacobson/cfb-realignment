@@ -163,7 +163,7 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
 }
 
 .conf { display: flex; flex-direction: column; min-height: 170px; border-radius: 8px; background: var(--card); }
-.conf-head { display: flex; align-items: center; gap: 8px; padding: 8px 8px 0 10px; }
+.conf-head { display: flex; align-items: center; gap: 6px; padding: 8px 8px 0 10px; }
 .stats {
   display: flex;
   flex-wrap: wrap;
@@ -174,12 +174,13 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
   font-variant-numeric: tabular-nums;
 }
 .stats b { color: var(--ink); font-weight: 600; }
+.average { display: inline-block; padding: 0 7px; border: 1px solid var(--rule); border-radius: 4px; background: color-mix(in srgb, var(--tint) var(--strength), #fff); }
 .pair-stats { display: flex; flex-wrap: wrap; gap: 0 16px; width: 100%; }
 .pair-stat { padding: 0; border: 0; background: none; cursor: help; }
 .pair-stat:hover { color: var(--ink); }
 .conf-name {
-  flex: 1;
-  min-width: 0;
+  field-sizing: content; /* as wide as the name, so the team count sits beside it */
+  min-width: 30px;
   padding: 2px 6px;
   border: 1px solid transparent;
   border-radius: 4px;
@@ -191,6 +192,8 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
 .conf-name:focus { border-color: var(--muted); }
 .conf .teams { flex: 1; padding: 6px; }
 
+.conf-head .size { flex: 1; font-size: 14px; }
+.conf-head .move-here { padding: 0 6px; font-size: 14px; }
 .size { color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .remove {
   width: 32px;
@@ -206,6 +209,8 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
 
 .move-here { display: none; height: 32px; padding: 0 10px; border: 0; border-radius: 4px; background: var(--flag); font-weight: 600; white-space: nowrap; }
 .has-selection .move-here { display: block; }
+.has-selection .conf-head { gap: 3px; }
+.has-selection .conf-head .remove { width: 24px; }
 
 .empty { margin: 8px 4px; color: var(--muted); }
 

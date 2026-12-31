@@ -5,7 +5,7 @@ Build your own college football conferences. Pick how many conferences there are
 - **Move a team:** drag its logo. On a touch screen, press and hold first.
 - **See a school's data:** click it. The box at the left shows every figure behind its score, how it compares on a 0–100 bar, its weight, and its national rank for each. Hover over a row (or tap it) to see how it's calculated. On a phone the box opens at the bottom.
 - **Move several at once:** Ctrl-click or Shift-click teams to select them (on a touch screen, press, hold and let go), then drag any one of them or press **Move here** on a conference.
-- **Scores:** the bold number on each team is its importance score, from 0 to 100, and the other number is its national rank. Each conference shows its average and total, which update as teams move. **Sort by average** puts the strongest conferences first.
+- **Scores:** the bold number on each team is its importance score, from 0 to 100, and the other number is its national rank. Each conference shows its average, which updates as teams move, shaded like the teams: blue is high, white is 50 and red is low. **Sort by average** puts the strongest conferences first.
 - **Shared history and compactness:** each conference also gets a 0–100 score for how often its teams have played each other, and one for how close together their campuses are. Hover over either (or tap it) for the details.
 - **Conferences:** set the number at the top, click a name to rename it, or press × to remove one. Teams from removed conferences go to **No conference**.
 - **Reset to…** restores the real conferences of any season since 1978. Schools that have since left FBS, like Idaho, come back for the seasons they were in it. They have no score and don't count in averages. Teams that were independent, or not yet in FBS, go to **No conference**. Undo brings your board back.
@@ -28,7 +28,7 @@ In the repository, go to **Settings → Pages**, choose **Deploy from a branch**
 
 ## Importance score
 
-`data/importance.csv` rates every team from 0 to 100 on how much it matters to conference realignment. The site shows each team's score, and the average and total for each conference. See [data/README.md](data/README.md) for the formula, the sources and how to rebuild it.
+`data/importance.csv` rates every team from 0 to 100 on how much it matters to conference realignment. The site shows each team's score and the average for each conference. See [data/README.md](data/README.md) for the formula, the sources and how to rebuild it.
 
 ## Credits
 

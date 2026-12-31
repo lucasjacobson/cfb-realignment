@@ -296,19 +296,16 @@ function conferenceCard(conf, teamIds) {
   remove.addEventListener("click", () => change((s) => dropConferences(s, [conf]), `${conf.name} removed`));
 
   const average = averageScore(teamIds);
-  const total = teamIds.reduce((sum, id) => sum + (scoreOf(id) ?? 0), 0);
   const stats = el(
     "div",
     { className: "stats" },
-    el("span", { textContent: teamCount(teamIds.length) }),
-    el("span", {}, "Average ", el("b", { textContent: average?.toFixed(1) ?? "–" })),
-    el("span", {}, "Total ", el("b", { textContent: total.toFixed(1) })),
+    el("span", {}, "Average score ", tint(el("b", { className: "average", textContent: average?.toFixed(1) ?? "–" }), average ?? 50)),
     pairStats(conf, teamIds)
   );
   const card = el(
     "section",
     { className: "conf" },
-    el("div", { className: "conf-head" }, name, move, remove),
+    el("div", { className: "conf-head" }, name, el("span", { className: "size", textContent: teamCount(teamIds.length) }), move, remove),
     stats,
     el("div", { className: "teams" }, ...teamIds.map((id) => tiles.get(id)))
   );
