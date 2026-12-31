@@ -7,6 +7,8 @@
   --muted: #5b6961;
   --rule: #dde4df;
   --flag: #ffc82e;
+  --high: #86b0e6;
+  --low: #f28b7d;
   --display: "Barlow Condensed", "Arial Narrow", sans-serif;
 }
 
@@ -50,7 +52,8 @@ button:disabled { opacity: .45; cursor: default; }
   color: #fff;
   background: var(--turf-dark);
 }
-.toolbar h1 { font-size: 28px; }
+.brand { display: flex; flex-direction: column; gap: 2px; }
+.toolbar h1 { font-size: 26px; }
 .toolbar button, .count input {
   height: 38px;
   border: 1px solid rgb(255 255 255 / 28%);
@@ -72,7 +75,7 @@ button:disabled { opacity: .45; cursor: default; }
 .count input::-webkit-inner-spin-button { appearance: none; }
 
 .actions { display: flex; gap: 8px; margin-left: auto; }
-.about { margin-left: -8px; color: inherit; text-underline-offset: 3px; white-space: nowrap; }
+.about { color: inherit; font-size: 14px; text-underline-offset: 3px; white-space: nowrap; }
 
 /* Layout: two panes that scroll on their own */
 
@@ -152,16 +155,18 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
 
 .teams { display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); align-content: start; gap: 4px; }
 
+/* Each tile shares its row's logo, name and score lines, so scores line up when a name wraps. */
 .team {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 4px;
+  display: grid;
+  grid-row: span 3;
+  grid-template-rows: subgrid;
+  justify-items: center;
+  row-gap: 4px;
   min-width: 0;
   padding: 6px 0;
   border: 0;
   border-radius: 6px;
-  background: transparent;
+  background: color-mix(in srgb, var(--tint) var(--strength), #fff);
   font-size: 11.5px;
   line-height: 1.15;
   text-align: center;
@@ -172,9 +177,8 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
 }
 .team img { width: 46px; height: 46px; object-fit: contain; pointer-events: none; }
 .team span { max-width: 100%; overflow-wrap: break-word; }
-.team .score { margin-top: -2px; color: var(--muted); font-variant-numeric: tabular-nums; }
-.team[aria-pressed="true"] .score { color: inherit; }
-.team:hover { background: rgb(23 35 29 / 7%); }
+.team .score { font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.team:hover { box-shadow: inset 0 0 0 2px rgb(23 35 29 / 25%); }
 .team[aria-pressed="true"] { background: var(--flag); }
 .team.lifted { opacity: .25; }
 .team.miss { opacity: .15; }
@@ -200,11 +204,9 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
 @media (max-width: 760px) {
   .toolbar { gap: 10px 16px; padding: 10px 12px; }
   .toolbar h1 { font-size: 23px; }
-  .about { margin-left: auto; }
-  .count { order: 1; margin-left: 0; }
+  .brand { flex-direction: row; align-items: center; justify-content: space-between; width: 100%; }
   .count label { margin-right: 2px; }
-  .actions { order: 2; margin-left: 0; width: 100%; }
-  .actions button { flex: 1; padding: 0 6px; }
+  .actions { display: grid; grid-template-columns: 1fr 1fr; margin-left: 0; width: 100%; }
 
   main { grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr 36%; }
   .board { grid-row: 1; padding: 10px; gap: 10px; }

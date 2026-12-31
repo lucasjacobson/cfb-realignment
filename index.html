@@ -13,7 +13,10 @@
 </head>
 <body>
   <header class="toolbar">
-    <h1>CFB Realignment</h1>
+    <div class="brand">
+      <h1>CFB Realignment</h1>
+      <a class="about" href="https://github.com/lucasjacobson/cfb-realignment/blob/main/data/README.md" target="_blank" rel="noopener">About the scores</a>
+    </div>
     <div class="count" role="group" aria-label="Number of conferences">
       <label for="count">Conferences</label>
       <button type="button" id="fewer" aria-label="Remove last conference">−</button>
@@ -22,10 +25,10 @@
     </div>
     <div class="actions">
       <button type="button" id="undo">Undo</button>
+      <button type="button" id="sort">Sort by average</button>
       <button type="button" id="clear">Clear board</button>
       <button type="button" id="reset"></button>
     </div>
-    <a class="about" href="https://github.com/lucasjacobson/cfb-realignment/blob/main/data/README.md" target="_blank" rel="noopener">About the scores</a>
   </header>
 
   <main>

@@ -23,12 +23,18 @@ const selected = new Set();
 function defaultState() {
   const placement = {};
   for (const t of TEAMS) if (t.conference) placement[t.id] = t.conference;
-  const average = (conf) => {
-    const scores = TEAMS.filter((t) => t.conference === conf.id).map((t) => scoreOf(t.id));
-    return scores.reduce((sum, s) => sum + s, 0) / (scores.length || 1);
-  };
-  const conferences = DEFAULT_CONFERENCES.map((c) => ({ ...c })).sort((a, b) => average(b) - average(a));
-  return { conferences, placement };
+  const start = { conferences: DEFAULT_CONFERENCES.map((c) => ({ ...c })), placement };
+  sortByAverage(start);
+  return start;
+}
+
+/** Order conferences from highest to lowest average score, with empty ones last. */
+function sortByAverage(s) {
+  const average = new Map(s.conferences.map((c) => {
+    const scores = TEAMS.filter((t) => s.placement[t.id] === c.id).map((t) => scoreOf(t.id));
+    return [c.id, scores.length ? scores.reduce((sum, x) => sum + x, 0) / scores.length : -1];
+  }));
+  s.conferences.sort((a, b) => average.get(b.id) - average.get(a.id));
 }
 
 function load() {
@@ -145,6 +151,10 @@ const tiles = new Map(
       el("span", { className: "score", textContent: scoreOf(t.id).toFixed(1) })
     );
     tile.dataset.team = t.id;
+    // Tint: red at 0, white at 50 (about the average power conference team), blue at 100
+    const fromMiddle = (scoreOf(t.id) - 50) / 50;
+    tile.style.setProperty("--tint", fromMiddle > 0 ? "var(--high)" : "var(--low)");
+    tile.style.setProperty("--strength", `${Math.abs(fromMiddle) * 100}%`);
     return [t.id, tile];
   })
 );
@@ -371,6 +381,10 @@ $("more").addEventListener("click", () => {
 });
 $("count").addEventListener("change", (e) => setCount(e.target.value === "" ? NaN : Number(e.target.value)));
 $("undo").addEventListener("click", undo);
+$("sort").addEventListener("click", () => {
+  change(sortByAverage, "Conferences sorted by average score");
+  board.scrollTop = 0;
+});
 $("clear").addEventListener("click", () => change((s) => (s.placement = {}), "All teams removed from conferences"));
 $("reset").textContent = `Reset to ${SEASON}`;
 $("reset").addEventListener("click", () => change((s) => Object.assign(s, defaultState()), `Reset to ${SEASON} conferences`));
