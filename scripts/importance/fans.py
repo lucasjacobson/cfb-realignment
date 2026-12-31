@@ -117,12 +117,12 @@ if __name__ == "__main__":
     share = predict(settings)[1]
     by_team = fans @ share
     write_csv(DATA / "fans.csv", ["school", "estimated_fans"],
-              [[SCHOOLS[i], int(round(by_team[i], -3))] for i in np.argsort(-by_team)])
+              [[SCHOOLS[i], f"{by_team[i]:.2f}"] for i in np.argsort(-by_team)])
     rows = []
     for m, info in enumerate(metros):
         here = metro == m
         local = fans[here] @ share[here]
-        rows += [[info["metro"], SCHOOLS[i], int(round(local[i], -2))] for i in np.argsort(-local) if local[i] >= 1000]
+        rows += [[info["metro"], SCHOOLS[i], f"{local[i]:.2f}"] for i in np.argsort(-local) if local[i] >= 1000]
     write_csv(DATA / "fans_by_metro.csv", ["metro", "school", "estimated_fans"], rows)
     if "--test" in sys.argv:
         leave_one_out()

@@ -41,8 +41,8 @@ if __name__ == "__main__":
     score = combine(measures)
     rank = ranks(score)
     rows = [
-        [rank[i], SCHOOLS[i], CONFERENCES[TEAMS[i]["conference"]], f"{score[i]:.1f}",
-         *(f"{scale(measures[k])[i]:.1f}" for k in WEIGHTS), *(int(v[i]) for v in estimated.values())]
+        [rank[i], SCHOOLS[i], CONFERENCES[TEAMS[i]["conference"]], f"{score[i]:.6f}",
+         *(f"{scale(measures[k])[i]:.6f}" for k in WEIGHTS), *(int(v[i]) for v in estimated.values())]
         for i in np.argsort(-score)
     ]
     write_csv(DATA / "importance.csv", ["rank", "school", "conference", "score", *WEIGHTS, *estimated], rows)
