@@ -191,7 +191,7 @@ function undo() {
 // ---------- Actions ----------
 
 function moveTeams(teamIds, confId) {
-  const target = state.conferences.find((c) => c.id === confId)?.name ?? "No conference";
+  const target = state.conferences.find((c) => c.id === confId)?.name ?? "Independent";
   const label = teamIds.length === 1 ? teamById.get(teamIds[0]).school : `${teamIds.length} teams`;
   selected.clear();
   change((s) => {
@@ -372,7 +372,7 @@ function renderSelection() {
 function renderDetails() {
   const team = teamById.get(viewed);
   const former = team && isFormer(viewed);
-  const conference = state.conferences.find((c) => c.id === state.placement[viewed])?.name ?? "No conference";
+  const conference = state.conferences.find((c) => c.id === state.placement[viewed])?.name ?? "Independent";
   const close = el("button", { type: "button", className: "remove", textContent: "×", title: "Close" });
   close.setAttribute("aria-label", "Close school details");
   close.addEventListener("click", () => view(null));

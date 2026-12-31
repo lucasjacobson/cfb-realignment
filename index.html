@@ -23,6 +23,7 @@
       <input id="count" type="number" min="1" max="40" inputmode="numeric">
       <button type="button" id="more" aria-label="Add a conference">+</button>
     </div>
+    <input type="search" id="search" placeholder="Find a team" aria-label="Find a team">
     <div class="actions">
       <button type="button" id="undo">Undo</button>
       <button type="button" id="sort">Sort by average</button>
@@ -36,10 +37,9 @@
       <section class="details" id="details" aria-label="School details"></section>
       <section class="pool" id="pool" data-conf="" aria-labelledby="pool-title">
         <div class="pool-head">
-          <h2 id="pool-title">No conference</h2>
+          <h2 id="pool-title">Independent</h2>
           <span class="size" id="pool-size"></span>
           <button type="button" class="move-here" data-move="">Move here</button>
-          <input type="search" id="search" placeholder="Find a team" aria-label="Find a team">
         </div>
         <div class="scroll">
           <div class="teams" id="pool-teams"></div>
