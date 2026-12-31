@@ -4,20 +4,21 @@
 
 | Part | Weight | Measured by |
 |---|---|---|
+| Polls | 15% | TipTop25 season-ending top 25s, 1901–2025. Each finish earns 1 / (rank + 2), split between tied teams |
+| Strength | 15% | Sagarin ratings since 1998 (10%) and a rating from every game score on record back to 1869 (5%) |
+| NFL draft | 5% | Picks since 1970, early picks worth more |
+| Awards | 5% | Consensus All-Americans since 1889, plus 3 points for each Heisman Trophy |
 | Football program value | 15% | The Athletic's 2026 estimates |
 | Athletic department value | 10% | CNBC's 2025 estimates |
-| Polls | 15% | TipTop25 season-ending top 25s, 1901–2025 |
 | Fans | 10% | Modeled, see below |
 | Attendance | 10% | Average home crowd since 2002, excluding 2020 |
 | TV | 5% | Networks a team's games were on since 2016, credit shared with the opponent |
-| Strength | 15% | Sagarin ratings since 1998 (10%) and a rating from every game score on record back to 1869 (5%) |
-| NFL draft | 10% | Picks since 1970, early picks worth more |
 | Academics | 5% | US News national rank blended with four global rankings |
 | Research | 5% | Total R&D spending, 2010–2025 |
 
 Each part is divided by its spread (standard deviation) among power conference schools and Notre Dame before weighting. Otherwise a part where those schools barely differ would count for less than its weight says. The columns in `importance.csv` show each part on a 0–100 scale before that step.
 
-Older seasons count less. A season's weight halves every 25 years for polls, the draft and the game-score rating, every 10 for attendance, Sagarin and research, and every 5 for TV.
+Older seasons count less. A season's weight halves every 25 years for polls, the draft, awards and the game-score rating, every 10 for attendance, Sagarin and research, and every 5 for TV.
 
 These half-lives were chosen by judgment, then checked. Against The Athletic's valuations, polls fit best at about 25 years, the draft at about 15 and game scores at about 25, but nearby values do almost as well. For predicting future results alone, 3 to 5 years works best.
 
@@ -54,6 +55,7 @@ The 25 games and 750 miles are where each score reaches 50. They were chosen by 
 | `raw/fcs_games.csv` | ESPN, since 2002, games between FCS teams | `fetch_games.py --fcs` |
 | `raw/fcs_academic_rankings.csv`, `raw/fcs_campus_locations.csv` | Wikipedia | `fetch_schools.py --fcs` |
 | `raw/draft_picks.csv` | [Pro Football Reference](https://www.pro-football-reference.com/years/2026/draft.htm), every regular and supplemental draft since 1970, from a compiled file. Supplemental picks are placed in the middle of their round | `import_draft.py` |
+| `raw/all_americans.csv`, `raw/heisman.csv` | [Sports Reference](https://www.sports-reference.com/cfb/awards/), from a compiled file completed with the [NCAA's list](https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/football_records/Awards.pdf), and [Wikipedia](https://en.wikipedia.org/wiki/List_of_Heisman_Trophy_winners) for the Heisman | `import_awards.py` |
 | `draft_exceptions.csv` | Picks where Pro Football Reference lists a college the player left before being drafted, or the wrong one, and the college used instead. Found by comparing with Wikipedia | By hand |
 | `raw/academic_rankings.csv`, `raw/campus_locations.csv` | Wikipedia | `fetch_schools.py` |
 | `raw/counties.csv` | [US Census Bureau](https://www2.census.gov/geo/docs/reference/cenpop2020/county/CenPop2020_Mean_CO.txt), 2020 | `fetch_counties.py` |

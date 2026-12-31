@@ -125,7 +125,7 @@ ALIASES = {
     "North Texas State": "North Texas", "Northeast Louisiana": "UL Monroe", "Louisiana Monroe": "UL Monroe",
     "Nevada Las Vegas": "UNLV", "Troy State": "Troy", "Sam Houston State": "Sam Houston",
     "Middle Tennessee State": "Middle Tennessee", "Southwest Texas State": "Texas State",
-    "Boston Col.": "Boston College", "Miami (FL)": "Miami", "La Monroe": "UL Monroe",
+    "Boston Col.": "Boston College", "Pitt": "Pittsburgh", "Miami (FL)": "Miami", "La Monroe": "UL Monroe",
     "Middle Tenn. State": "Middle Tennessee", "Ala Birmingham": "UAB", "Texas San Antonio": "UTSA",
     "FIU": "Florida International", "Southwest Missouri State": "Missouri State",
 }

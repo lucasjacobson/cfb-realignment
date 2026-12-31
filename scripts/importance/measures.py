@@ -1,5 +1,5 @@
 """Turn the raw data into one number per school for each part of the score."""
-from collections import defaultdict
+from collections import Counter, defaultdict
 
 import numpy as np
 
@@ -92,13 +92,20 @@ def attendance(games, half_life):
          and int(g["attendance"]) >= 1000 and g["season_type"] == "regular"], half_life))
 
 
-def poll_points(half_life):
-    """25 points for a #1 finish down to 1 for #25."""
-    points = np.zeros(N)
-    for r in read_csv(RAW / "polls.csv"):
-        i = find_school(r["team"])
+def finish_points(place):
+    """A title counts a third more than 2nd place and nine times as much as 25th."""
+    return 1 / (place + 2)
+
+
+def poll_points(half_life, find=find_school, size=N, value=finish_points):
+    """Points for every top 25 finish. Tied teams split the points for the places they cover."""
+    rows = read_csv(RAW / "polls.csv")
+    tied = Counter((r["season"], r["rank"]) for r in rows)
+    points = np.zeros(size)
+    for r in rows:
+        i, n = find(r["team"]), tied[r["season"], r["rank"]]
         if i is not None:
-            points[i] += (26 - min(int(r["rank"]), 25)) * fade(r["season"], half_life)
+            points[i] += sum(value(int(r["rank"]) + k) for k in range(n)) / n * fade(r["season"], half_life)
     return np.sqrt(points)
 
 
@@ -108,6 +115,17 @@ def draft_points(half_life):
         i = find_school(r["college"])
         if i is not None:
             points[i] += np.exp(-(int(r["pick"]) - 1) / 75) * fade(r["year"], half_life)
+    return np.sqrt(points)
+
+
+def award_points(half_life, find=find_school, size=N):
+    """A point for each consensus All-American and 3 more for a Heisman Trophy."""
+    points = np.zeros(size)
+    for file, worth in (("all_americans.csv", 1), ("heisman.csv", 3)):
+        for r in read_csv(RAW / file):
+            i = find(r["school"])
+            if i is not None:
+                points[i] += worth * fade(r["year"], half_life)
     return np.sqrt(points)
 
 
@@ -189,7 +207,8 @@ def all_measures(history=25, performance=10):
     past_games = [g for g in read_csv(RAW / "game_history.csv") if g["home_id"] in BY_ID or g["away_id"] in BY_ID]
     m = {
         "tv": tv_draw(games)[:N], "attendance": attendance(games, performance), "polls": poll_points(history),
-        "draft": draft_points(history), "sagarin": sagarin(performance),
+        "draft": draft_points(history), "awards": award_points(history),
+        "sagarin": sagarin(performance),
         "score_rating": score_rating(past_games, history)[:N], "academics": academics(), "research": research(),
     }
     predictors = np.c_[tuple(scale(m[k]) / 100 for k in ("tv", "attendance", "polls", "score_rating"))]

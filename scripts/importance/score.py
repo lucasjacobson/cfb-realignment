@@ -11,9 +11,11 @@ from common import DATA, ROOT, SCHOOLS, TEAMS, read_csv, write_csv
 from details import write_details
 from measures import all_measures, scale
 
-WEIGHTS = {
-    "football_value": 15, "department_value": 10, "polls": 15, "fans": 10, "attendance": 10, "tv": 5,
-    "sagarin": 10, "score_rating": 5, "draft": 10, "academics": 5, "research": 5,
+WEIGHTS = {  # in the order the site shows them: by group, heaviest first
+    "polls": 15, "sagarin": 10, "score_rating": 5, "draft": 5, "awards": 5,  # football
+    "football_value": 15, "department_value": 10,  # money
+    "fans": 10, "attendance": 10, "tv": 5,  # fans
+    "academics": 5, "research": 5,  # academics
 }
 CONFERENCES = {
     "8": "SEC", "5": "Big Ten", "4": "Big 12", "1": "ACC", "9": "Pac-12", "151": "American",

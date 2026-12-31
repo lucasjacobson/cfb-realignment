@@ -138,275 +138,275 @@ const OTHER_TEAMS = [
 ];
 // Scored on the FBS scale. Below 0 means below the lowest FBS school.
 const OTHER_SCORES = {
-  "2000": -1.8241, // Abilene Christian
-  "2010": -6.7743, // Alabama A&M
-  "2011": -6.4368, // Alabama State
-  "2016": -4.4974, // Alcorn State
-  "2029": -12.2180, // Arkansas-Pine Bluff
-  "2046": -7.2641, // Austin Peay
-  "2065": -8.5496, // Bethune-Cookman
-  "225": 5.0016, // Brown
-  "2803": -10.8967, // Bryant
-  "2083": -6.9985, // Bucknell
-  "2086": -13.8091, // Butler
-  "13": -0.7671, // Cal Poly
-  "2097": -13.3482, // Campbell
-  "2110": 0.1037, // Central Arkansas
-  "2115": -11.5699, // Central Connecticut
-  "2127": -10.1762, // Charleston Southern
-  "236": 1.6668, // Chattanooga
-  "2130": -13.6198, // Chicago State
-  "2142": 0.1460, // Colgate
-  "171": 6.3005, // Columbia
-  "172": 6.9190, // Cornell
-  "159": 8.9166, // Dartmouth
-  "2166": -11.3980, // Davidson
-  "2168": -2.2224, // Dayton
-  "2169": -8.3671, // Delaware State
-  "2181": -8.9725, // Drake
-  "2184": -4.4780, // Duquesne
-  "2193": -2.0609, // East Tennessee State
-  "2837": -7.9268, // East Texas A&M
-  "2197": -6.1328, // Eastern Illinois
-  "2198": -1.2296, // Eastern Kentucky
-  "331": 1.6621, // Eastern Washington
-  "2210": -2.1475, // Elon
-  "50": -1.9822, // Florida A&M
-  "2230": 1.2610, // Fordham
-  "231": 1.3155, // Furman
-  "2241": -9.0661, // Gardner-Webb
-  "46": -2.3062, // Georgetown
-  "2755": -7.2987, // Grambling
-  "2261": -6.4756, // Hampton
-  "108": 17.9424, // Harvard
-  "107": -1.3998, // Holy Cross
-  "2277": -14.1353, // Houston Christian
-  "47": -5.7822, // Howard
-  "70": 5.5424, // Idaho
-  "304": -4.4794, // Idaho State
-  "2287": 5.0983, // Illinois State
-  "2916": -5.2659, // Incarnate Word
-  "282": -6.1798, // Indiana State
-  "2296": -0.4107, // Jackson State
-  "322": -2.9050, // Lafayette
-  "2320": -6.4415, // Lamar
-  "2329": 2.0946, // Lehigh
-  "2815": -9.8626, // Lindenwood
-  "2341": -10.3786, // Long Island University
-  "311": 0.9462, // Maine
-  "2368": -15.1262, // Marist
-  "2377": -3.2888, // McNeese
-  "2382": 1.7583, // Mercer
-  "2385": -15.2382, // Mercyhurst
-  "2771": -10.7789, // Merrimack
-  "2400": -19.0401, // Mississippi Valley State
-  "2405": -3.9494, // Monmouth
-  "149": 10.4655, // Montana
-  "147": 9.6189, // Montana State
-  "2413": -14.2442, // Morehead State
-  "2415": -7.4167, // Morgan State
-  "93": -7.2801, // Murray State
-  "160": 5.6299, // New Hampshire
-  "2441": -9.0512, // New Haven
-  "2447": -5.5630, // Nicholls
-  "2450": -9.2848, // Norfolk State
-  "2453": -8.1822, // North Alabama
-  "2448": -1.7603, // North Carolina A&T
-  "2428": -4.7803, // North Carolina Central
-  "155": 4.1761, // North Dakota
-  "2464": 2.6844, // Northern Arizona
-  "2458": -7.0562, // Northern Colorado
-  "2460": 4.6975, // Northern Iowa
-  "2466": -8.8117, // Northwestern State
-  "219": 13.8514, // Pennsylvania
-  "2502": 0.5130, // Portland State
-  "2504": -6.0738, // Prairie View A&M
-  "2506": -14.9510, // Presbyterian
-  "163": 14.2487, // Princeton
-  "227": -0.2611, // Rhode Island
-  "257": 3.3027, // Richmond
-  "2523": -13.1420, // Robert Morris
-  "2545": -1.7984, // SE Louisiana
-  "2529": -8.2782, // Sacred Heart
-  "2535": -2.3026, // Samford
-  "301": -4.4502, // San Diego
-  "2569": -1.3069, // South Carolina State
-  "233": 3.4086, // South Dakota
-  "2571": 11.9106, // South Dakota State
-  "2546": -6.9684, // Southeast Missouri State
-  "2582": -4.7951, // Southern
-  "79": 6.0641, // Southern Illinois
-  "253": -4.3632, // Southern Utah
-  "2900": -6.5926, // St. Thomas (MN)
-  "2617": -0.9359, // Stephen F. Austin
-  "56": -19.9146, // Stetson
-  "284": -15.0209, // Stonehill
-  "2619": 1.6232, // Stony Brook
-  "2627": 2.5630, // Tarleton State
-  "2634": 0.9789, // Tennessee State
-  "2635": -3.7971, // Tennessee Tech
-  "2640": -10.3566, // Texas Southern
-  "2643": -2.0583, // The Citadel
-  "119": -0.9400, // Towson
-  "399": 0.6179, // UAlbany
-  "302": 9.7103, // UC Davis
-  "2630": -5.7798, // UT Martin
-  "292": 2.2543, // UT Rio Grande Valley
-  "3101": -12.3613, // Utah Tech
-  "2678": -9.8604, // VMI
-  "2674": -19.2800, // Valparaiso
-  "222": 9.0794, // Villanova
-  "2681": -14.3262, // Wagner
-  "2692": -0.2347, // Weber State
-  "110242": -2.8090, // West Florida
-  "2698": -7.9310, // West Georgia
-  "2717": -4.0518, // Western Carolina
-  "2710": -3.4414, // Western Illinois
-  "2729": 6.0910, // William & Mary
-  "2747": -2.5924, // Wofford
-  "43": 16.1989, // Yale
-  "2754": 2.3580, // Youngstown State
-  "1000012": 0.3624, // Cal State Fullerton
-  "1000006": 3.7341, // Long Beach State
-  "1000044": 0.6872, // Pacific
-  "1000058": 0.6817, // Texas-Arlington
-  "2704": -6.6412, // West Texas
-  "1000063": 1.8672, // Wichita State
+  "2000": -2.0391, // Abilene Christian
+  "2010": -6.8152, // Alabama A&M
+  "2011": -6.7849, // Alabama State
+  "2016": -5.0701, // Alcorn State
+  "2029": -12.4623, // Arkansas-Pine Bluff
+  "2046": -6.9312, // Austin Peay
+  "2065": -8.9837, // Bethune-Cookman
+  "225": 5.2256, // Brown
+  "2803": -10.3568, // Bryant
+  "2083": -6.6919, // Bucknell
+  "2086": -13.2920, // Butler
+  "13": -0.8948, // Cal Poly
+  "2097": -12.8277, // Campbell
+  "2110": 0.1120, // Central Arkansas
+  "2115": -11.2176, // Central Connecticut
+  "2127": -9.6392, // Charleston Southern
+  "236": 1.4233, // Chattanooga
+  "2130": -13.1018, // Chicago State
+  "2142": 0.6872, // Colgate
+  "171": 6.7857, // Columbia
+  "172": 7.8285, // Cornell
+  "159": 9.4987, // Dartmouth
+  "2166": -10.9740, // Davidson
+  "2168": -2.0257, // Dayton
+  "2169": -8.3808, // Delaware State
+  "2181": -8.9025, // Drake
+  "2184": -3.9197, // Duquesne
+  "2193": -1.8711, // East Tennessee State
+  "2837": -7.8623, // East Texas A&M
+  "2197": -6.2580, // Eastern Illinois
+  "2198": -1.7031, // Eastern Kentucky
+  "331": 1.4479, // Eastern Washington
+  "2210": -2.0171, // Elon
+  "50": -2.1244, // Florida A&M
+  "2230": 1.6381, // Fordham
+  "231": 1.2776, // Furman
+  "2241": -8.8140, // Gardner-Webb
+  "46": -1.7775, // Georgetown
+  "2755": -8.2551, // Grambling
+  "2261": -6.7611, // Hampton
+  "108": 19.5785, // Harvard
+  "107": -0.8507, // Holy Cross
+  "2277": -13.9747, // Houston Christian
+  "47": -5.7210, // Howard
+  "70": 5.7359, // Idaho
+  "304": -4.3559, // Idaho State
+  "2287": 5.0413, // Illinois State
+  "2916": -4.6866, // Incarnate Word
+  "282": -6.1031, // Indiana State
+  "2296": -1.3862, // Jackson State
+  "322": -2.4704, // Lafayette
+  "2320": -6.2926, // Lamar
+  "2329": 2.0854, // Lehigh
+  "2815": -9.5706, // Lindenwood
+  "2341": -9.8591, // Long Island University
+  "311": 1.0895, // Maine
+  "2368": -14.7492, // Marist
+  "2377": -3.6873, // McNeese
+  "2382": 2.3691, // Mercer
+  "2385": -14.7224, // Mercyhurst
+  "2771": -10.2492, // Merrimack
+  "2400": -19.2219, // Mississippi Valley State
+  "2405": -3.6061, // Monmouth
+  "149": 10.3211, // Montana
+  "147": 9.4860, // Montana State
+  "2413": -14.0866, // Morehead State
+  "2415": -7.4620, // Morgan State
+  "93": -7.1928, // Murray State
+  "160": 5.7404, // New Hampshire
+  "2441": -8.6907, // New Haven
+  "2447": -5.7937, // Nicholls
+  "2450": -9.3102, // Norfolk State
+  "2453": -8.3268, // North Alabama
+  "2448": -2.0246, // North Carolina A&T
+  "2428": -4.9760, // North Carolina Central
+  "155": 4.2316, // North Dakota
+  "2464": 2.5770, // Northern Arizona
+  "2458": -7.0085, // Northern Colorado
+  "2460": 4.2040, // Northern Iowa
+  "2466": -9.3466, // Northwestern State
+  "219": 14.4786, // Pennsylvania
+  "2502": 0.5563, // Portland State
+  "2504": -5.9342, // Prairie View A&M
+  "2506": -14.6176, // Presbyterian
+  "163": 15.5438, // Princeton
+  "227": 0.0073, // Rhode Island
+  "257": 3.4823, // Richmond
+  "2523": -12.7517, // Robert Morris
+  "2545": -1.8896, // SE Louisiana
+  "2529": -7.8516, // Sacred Heart
+  "2535": -2.4196, // Samford
+  "301": -4.1483, // San Diego
+  "2569": -1.9545, // South Carolina State
+  "233": 3.7270, // South Dakota
+  "2571": 11.6494, // South Dakota State
+  "2546": -6.8068, // Southeast Missouri State
+  "2582": -5.3219, // Southern
+  "79": 5.7769, // Southern Illinois
+  "253": -4.2070, // Southern Utah
+  "2900": -6.1465, // St. Thomas (MN)
+  "2617": -1.2541, // Stephen F. Austin
+  "56": -19.4479, // Stetson
+  "284": -14.5195, // Stonehill
+  "2619": 2.2287, // Stony Brook
+  "2627": 2.8962, // Tarleton State
+  "2634": -0.0289, // Tennessee State
+  "2635": -3.6817, // Tennessee Tech
+  "2640": -10.7553, // Texas Southern
+  "2643": -2.0067, // The Citadel
+  "119": -0.8319, // Towson
+  "399": 1.0523, // UAlbany
+  "302": 9.7105, // UC Davis
+  "2630": -5.7121, // UT Martin
+  "292": 2.8830, // UT Rio Grande Valley
+  "3101": -11.8218, // Utah Tech
+  "2678": -9.6018, // VMI
+  "2674": -18.8332, // Valparaiso
+  "222": 8.7464, // Villanova
+  "2681": -14.0537, // Wagner
+  "2692": -0.4144, // Weber State
+  "110242": -2.2296, // West Florida
+  "2698": -7.6328, // West Georgia
+  "2717": -3.7847, // Western Carolina
+  "2710": -3.6667, // Western Illinois
+  "2729": 5.7849, // William & Mary
+  "2747": -2.0010, // Wofford
+  "43": 17.6985, // Yale
+  "2754": 2.3288, // Youngstown State
+  "1000012": 0.2984, // Cal State Fullerton
+  "1000006": 3.4786, // Long Beach State
+  "1000044": 0.4129, // Pacific
+  "1000058": 0.5649, // Texas-Arlington
+  "2704": -6.9540, // West Texas
+  "1000063": 2.0026, // Wichita State
 };
 // The same parts as in details.js, without ranks
 Object.assign(DETAILS, {
-  "2000": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["85K", 1.1, null], ["7,942", -0.2, null], ["0%", 1.4, null], ["46.0", -6.4, null], ["-0.70", 6.9, null], ["19", 11.4, null], ["#329", 4.8, null, "US News national #329."], ["$6M", 14.5, null]], // Abilene Christian
-  "2010": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["132K", 5.4, null], ["10,237", 2.1, null], ["1%", 5.7, null], ["33.4", -34.5, null], ["-1.26", -25.2, null], ["17", 7.5, null], ["#382", 1.7, null, "On none of the five, so estimated from research spending."], ["$19M", 31.2, null]], // Alabama A&M
-  "2011": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["132K", 5.4, null], ["16,338", 8.1, null], ["0%", 2.7, null], ["35.4", -30.0, null], ["-1.15", -18.6, null], ["18", 12.8, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$4M", 7.2, null]], // Alabama State
-  "2016": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["85K", 1.1, null], ["11,707", 3.5, null], ["1%", 3.4, null], ["36.9", -26.6, null], ["-1.09", -15.4, null], ["44", 17.2, null], ["#356", 3.2, null, "On none of the five, so estimated from research spending."], ["$14M", 26.6, null]], // Alcorn State
-  "2029": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["75K", 0.0, null], ["7,833", -0.3, null], ["0%", 2.3, null], ["25.7", -51.6, null], ["-1.56", -42.5, null], ["16", 10.7, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$8M", 18.5, null]], // Arkansas-Pine Bluff
-  "2046": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["110K", 3.5, null], ["6,207", -1.9, null], ["2%", 2.1, null], ["39.1", -21.8, null], ["-0.97", -8.4, null], ["2", 1.2, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$3M", 4.1, null]], // Austin Peay
-  "2065": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["131K", 5.3, null], ["8,540", 0.4, null], ["0%", 0.6, null], ["37.6", -25.0, null], ["-1.09", -15.2, null], ["28", 14.0, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Bethune-Cookman
-  "225": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["14", 12.7, null], ["175K", 8.7, null], ["4,802", -3.2, null], ["0%", 4.3, null], ["39.9", -19.8, null], ["-0.89", -3.8, null], ["8", 4.8, null], ["#21", 61.7, null, "US News national #13, QS #69, Times Higher Education #58, ARWU #125, US News Global #150."], ["$322M", 74.7, null]], // Brown
-  "2803": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["144K", 6.4, null], ["3,096", -4.9, null], ["0%", 3.7, null], ["37.6", -25.0, null], ["-1.13", -17.7, null], ["0", -2.7, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$0M", -26.1, null]], // Bryant
-  "2083": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["122K", 4.6, null], ["2,611", -5.4, null], ["0%", 3.1, null], ["34.1", -32.8, null], ["-1.19", -21.3, null], ["1", 1.7, null], ["#62", 39.4, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$5M", 11.5, null]], // Bucknell
-  "2086": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["97K", 2.3, null], ["3,113", -4.9, null], ["0%", 3.7, null], ["24.8", -53.7, null], ["-1.35", -30.1, null], ["0", -2.7, null], ["#127", 24.5, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$1M", -9.5, null]], // Butler
-  "13": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["70K", -0.5, null], ["7,783", -0.3, null], ["1%", 3.6, null], ["44.9", -8.6, null], ["-0.80", 1.3, null], ["23", 10.0, null], ["#227", 12.5, null, "US News Global #1098."], ["$27M", 36.5, null]], // Cal Poly
-  "2097": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["96K", 2.2, null], ["4,612", -3.4, null], ["1%", 3.1, null], ["32.8", -35.8, null], ["-1.25", -24.6, null], ["0", -2.7, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Campbell
-  "2110": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["121K", 4.5, null], ["7,580", -0.5, null], ["1%", 3.1, null], ["52.4", 8.0, null], ["-0.54", 16.0, null], ["13", 7.7, null], ["#377", 2.0, null, "US News national #377."], ["$3M", 5.0, null]], // Central Arkansas
-  "2115": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["159K", 7.5, null], ["3,116", -4.9, null], ["0%", 3.5, null], ["34.7", -31.6, null], ["-1.17", -20.1, null], ["2", 0.3, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Central Connecticut
-  "2127": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["112K", 3.7, null], ["3,185", -4.8, null], ["1%", 1.8, null], ["39.9", -19.8, null], ["-1.04", -12.7, null], ["0", -2.7, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Charleston Southern
-  "236": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["172K", 8.4, null], ["7,841", -0.3, null], ["1%", 1.9, null], ["50.8", 4.4, null], ["-0.61", 12.5, null], ["24", 12.1, null], ["#315", 5.7, null, "US News national #315."], ["$10M", 21.8, null]], // Chattanooga
-  "2130": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["120K", 4.4, null], ["1,719", -6.2, null], ["0%", 2.4, null], ["~28.7", -44.8, null], ["-1.44", -35.1, null], ["0", -2.7, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$2M", 0.2, null]], // Chicago State
-  "2142": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["17", 14.5, null], ["131K", 5.3, null], ["3,717", -4.3, null], ["1%", 3.5, null], ["42.5", -14.0, null], ["-0.75", 4.3, null], ["9", 1.8, null], ["#41", 47.7, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$4M", 7.1, null]], // Colgate
-  "171": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["13", 12.2, null], ["319K", 17.5, null], ["5,306", -2.7, null], ["0%", 4.4, null], ["37.1", -26.1, null], ["-1.09", -15.1, null], ["3", 3.5, null], ["#11", 76.1, null, "US News national #12, QS #43, Times Higher Education #18, ARWU #8, US News Global #10."], ["$1.10B", 93.5, null]], // Columbia
-  "172": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["24", 17.9, null], ["130K", 5.2, null], ["6,218", -1.8, null], ["0%", 4.3, null], ["37.1", -26.1, null], ["-0.90", -4.5, null], ["8", 5.9, null], ["#11", 75.3, null, "US News national #14, QS #16, Times Higher Education #18, ARWU #12, US News Global #13."], ["$1.19B", 94.7, null]], // Cornell
-  "159": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["31", 21.6, null], ["126K", 4.9, null], ["4,968", -3.1, null], ["0%", 4.4, null], ["47.4", -3.2, null], ["-0.58", 14.0, null], ["6", 2.9, null], ["#31", 53.5, null, "US News national #13, QS #247, Times Higher Education #168, ARWU about #351, US News Global #326."], ["$314M", 74.3, null]], // Dartmouth
-  "2166": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["105K", 3.0, null], ["3,235", -4.8, null], ["0%", 3.8, null], ["22.7", -58.2, null], ["-1.40", -33.0, null], ["2", -0.9, null], ["#22", 61.0, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$3M", 1.6, null]], // Davidson
-  "2168": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["120K", 4.4, null], ["3,410", -4.6, null], ["0%", 4.0, null], ["35.7", -29.3, null], ["-0.93", -6.4, null], ["11", 4.1, null], ["#136", 23.1, null, "US News national #136."], ["$169M", 64.8, null]], // Dayton
-  "2169": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["117K", 4.1, null], ["3,165", -4.8, null], ["0%", 3.1, null], ["27.5", -47.5, null], ["-1.50", -39.1, null], ["10", 7.2, null], ["#76", 35.1, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$25M", 35.6, null]], // Delaware State
-  "2181": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["89K", 1.5, null], ["2,820", -5.2, null], ["0%", 3.1, null], ["34.8", -31.4, null], ["-1.06", -13.6, null], ["16", 5.7, null], ["#179", 17.4, null, "US News national #179."], ["$1M", -9.7, null]], // Drake
-  "2184": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["5", 9.9, null], ["132K", 5.4, null], ["1,857", -6.1, null], ["0%", 2.4, null], ["39.7", -20.4, null], ["-1.01", -10.6, null], ["0", -2.7, null], ["#369", 2.4, null, "On none of the five, so estimated from research spending."], ["$16M", 28.7, null]], // Duquesne
-  "2193": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["123K", 4.7, null], ["8,414", 0.3, null], ["1%", 3.4, null], ["42.5", -14.1, null], ["-0.84", -1.0, null], ["7", 4.3, null], ["#247", 10.8, null, "On none of the five, so estimated from research spending."], ["$22M", 33.7, null]], // East Tennessee State
-  "2837": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["98K", 2.4, null], ["3,668", -4.3, null], ["2%", 4.3, null], ["36.2", -28.2, null], ["-1.13", -17.3, null], ["15", 5.9, null], ["#337", 4.3, null, "US News national #337."], ["$4M", 9.2, null]], // East Texas A&M
-  "2197": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["99K", 2.5, null], ["5,499", -2.5, null], ["0%", 3.3, null], ["43.2", -12.6, null], ["-0.90", -4.6, null], ["12", 9.3, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$1M", -14.3, null]], // Eastern Illinois
-  "2198": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["132K", 5.4, null], ["8,437", 0.3, null], ["1%", 3.5, null], ["48.6", -0.5, null], ["-0.70", 7.0, null], ["27", 15.8, null], ["#329", 4.8, null, "US News national #329."], ["$2M", -5.5, null]], // Eastern Kentucky
-  "331": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["93K", 1.9, null], ["6,915", -1.2, null], ["0%", 1.9, null], ["57.0", 18.2, null], ["-0.45", 21.6, null], ["16", 11.8, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$3M", 0.7, null]], // Eastern Washington
-  "2210": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["129K", 5.2, null], ["7,234", -0.9, null], ["0%", 3.2, null], ["46.0", -6.2, null], ["-0.83", -0.6, null], ["11", 5.3, null], ["#100", 29.5, null, "US News national #100."], ["$2M", -0.6, null]], // Elon
-  "50": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["113K", 3.7, null], ["17,451", 9.1, null], ["2%", 5.1, null], ["38.4", -23.2, null], ["-1.18", -20.4, null], ["33", 9.9, null], ["#184", 16.8, null, "US News national #152, Times Higher Education about #1101, US News Global #1581."], ["$54M", 47.3, null]], // Florida A&M
-  "2230": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["11", 14.2, null], ["332K", 18.1, null], ["4,094", -3.9, null], ["0%", 3.1, null], ["40.9", -17.6, null], ["-0.86", -2.0, null], ["3", 3.7, null], ["#134", 23.3, null, "US News national #91, QS about #1101, Times Higher Education about #701, ARWU about #851, US News Global #1164."], ["$22M", 33.8, null]], // Fordham
-  "231": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["169K", 8.3, null], ["8,713", 0.6, null], ["0%", 2.3, null], ["52.0", 7.0, null], ["-0.59", 13.1, null], ["13", 8.5, null], ["#133", 23.5, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$2M", 0.2, null]], // Furman
-  "2241": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["124K", 4.7, null], ["3,990", -4.0, null], ["0%", 3.4, null], ["39.5", -20.8, null], ["-1.00", -10.1, null], ["5", 2.4, null], ["#356", 3.2, null, "US News national #356."], ["–", -26.1, null]], // Gardner-Webb
-  "46": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["10", 10.1, null], ["153K", 7.0, null], ["2,211", -5.8, null], ["0%", 4.0, null], ["30.7", -40.3, null], ["-1.23", -23.4, null], ["0", -2.7, null], ["#45", 46.0, null, "US News national #23, QS #285, Times Higher Education about #226, ARWU about #551, US News Global #302."], ["$262M", 71.5, null]], // Georgetown
-  "2755": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["90K", 1.6, null], ["12,150", 4.0, null], ["3%", 6.0, null], ["37.0", -26.3, null], ["-1.05", -13.2, null], ["80", 23.5, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Grambling
-  "2261": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["113K", 3.8, null], ["6,879", -1.2, null], ["0%", 3.9, null], ["35.2", -30.3, null], ["-1.18", -20.4, null], ["17", 11.9, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$12M", 24.9, null]], // Hampton
-  "108": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["24", 19.2, null], ["299K", 16.4, null], ["12,021", 3.8, null], ["0%", 6.0, null], ["52.6", 8.4, null], ["-0.42", 23.0, null], ["12", 6.1, null], ["#3", 105.8, null, "US News national #3, QS #5, Times Higher Education #5, ARWU #1, US News Global #1."], ["$1.20B", 94.8, null]], // Harvard
-  "107": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["7", 8.4, null], ["208K", 10.9, null], ["8,852", 0.7, null], ["1%", 3.6, null], ["45.3", -7.8, null], ["-0.72", 5.7, null], ["15", 2.5, null], ["#62", 39.4, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["–", -26.1, null]], // Holy Cross
-  "2277": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["122K", 4.6, null], ["2,100", -5.9, null], ["0%", 3.2, null], ["29.5", -43.1, null], ["-1.37", -31.1, null], ["1", 3.5, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Houston Christian
-  "47": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["143K", 6.2, null], ["5,132", -2.9, null], ["1%", 6.2, null], ["31.1", -39.5, null], ["-1.41", -33.5, null], ["11", 6.2, null], ["#110", 27.6, null, "US News national #86, QS about #586, Times Higher Education about #226, ARWU about #951, US News Global #1005."], ["$61M", 49.3, null]], // Howard
-  "70": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["71K", -0.5, null], ["10,542", 2.4, null], ["2%", 5.6, null], ["53.0", 9.3, null], ["-0.60", 12.6, null], ["37", 15.1, null], ["#183", 17.0, null, "US News national #179, QS about #1101, ARWU about #551, US News Global #1218."], ["$116M", 59.0, null]], // Idaho
-  "304": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["60K", -1.7, null], ["6,849", -1.2, null], ["0%", 2.9, null], ["42.2", -14.7, null], ["-1.02", -11.2, null], ["20", 5.3, null], ["#391", 1.2, null, "US News national #413, US News Global #1733."], ["$18M", 30.4, null]], // Idaho State
-  "2287": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["134K", 5.6, null], ["9,020", 0.9, null], ["1%", 2.0, null], ["57.2", 18.7, null], ["-0.51", 18.0, null], ["15", 9.4, null], ["#219", 13.2, null, "US News national #219."], ["$25M", 35.4, null]], // Illinois State
-  "2916": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["112K", 3.7, null], ["3,065", -4.9, null], ["1%", 5.3, null], ["45.4", -7.7, null], ["-0.73", 5.5, null], ["0", -2.7, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$2M", -3.2, null]], // Incarnate Word
-  "282": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["102K", 2.8, null], ["4,408", -3.6, null], ["0%", 2.7, null], ["44.2", -10.2, null], ["-1.02", -11.4, null], ["13", 5.9, null], ["#363", 2.7, null, "US News national #363."], ["$1M", -8.5, null]], // Indiana State
-  "2296": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["141K", 6.1, null], ["26,742", 18.2, null], ["3%", 7.6, null], ["37.5", -25.3, null], ["-1.02", -11.5, null], ["70", 24.3, null], ["#363", 2.7, null, "US News national #363."], ["$24M", 35.2, null]], // Jackson State
-  "322": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["15", 12.7, null], ["214K", 11.4, null], ["5,800", -2.3, null], ["0%", 3.4, null], ["38.5", -23.1, null], ["-0.97", -8.5, null], ["2", -0.4, null], ["#57", 41.0, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$2M", -3.5, null]], // Lafayette
-  "2320": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["87K", 1.3, null], ["7,308", -0.8, null], ["0%", 3.3, null], ["38.1", -23.9, null], ["-0.97", -8.6, null], ["12", 4.6, null], ["#337", 4.3, null, "US News national #337."], ["$5M", 12.1, null]], // Lamar
-  "2329": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["3", 4.8, null], ["224K", 12.0, null], ["6,574", -1.5, null], ["0%", 3.7, null], ["43.4", -12.0, null], ["-0.80", 1.4, null], ["8", 5.9, null], ["#85", 32.7, null, "US News national #44, QS #668, Times Higher Education about #701, ARWU about #751, US News Global #850."], ["$45M", 44.5, null]], // Lehigh
-  "2815": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["109K", 3.4, null], ["3,794", -4.2, null], ["0%", 3.9, null], ["39.0", -21.9, null], ["-1.05", -12.9, null], ["1", 1.7, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Lindenwood
-  "2341": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["216K", 11.5, null], ["1,511", -6.5, null], ["0%", 2.3, null], ["30.8", -40.2, null], ["-1.44", -35.6, null], ["0", -2.7, null], ["#343", 3.9, null, "On none of the five, so estimated from research spending."], ["$11M", 22.3, null]], // Long Island University
-  "311": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["57K", -2.1, null], ["5,498", -2.5, null], ["0%", 2.6, null], ["47.7", -2.4, null], ["-0.81", 0.7, null], ["13", 5.5, null], ["#231", 12.1, null, "US News national #257, ARWU about #551."], ["$140M", 62.0, null]], // Maine
-  "2368": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["137K", 5.8, null], ["2,216", -5.8, null], ["0%", 3.9, null], ["25.0", -53.1, null], ["-1.44", -35.6, null], ["1", -0.6, null], ["#172", 18.2, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["–", -26.1, null]], // Marist
-  "2377": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["92K", 1.8, null], ["10,486", 2.3, null], ["0%", 2.2, null], ["48.3", -1.1, null], ["-0.65", 10.2, null], ["21", 14.5, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // McNeese
-  "2382": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["152K", 7.0, null], ["8,655", 0.5, null], ["2%", 4.9, null], ["48.6", -0.5, null], ["-0.58", 14.1, null], ["0", -2.7, null], ["#165", 19.1, null, "US News national #165."], ["$41M", 43.1, null]], // Mercer
-  "2385": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["80K", 0.5, null], ["1,433", -6.5, null], ["0%", 3.1, null], ["34.9", -31.1, null], ["-1.76", -53.7, null], ["0", -2.7, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Mercyhurst
-  "2771": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["147K", 6.6, null], ["4,873", -3.2, null], ["0%", 3.5, null], ["32.7", -35.9, null], ["-1.15", -19.0, null], ["0", -2.7, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$2M", -3.2, null]], // Merrimack
-  "2400": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["69K", -0.7, null], ["5,105", -2.9, null], ["0%", 3.5, null], ["20.2", -63.8, null], ["-1.89", -61.3, null], ["15", 8.8, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Mississippi Valley State
-  "2405": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["212K", 11.2, null], ["2,948", -5.0, null], ["0%", 3.9, null], ["43.9", -10.9, null], ["-0.76", 3.6, null], ["3", 1.3, null], ["#274", 8.6, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$2M", -0.8, null]], // Monmouth
-  "149": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["93K", 1.9, null], ["24,060", 15.6, null], ["0%", 5.8, null], ["62.8", 31.1, null], ["-0.34", 27.9, null], ["32", 11.6, null], ["#255", 10.1, null, "US News national #377, QS about #901, ARWU about #651, US News Global #913."], ["$103M", 57.3, null]], // Montana
-  "147": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["88K", 1.4, null], ["18,689", 10.4, null], ["3%", 8.0, null], ["60.0", 25.1, null], ["-0.36", 26.7, null], ["23", 11.2, null], ["#250", 10.5, null, "US News national #296, Times Higher Education about #901, ARWU about #951, US News Global #872."], ["$177M", 65.5, null]], // Montana State
-  "2413": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["77K", 0.3, null], ["5,681", -2.4, null], ["0%", 3.8, null], ["24.9", -53.3, null], ["-1.47", -37.0, null], ["5", 3.6, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$3M", 0.9, null]], // Morehead State
-  "2415": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["157K", 7.3, null], ["5,518", -2.5, null], ["0%", 3.3, null], ["30.3", -41.3, null], ["-1.37", -31.2, null], ["17", 7.7, null], ["#223", 12.9, null, "On none of the five, so estimated from research spending."], ["$29M", 37.6, null]], // Morgan State
-  "93": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["93K", 1.9, null], ["6,748", -1.3, null], ["0%", 2.0, null], ["39.8", -20.1, null], ["-1.12", -16.9, null], ["10", 5.6, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$3M", 3.6, null]], // Murray State
-  "160": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["147K", 6.6, null], ["8,169", 0.1, null], ["0%", 3.1, null], ["52.3", 7.7, null], ["-0.60", 12.8, null], ["13", 6.6, null], ["#133", 23.5, null, "US News national #109, QS about #901, ARWU about #651, US News Global #722."], ["$176M", 65.4, null]], // New Hampshire
-  "2441": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["169K", 8.2, null], ["5,693", -2.4, null], ["0%", 3.5, null], ["34.8", -31.3, null], ["-1.24", -23.7, null], ["2", 0.5, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$4M", 7.5, null]], // New Haven
-  "2447": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["82K", 0.8, null], ["6,275", -1.8, null], ["0%", 1.8, null], ["43.9", -11.0, null], ["-0.96", -7.7, null], ["16", 11.2, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$2M", -6.9, null]], // Nicholls
-  "2450": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["109K", 3.4, null], ["10,889", 2.7, null], ["1%", 4.8, null], ["31.5", -38.7, null], ["-1.35", -30.3, null], ["16", 7.1, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$7M", 15.1, null]], // Norfolk State
-  "2453": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["120K", 4.4, null], ["8,537", 0.4, null], ["1%", 3.9, null], ["39.8", -20.2, null], ["-1.05", -13.2, null], ["16", 9.2, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // North Alabama
-  "2448": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["139K", 5.9, null], ["13,744", 5.5, null], ["1%", 3.3, null], ["39.5", -20.9, null], ["-1.11", -16.6, null], ["24", 12.1, null], ["#244", 11.0, null, "US News national #231, US News Global #1642."], ["$49M", 45.8, null]], // North Carolina A&T
-  "2428": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["118K", 4.2, null], ["8,122", 0.0, null], ["2%", 6.9, null], ["37.8", -24.5, null], ["-1.10", -15.8, null], ["25", 10.6, null], ["#356", 3.1, null, "On none of the five, so estimated from research spending."], ["$14M", 27.0, null]], // North Carolina Central
-  "155": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["46K", -3.6, null], ["9,761", 1.6, null], ["0%", 1.8, null], ["53.4", 10.3, null], ["-0.57", 14.3, null], ["17", 7.5, null], ["#227", 12.5, null, "US News national #227."], ["$131M", 61.0, null]], // North Dakota
-  "2464": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["79K", 0.5, null], ["7,418", -0.7, null], ["1%", 4.2, null], ["50.5", 3.8, null], ["-0.70", 6.8, null], ["28", 10.1, null], ["#195", 15.6, null, "US News national #244, QS about #1301, Times Higher Education about #551, ARWU about #551, US News Global #519."], ["$60M", 49.1, null]], // Northern Arizona
-  "2458": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["86K", 1.2, null], ["4,395", -3.6, null], ["0%", 2.8, null], ["39.3", -21.3, null], ["-1.16", -19.4, null], ["9", 6.2, null], ["#352", 3.4, null, "US News national #352."], ["$5M", 11.4, null]], // Northern Colorado
-  "2460": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["119K", 4.3, null], ["10,127", 2.0, null], ["0%", 1.3, null], ["60.2", 25.4, null], ["-0.34", 27.6, null], ["20", 17.0, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$4M", 6.5, null]], // Northern Iowa
-  "2466": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["81K", 0.6, null], ["6,951", -1.1, null], ["0%", 3.1, null], ["38.6", -22.8, null], ["-1.16", -19.1, null], ["31", 16.1, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Northwestern State
-  "219": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["33", 22.8, null], ["306K", 16.8, null], ["7,284", -0.8, null], ["0%", 4.1, null], ["46.4", -5.3, null], ["-0.70", 7.3, null], ["7", 7.6, null], ["#8", 82.3, null, "US News national #7, QS #15, Times Higher Education #14, ARWU #14, US News Global #17."], ["$1.52B", 98.5, null]], // Pennsylvania
-  "2502": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["155K", 7.2, null], ["4,309", -3.7, null], ["1%", 1.4, null], ["46.8", -4.4, null], ["-0.82", 0.0, null], ["16", 7.1, null], ["#236", 11.7, null, "US News national #259, QS about #1301, Times Higher Education about #901, ARWU about #851, US News Global #1171."], ["$50M", 46.2, null]], // Portland State
-  "2504": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["105K", 3.1, null], ["8,739", 0.6, null], ["1%", 4.9, null], ["34.6", -31.8, null], ["-1.01", -10.9, null], ["10", 4.8, null], ["#415", -0.0, null, "US News national #415."], ["$22M", 33.3, null]], // Prairie View A&M
-  "2506": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["101K", 2.6, null], ["2,757", -5.2, null], ["0%", 3.8, null], ["28.3", -45.7, null], ["-1.35", -30.2, null], ["1", 0.3, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Presbyterian
-  "163": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["32", 23.4, null], ["311K", 17.1, null], ["7,356", -0.7, null], ["0%", 4.3, null], ["48.0", -1.7, null], ["-0.58", 13.8, null], ["13", 5.0, null], ["#3", 99.2, null, "US News national #2, QS #27, Times Higher Education #3, ARWU #6, US News Global #14."], ["$403M", 78.2, null]], // Princeton
-  "227": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["142K", 6.2, null], ["4,560", -3.5, null], ["0%", 3.8, null], ["44.1", -10.6, null], ["-1.04", -12.6, null], ["8", 3.2, null], ["#156", 20.2, null, "US News national #148, Times Higher Education about #701, US News Global #749."], ["$119M", 59.5, null]], // Rhode Island
-  "257": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["168K", 8.2, null], ["6,807", -1.3, null], ["0%", 2.8, null], ["53.7", 11.0, null], ["-0.60", 12.8, null], ["28", 13.4, null], ["#70", 36.9, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$3M", 3.2, null]], // Richmond
-  "2523": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["101K", 2.7, null], ["1,948", -6.0, null], ["0%", 3.2, null], ["31.3", -39.2, null], ["-1.41", -33.4, null], ["1", -0.4, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$1M", -8.5, null]], // Robert Morris
-  "2545": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["101K", 2.7, null], ["5,422", -2.6, null], ["0%", 3.2, null], ["49.0", 0.4, null], ["-0.65", 10.1, null], ["9", 9.2, null], ["#369", 2.4, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$3M", 2.7, null]], // SE Louisiana
-  "2529": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["174K", 8.6, null], ["3,726", -4.3, null], ["0%", 3.9, null], ["34.2", -32.6, null], ["-1.21", -22.2, null], ["1", -0.5, null], ["#209", 14.2, null, "US News national #209."], ["$5M", 10.8, null]], // Sacred Heart
-  "2535": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["174K", 8.6, null], ["5,428", -2.6, null], ["1%", 1.8, null], ["48.8", -0.0, null], ["-0.69", 7.8, null], ["6", 9.1, null], ["#143", 22.0, null, "US News national #143."], ["–", -26.1, null]], // Samford
-  "301": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["100K", 2.6, null], ["2,580", -5.4, null], ["0%", 3.7, null], ["38.9", -22.1, null], ["-0.83", -0.6, null], ["2", 2.1, null], ["#119", 25.8, null, "US News national #98, QS about #1101, Times Higher Education about #701."], ["$8M", 18.2, null]], // San Diego
-  "2569": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["139K", 5.9, null], ["12,272", 4.1, null], ["1%", 5.2, null], ["41.8", -15.7, null], ["-0.80", 1.6, null], ["48", 18.7, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$10M", 22.3, null]], // South Carolina State
-  "233": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["2", 2.5, null], ["85K", 1.1, null], ["7,411", -0.7, null], ["3%", 6.4, null], ["55.0", 13.8, null], ["-0.56", 14.9, null], ["12", 3.7, null], ["#259", 9.8, null, "US News national #273, Times Higher Education about #701, US News Global #1680."], ["$29M", 38.1, null]], // South Dakota
-  "2571": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["95K", 2.1, null], ["13,374", 5.2, null], ["4%", 5.8, null], ["67.4", 41.6, null], ["-0.06", 44.0, null], ["20", 13.8, null], ["#268", 9.0, null, "US News national #266, US News Global #1446."], ["$68M", 50.8, null]], // South Dakota State
-  "2546": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["93K", 1.9, null], ["4,950", -3.1, null], ["1%", 4.0, null], ["44.0", -10.8, null], ["-0.81", 1.0, null], ["13", 4.3, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Southeast Missouri State
-  "2582": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["98K", 2.4, null], ["18,980", 10.6, null], ["3%", 9.3, null], ["37.4", -25.5, null], ["-1.14", -18.2, null], ["52", 16.4, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$5M", 11.1, null]], // Southern
-  "79": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["124K", 4.7, null], ["8,051", -0.1, null], ["0%", 2.5, null], ["56.8", 17.8, null], ["-0.45", 21.4, null], ["17", 13.5, null], ["#288", 7.5, null, "US News national #288."], ["$55M", 47.8, null]], // Southern Illinois
-  "253": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["50K", -3.0, null], ["4,920", -3.1, null], ["0%", 1.8, null], ["48.1", -1.5, null], ["-0.73", 5.4, null], ["4", 4.8, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$2M", -4.8, null]], // Southern Utah
-  "2900": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["105K", 3.1, null], ["3,724", -4.3, null], ["0%", 3.5, null], ["38.2", -23.7, null], ["-0.99", -9.8, null], ["5", -0.6, null], ["#148", 21.3, null, "US News national #148."], ["$4M", 6.8, null]], // St. Thomas (MN)
-  "2617": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["109K", 3.4, null], ["7,764", -0.3, null], ["2%", 4.6, null], ["47.8", -2.3, null], ["-0.62", 11.5, null], ["25", 13.3, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$4M", 9.1, null]], // Stephen F. Austin
-  "56": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["94K", 2.0, null], ["2,340", -5.6, null], ["0%", 3.8, null], ["16.8", -71.5, null], ["-1.69", -49.6, null], ["0", -2.7, null], ["#237", 11.6, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["–", -26.1, null]], // Stetson
-  "284": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["140K", 6.0, null], ["1,900", -6.1, null], ["0%", 4.0, null], ["30.1", -41.8, null], ["-1.50", -38.6, null], ["0", -2.7, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Stonehill
-  "2619": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["207K", 10.9, null], ["5,953", -2.1, null], ["0%", 3.2, null], ["41.7", -15.8, null], ["-0.87", -2.4, null], ["0", -2.7, null], ["#67", 37.7, null, "US News national #58, QS #452, Times Higher Education #279, ARWU about #176, US News Global #230."], ["$273M", 72.2, null]], // Stony Brook
-  "2627": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["115K", 4.0, null], ["17,135", 8.8, null], ["1%", 5.4, null], ["52.4", 8.1, null], ["-0.47", 20.2, null], ["3", 2.5, null], ["#373", 2.2, null, "US News national #373."], ["$17M", 29.7, null]], // Tarleton State
-  "2634": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["180K", 9.0, null], ["11,361", 3.2, null], ["1%", 3.4, null], ["40.1", -19.5, null], ["-0.99", -9.5, null], ["87", 24.9, null], ["#91", 31.5, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$23M", 34.2, null]], // Tennessee State
-  "2635": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["120K", 4.4, null], ["6,377", -1.7, null], ["0%", 2.7, null], ["40.3", -19.0, null], ["-0.96", -7.9, null], ["9", 5.3, null], ["#288", 7.5, null, "US News national #288."], ["$19M", 31.2, null]], // Tennessee Tech
-  "2640": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["134K", 5.6, null], ["7,741", -0.4, null], ["0%", 2.4, null], ["27.0", -48.6, null], ["-1.52", -39.8, null], ["32", 13.5, null], ["#415", -0.0, null, "US News national #415."], ["$10M", 22.2, null]], // Texas Southern
-  "2643": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["126K", 4.9, null], ["10,829", 2.7, null], ["0%", 1.6, null], ["45.0", -8.6, null], ["-0.81", 0.5, null], ["8", 6.6, null], ["#147", 21.5, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$4M", 5.8, null]], // The Citadel
-  "119": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["195K", 10.1, null], ["5,768", -2.3, null], ["0%", 2.5, null], ["47.1", -3.8, null], ["-0.85", -1.5, null], ["6", 5.8, null], ["#197", 15.4, null, "US News national #197."], ["$8M", 18.0, null]], // Towson
-  "399": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["145K", 6.4, null], ["4,813", -3.2, null], ["0%", 2.9, null], ["42.4", -14.3, null], ["-0.84", -1.2, null], ["2", 0.3, null], ["#135", 23.3, null, "US News national #121, QS about #926, Times Higher Education about #551, ARWU about #551, US News Global #601."], ["$238M", 70.1, null]], // UAlbany
-  "302": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["132K", 5.4, null], ["9,223", 1.1, null], ["0%", 4.1, null], ["53.5", 10.4, null], ["-0.61", 12.1, null], ["17", 9.0, null], ["#34", 52.0, null, "US News national #32, QS #114, Times Higher Education #62, ARWU about #126, US News Global #96."], ["$841M", 89.4, null]], // UC Davis
-  "2630": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["105K", 3.0, null], ["4,078", -3.9, null], ["0%", 1.7, null], ["45.9", -6.4, null], ["-0.70", 6.9, null], ["9", 6.0, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // UT Martin
-  "292": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["82K", 0.7, null], ["12,406", 4.2, null], ["0%", 3.1, null], ["51.2", 5.3, null], ["-0.59", 13.5, null], ["0", -2.7, null], ["#223", 12.9, null, "US News national #213, Times Higher Education about #1351, ARWU about #851, US News Global #966."], ["$65M", 50.2, null]], // UT Rio Grande Valley
-  "3101": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["48K", -3.3, null], ["4,257", -3.8, null], ["0%", 2.3, null], ["38.5", -23.0, null], ["-1.30", -27.4, null], ["0", -2.7, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Utah Tech
-  "2678": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["1", 3.3, null], ["92K", 1.8, null], ["5,133", -2.9, null], ["0%", 3.8, null], ["34.0", -33.2, null], ["-1.11", -16.6, null], ["3", 0.5, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$2M", -3.2, null]], // VMI
-  "2674": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["78K", 0.4, null], ["1,992", -6.0, null], ["0%", 3.8, null], ["19.9", -64.6, null], ["-1.80", -55.8, null], ["1", -1.9, null], ["#204", 14.7, null, "US News national #204."], ["–", -26.1, null]], // Valparaiso
-  "222": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["2", 6.4, null], ["309K", 17.0, null], ["5,873", -2.2, null], ["1%", 3.1, null], ["56.8", 17.8, null], ["-0.46", 21.1, null], ["19", 12.3, null], ["#58", 40.8, null, "US News national #42, US News Global #959."], ["$23M", 34.1, null]], // Villanova
-  "2681": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["222K", 11.9, null], ["2,116", -5.9, null], ["0%", 3.6, null], ["28.7", -44.9, null], ["-1.49", -38.1, null], ["2", 1.1, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Wagner
-  "2692": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["86K", 1.2, null], ["7,195", -0.9, null], ["0%", 2.2, null], ["52.5", 8.3, null], ["-0.62", 11.9, null], ["26", 11.1, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$4M", 6.1, null]], // Weber State
-  "110242": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["114K", 3.8, null], ["5,448", -2.6, null], ["0%", 2.7, null], ["~43.4", -12.0, null], ["-0.88", -3.0, null], ["0", -2.7, null], ["#289", 7.4, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$35M", 40.8, null]], // West Florida
-  "2698": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["144K", 6.4, null], ["3,996", -4.0, null], ["0%", 4.1, null], ["44.6", -9.5, null], ["-1.11", -16.7, null], ["2", 1.6, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // West Georgia
-  "2717": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["131K", 5.3, null], ["10,031", 1.9, null], ["1%", 2.9, null], ["44.7", -9.3, null], ["-0.89", -3.9, null], ["8", 2.8, null], ["#231", 12.1, null, "US News national #231."], ["$2M", -2.6, null]], // Western Carolina
-  "2710": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["95K", 2.0, null], ["5,009", -3.0, null], ["0%", 2.9, null], ["46.7", -4.8, null], ["-0.84", -1.0, null], ["29", 11.4, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$3M", 1.8, null]], // Western Illinois
-  "2729": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["1", 4.3, null], ["152K", 7.0, null], ["9,435", 1.3, null], ["0%", 3.7, null], ["51.1", 5.1, null], ["-0.60", 12.6, null], ["23", 11.7, null], ["#96", 30.2, null, "US News national #51, QS about #926, Times Higher Education about #701, US News Global #1049."], ["$72M", 51.8, null]], // William & Mary
-  "2747": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["144K", 6.3, null], ["5,812", -2.2, null], ["0%", 3.1, null], ["50.5", 3.8, null], ["-0.65", 9.9, null], ["0", -2.7, null], ["#94", 30.7, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["–", -26.1, null]], // Wofford
-  "43": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["30", 21.8, null], ["283K", 15.5, null], ["12,114", 3.9, null], ["0%", 4.8, null], ["49.8", 2.1, null], ["-0.51", 17.7, null], ["22", 9.2, null], ["#5", 90.0, null, "US News national #4, QS #21, Times Higher Education #10, ARWU #11, US News Global #8."], ["$1.11B", 93.6, null]], // Yale
-  "2754": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["165K", 8.0, null], ["11,576", 3.4, null], ["2%", 3.3, null], ["56.0", 16.1, null], ["-0.48", 19.5, null], ["15", 8.6, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$4M", 5.5, null]], // Youngstown State
-  "1000012": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["150K", 6.9, null], ["–", -7.9, null], ["–", -5.5, null], ["~48.0", -1.9, null], ["-0.70", 7.0, null], ["20", 8.9, null], ["#131", 23.8, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$17M", 30.1, null]], // Cal State Fullerton
-  "1000006": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["152K", 7.0, null], ["–", -7.9, null], ["–", -5.5, null], ["~54.3", 12.3, null], ["-0.46", 20.8, null], ["27", 12.6, null], ["#164", 19.2, null, "US News national #109, QS about #1301, Times Higher Education #1001, US News Global #1790."], ["$20M", 31.9, null]], // Long Beach State
-  "1000044": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["2", 8.0, null], ["131K", 5.3, null], ["–", -7.9, null], ["–", -5.5, null], ["~52.3", 7.7, null], ["-0.54", 16.3, null], ["23", 8.1, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$6M", 12.8, null]], // Pacific
-  "1000058": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["166K", 8.1, null], ["–", -7.9, null], ["–", -5.5, null], ["~44.9", -8.8, null], ["-0.82", 0.1, null], ["24", 9.9, null], ["#204", 14.6, null, "US News national #231, QS about #1101, Times Higher Education about #701, ARWU about #751, US News Global #793."], ["$122M", 59.8, null]], // Texas-Arlington
-  "2704": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["62K", -1.4, null], ["1,433", -6.5, null], ["0%", -5.5, null], ["~39.1", -21.8, null], ["-1.04", -12.5, null], ["27", 12.5, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$8M", 18.1, null]], // West Texas
-  "1000063": [["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["0", 0.0, null], ["88K", 1.4, null], ["–", -7.9, null], ["–", -5.5, null], ["~46.5", -5.1, null], ["-0.76", 3.8, null], ["11", 5.8, null], ["#87", 32.3, null, "On none of the five, so estimated from research spending."], ["$199M", 67.4, null]], // Wichita State
+  "2000": [["0", 0.0, null], ["46.0", -6.4, null], ["-0.70", 6.9, null], ["19", 11.4, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["86K", 1.1, null], ["7,942", -0.2, null], ["0%", 1.4, null], ["#329", 4.8, null, "US News national #329."], ["$6M", 14.5, null]], // Abilene Christian
+  "2010": [["0", 0.0, null], ["33.4", -34.5, null], ["-1.26", -25.2, null], ["17", 7.5, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["132K", 5.3, null], ["10,237", 2.1, null], ["1%", 5.7, null], ["#382", 1.7, null, "On none of the five, so estimated from research spending."], ["$19M", 31.2, null]], // Alabama A&M
+  "2011": [["0", 0.0, null], ["35.4", -30.0, null], ["-1.15", -18.6, null], ["18", 12.8, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["132K", 5.2, null], ["16,338", 8.1, null], ["0%", 2.7, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$4M", 7.2, null]], // Alabama State
+  "2016": [["0", 0.0, null], ["36.9", -26.6, null], ["-1.09", -15.4, null], ["44", 17.2, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["86K", 1.1, null], ["11,707", 3.5, null], ["1%", 3.4, null], ["#356", 3.2, null, "On none of the five, so estimated from research spending."], ["$14M", 26.6, null]], // Alcorn State
+  "2029": [["0", 0.0, null], ["25.7", -51.6, null], ["-1.56", -42.5, null], ["16", 10.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["75K", 0.0, null], ["7,833", -0.3, null], ["0%", 2.3, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$8M", 18.5, null]], // Arkansas-Pine Bluff
+  "2046": [["0", 0.0, null], ["39.1", -21.8, null], ["-0.97", -8.4, null], ["2", 1.2, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["110K", 3.4, null], ["6,207", -1.9, null], ["2%", 2.1, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$3M", 4.1, null]], // Austin Peay
+  "2065": [["0", 0.0, null], ["37.6", -25.0, null], ["-1.09", -15.2, null], ["28", 14.0, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["131K", 5.1, null], ["8,540", 0.4, null], ["0%", 0.6, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Bethune-Cookman
+  "225": [["14", 10.7, null], ["39.9", -19.8, null], ["-0.89", -3.8, null], ["8", 4.8, null], ["6", 6.6, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["174K", 8.4, null], ["4,802", -3.2, null], ["0%", 4.3, null], ["#21", 61.7, null, "US News national #13, QS #69, Times Higher Education #58, ARWU #125, US News Global #150."], ["$322M", 74.7, null]], // Brown
+  "2803": [["0", 0.0, null], ["37.6", -25.0, null], ["-1.13", -17.7, null], ["0", -2.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["146K", 6.3, null], ["3,096", -4.9, null], ["0%", 3.7, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$0M", -26.1, null]], // Bryant
+  "2083": [["0", 0.0, null], ["34.1", -32.8, null], ["-1.19", -21.3, null], ["1", 1.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["123K", 4.5, null], ["2,611", -5.4, null], ["0%", 3.1, null], ["#62", 39.4, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$5M", 11.5, null]], // Bucknell
+  "2086": [["0", 0.0, null], ["24.8", -53.7, null], ["-1.35", -30.1, null], ["0", -2.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["98K", 2.2, null], ["3,113", -4.9, null], ["0%", 3.7, null], ["#127", 24.5, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$1M", -9.5, null]], // Butler
+  "13": [["0", 0.0, null], ["44.9", -8.6, null], ["-0.80", 1.3, null], ["23", 10.0, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["70K", -0.6, null], ["7,783", -0.3, null], ["1%", 3.6, null], ["#227", 12.5, null, "US News Global #1098."], ["$27M", 36.5, null]], // Cal Poly
+  "2097": [["0", 0.0, null], ["32.8", -35.8, null], ["-1.25", -24.6, null], ["0", -2.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["96K", 2.1, null], ["4,612", -3.4, null], ["1%", 3.1, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Campbell
+  "2110": [["0", 0.0, null], ["52.4", 8.0, null], ["-0.54", 16.0, null], ["13", 7.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["122K", 4.4, null], ["7,580", -0.5, null], ["1%", 3.1, null], ["#377", 2.0, null, "US News national #377."], ["$3M", 5.0, null]], // Central Arkansas
+  "2115": [["0", 0.0, null], ["34.7", -31.6, null], ["-1.17", -20.1, null], ["2", 0.3, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["160K", 7.4, null], ["3,116", -4.9, null], ["0%", 3.5, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Central Connecticut
+  "2127": [["0", 0.0, null], ["39.9", -19.8, null], ["-1.04", -12.7, null], ["0", -2.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["112K", 3.5, null], ["3,185", -4.8, null], ["1%", 1.8, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Charleston Southern
+  "236": [["0", 0.0, null], ["50.8", 4.4, null], ["-0.61", 12.5, null], ["24", 12.1, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["173K", 8.3, null], ["7,841", -0.3, null], ["1%", 1.9, null], ["#315", 5.7, null, "US News national #315."], ["$10M", 21.8, null]], // Chattanooga
+  "2130": [["0", 0.0, null], ["~28.7", -44.8, null], ["-1.44", -35.1, null], ["0", -2.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["121K", 4.3, null], ["1,719", -6.2, null], ["0%", 2.4, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$2M", 0.2, null]], // Chicago State
+  "2142": [["17", 13.3, null], ["42.5", -14.0, null], ["-0.75", 4.3, null], ["9", 1.8, null], ["6", 7.5, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["130K", 5.1, null], ["3,717", -4.3, null], ["1%", 3.5, null], ["#41", 47.7, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$4M", 7.1, null]], // Colgate
+  "171": [["13", 11.1, null], ["37.1", -26.1, null], ["-1.09", -15.1, null], ["3", 3.5, null], ["6", 7.8, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["316K", 17.0, null], ["5,306", -2.7, null], ["0%", 4.4, null], ["#11", 76.1, null, "US News national #12, QS #43, Times Higher Education #18, ARWU #8, US News Global #10."], ["$1.10B", 93.5, null]], // Columbia
+  "172": [["24", 18.0, null], ["37.1", -26.1, null], ["-0.90", -4.5, null], ["8", 5.9, null], ["19", 14.2, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["131K", 5.2, null], ["6,218", -1.8, null], ["0%", 4.3, null], ["#11", 75.3, null, "US News national #14, QS #16, Times Higher Education #18, ARWU #12, US News Global #13."], ["$1.19B", 94.7, null]], // Cornell
+  "159": [["31", 19.2, null], ["47.4", -3.2, null], ["-0.58", 14.0, null], ["6", 2.9, null], ["17", 12.2, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["125K", 4.7, null], ["4,968", -3.1, null], ["0%", 4.4, null], ["#31", 53.5, null, "US News national #13, QS #247, Times Higher Education #168, ARWU about #351, US News Global #326."], ["$314M", 74.3, null]], // Dartmouth
+  "2166": [["0", 0.0, null], ["22.7", -58.2, null], ["-1.40", -33.0, null], ["2", -0.9, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["105K", 2.9, null], ["3,235", -4.8, null], ["0%", 3.8, null], ["#22", 61.0, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$3M", 1.6, null]], // Davidson
+  "2168": [["0", 0.0, null], ["35.7", -29.3, null], ["-0.93", -6.4, null], ["11", 4.1, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["121K", 4.3, null], ["3,410", -4.6, null], ["0%", 4.0, null], ["#136", 23.1, null, "US News national #136."], ["$169M", 64.8, null]], // Dayton
+  "2169": [["0", 0.0, null], ["27.5", -47.5, null], ["-1.50", -39.1, null], ["10", 7.2, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["118K", 4.1, null], ["3,165", -4.8, null], ["0%", 3.1, null], ["#76", 35.1, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$25M", 35.6, null]], // Delaware State
+  "2181": [["0", 0.0, null], ["34.8", -31.4, null], ["-1.06", -13.6, null], ["16", 5.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["90K", 1.5, null], ["2,820", -5.2, null], ["0%", 3.1, null], ["#179", 17.4, null, "US News national #179."], ["$1M", -9.7, null]], // Drake
+  "2184": [["5", 8.5, null], ["39.7", -20.4, null], ["-1.01", -10.6, null], ["0", -2.7, null], ["1", 3.9, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["131K", 5.2, null], ["1,857", -6.1, null], ["0%", 2.4, null], ["#369", 2.4, null, "On none of the five, so estimated from research spending."], ["$16M", 28.7, null]], // Duquesne
+  "2193": [["0", 0.0, null], ["42.5", -14.1, null], ["-0.84", -1.0, null], ["7", 4.3, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["125K", 4.6, null], ["8,414", 0.3, null], ["1%", 3.4, null], ["#247", 10.8, null, "On none of the five, so estimated from research spending."], ["$22M", 33.7, null]], // East Tennessee State
+  "2837": [["0", 0.0, null], ["36.2", -28.2, null], ["-1.13", -17.3, null], ["15", 5.9, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["100K", 2.4, null], ["3,668", -4.3, null], ["2%", 4.3, null], ["#337", 4.3, null, "US News national #337."], ["$4M", 9.2, null]], // East Texas A&M
+  "2197": [["0", 0.0, null], ["43.2", -12.6, null], ["-0.90", -4.6, null], ["12", 9.3, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["100K", 2.5, null], ["5,499", -2.5, null], ["0%", 3.3, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$1M", -14.3, null]], // Eastern Illinois
+  "2198": [["0", 0.0, null], ["48.6", -0.5, null], ["-0.70", 7.0, null], ["27", 15.8, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["133K", 5.3, null], ["8,437", 0.3, null], ["1%", 3.5, null], ["#329", 4.8, null, "US News national #329."], ["$2M", -5.5, null]], // Eastern Kentucky
+  "331": [["0", 0.0, null], ["57.0", 18.2, null], ["-0.45", 21.6, null], ["16", 11.8, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["95K", 2.0, null], ["6,915", -1.2, null], ["0%", 1.9, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$3M", 0.7, null]], // Eastern Washington
+  "2210": [["0", 0.0, null], ["46.0", -6.2, null], ["-0.83", -0.6, null], ["11", 5.3, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["130K", 5.1, null], ["7,234", -0.9, null], ["0%", 3.2, null], ["#100", 29.5, null, "US News national #100."], ["$2M", -0.6, null]], // Elon
+  "50": [["0", 0.0, null], ["38.4", -23.2, null], ["-1.18", -20.4, null], ["33", 9.9, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["113K", 3.6, null], ["17,451", 9.1, null], ["2%", 5.1, null], ["#184", 16.8, null, "US News national #152, Times Higher Education about #1101, US News Global #1581."], ["$54M", 47.3, null]], // Florida A&M
+  "2230": [["11", 13.1, null], ["40.9", -17.6, null], ["-0.86", -2.0, null], ["3", 3.7, null], ["3", 6.8, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["328K", 17.7, null], ["4,094", -3.9, null], ["0%", 3.1, null], ["#134", 23.3, null, "US News national #91, QS about #1101, Times Higher Education about #701, ARWU about #851, US News Global #1164."], ["$22M", 33.8, null]], // Fordham
+  "231": [["0", 0.0, null], ["52.0", 7.0, null], ["-0.59", 13.1, null], ["13", 8.5, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["171K", 8.2, null], ["8,713", 0.6, null], ["0%", 2.3, null], ["#133", 23.5, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$2M", 0.2, null]], // Furman
+  "2241": [["0", 0.0, null], ["39.5", -20.8, null], ["-1.00", -10.1, null], ["5", 2.4, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["124K", 4.6, null], ["3,990", -4.0, null], ["0%", 3.4, null], ["#356", 3.2, null, "US News national #356."], ["–", -26.1, null]], // Gardner-Webb
+  "46": [["10", 8.7, null], ["30.7", -40.3, null], ["-1.23", -23.4, null], ["0", -2.7, null], ["1", 3.4, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["152K", 6.8, null], ["2,211", -5.8, null], ["0%", 4.0, null], ["#45", 46.0, null, "US News national #23, QS #285, Times Higher Education about #226, ARWU about #551, US News Global #302."], ["$262M", 71.5, null]], // Georgetown
+  "2755": [["0", 0.0, null], ["37.0", -26.3, null], ["-1.05", -13.2, null], ["80", 23.5, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["91K", 1.6, null], ["12,150", 4.0, null], ["3%", 6.0, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Grambling
+  "2261": [["0", 0.0, null], ["35.2", -30.3, null], ["-1.18", -20.4, null], ["17", 11.9, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["113K", 3.7, null], ["6,879", -1.2, null], ["0%", 3.9, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$12M", 24.9, null]], // Hampton
+  "108": [["24", 20.2, null], ["52.6", 8.4, null], ["-0.42", 23.0, null], ["12", 6.1, null], ["89", 24.2, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["303K", 16.3, null], ["12,021", 3.8, null], ["0%", 6.0, null], ["#3", 105.8, null, "US News national #3, QS #5, Times Higher Education #5, ARWU #1, US News Global #1."], ["$1.20B", 94.8, null]], // Harvard
+  "107": [["7", 7.9, null], ["45.3", -7.8, null], ["-0.72", 5.7, null], ["15", 2.5, null], ["1", 6.6, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["208K", 10.7, null], ["8,852", 0.7, null], ["1%", 3.6, null], ["#62", 39.4, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["–", -26.1, null]], // Holy Cross
+  "2277": [["0", 0.0, null], ["29.5", -43.1, null], ["-1.37", -31.1, null], ["1", 3.5, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["124K", 4.6, null], ["2,100", -5.9, null], ["0%", 3.2, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Houston Christian
+  "47": [["0", 0.0, null], ["31.1", -39.5, null], ["-1.41", -33.5, null], ["11", 6.2, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["145K", 6.2, null], ["5,132", -2.9, null], ["1%", 6.2, null], ["#110", 27.6, null, "US News national #86, QS about #586, Times Higher Education about #226, ARWU about #951, US News Global #1005."], ["$61M", 49.3, null]], // Howard
+  "70": [["0", 0.0, null], ["53.0", 9.3, null], ["-0.60", 12.6, null], ["37", 15.1, null], ["1", 10.7, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["72K", -0.4, null], ["10,542", 2.4, null], ["2%", 5.6, null], ["#183", 17.0, null, "US News national #179, QS about #1101, ARWU about #551, US News Global #1218."], ["$116M", 59.0, null]], // Idaho
+  "304": [["0", 0.0, null], ["42.2", -14.7, null], ["-1.02", -11.2, null], ["20", 5.3, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["61K", -1.7, null], ["6,849", -1.2, null], ["0%", 2.9, null], ["#391", 1.2, null, "US News national #413, US News Global #1733."], ["$18M", 30.4, null]], // Idaho State
+  "2287": [["0", 0.0, null], ["57.2", 18.7, null], ["-0.51", 18.0, null], ["15", 9.4, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["136K", 5.6, null], ["9,020", 0.9, null], ["1%", 2.0, null], ["#219", 13.2, null, "US News national #219."], ["$25M", 35.4, null]], // Illinois State
+  "2916": [["0", 0.0, null], ["45.4", -7.7, null], ["-0.73", 5.5, null], ["0", -2.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["114K", 3.7, null], ["3,065", -4.9, null], ["1%", 5.3, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$2M", -3.2, null]], // Incarnate Word
+  "282": [["0", 0.0, null], ["44.2", -10.2, null], ["-1.02", -11.4, null], ["13", 5.9, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["103K", 2.8, null], ["4,408", -3.6, null], ["0%", 2.7, null], ["#363", 2.7, null, "US News national #363."], ["$1M", -8.5, null]], // Indiana State
+  "2296": [["0", 0.0, null], ["37.5", -25.3, null], ["-1.02", -11.5, null], ["70", 24.3, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["141K", 6.0, null], ["26,742", 18.2, null], ["3%", 7.6, null], ["#363", 2.7, null, "US News national #363."], ["$24M", 35.2, null]], // Jackson State
+  "322": [["15", 10.9, null], ["38.5", -23.1, null], ["-0.97", -8.5, null], ["2", -0.4, null], ["4", 5.6, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["212K", 11.0, null], ["5,800", -2.3, null], ["0%", 3.4, null], ["#57", 41.0, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$2M", -3.5, null]], // Lafayette
+  "2320": [["0", 0.0, null], ["38.1", -23.9, null], ["-0.97", -8.6, null], ["12", 4.6, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["89K", 1.4, null], ["7,308", -0.8, null], ["0%", 3.3, null], ["#337", 4.3, null, "US News national #337."], ["$5M", 12.1, null]], // Lamar
+  "2329": [["3", 4.1, null], ["43.4", -12.0, null], ["-0.80", 1.4, null], ["8", 5.9, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["225K", 11.8, null], ["6,574", -1.5, null], ["0%", 3.7, null], ["#85", 32.7, null, "US News national #44, QS #668, Times Higher Education about #701, ARWU about #751, US News Global #850."], ["$45M", 44.5, null]], // Lehigh
+  "2815": [["0", 0.0, null], ["39.0", -21.9, null], ["-1.05", -12.9, null], ["1", 1.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["110K", 3.3, null], ["3,794", -4.2, null], ["0%", 3.9, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Lindenwood
+  "2341": [["0", 0.0, null], ["30.8", -40.2, null], ["-1.44", -35.6, null], ["0", -2.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["216K", 11.2, null], ["1,511", -6.5, null], ["0%", 2.3, null], ["#343", 3.9, null, "On none of the five, so estimated from research spending."], ["$11M", 22.3, null]], // Long Island University
+  "311": [["0", 0.0, null], ["47.7", -2.4, null], ["-0.81", 0.7, null], ["13", 5.5, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["57K", -2.2, null], ["5,498", -2.5, null], ["0%", 2.6, null], ["#231", 12.1, null, "US News national #257, ARWU about #551."], ["$140M", 62.0, null]], // Maine
+  "2368": [["0", 0.0, null], ["25.0", -53.1, null], ["-1.44", -35.6, null], ["1", -0.6, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["137K", 5.6, null], ["2,216", -5.8, null], ["0%", 3.9, null], ["#172", 18.2, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["–", -26.1, null]], // Marist
+  "2377": [["0", 0.0, null], ["48.3", -1.1, null], ["-0.65", 10.2, null], ["21", 14.5, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["94K", 1.8, null], ["10,486", 2.3, null], ["0%", 2.2, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // McNeese
+  "2382": [["0", 0.0, null], ["48.6", -0.5, null], ["-0.58", 14.1, null], ["0", -2.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["152K", 6.8, null], ["8,655", 0.5, null], ["2%", 4.9, null], ["#165", 19.1, null, "US News national #165."], ["$41M", 43.1, null]], // Mercer
+  "2385": [["0", 0.0, null], ["34.9", -31.1, null], ["-1.76", -53.7, null], ["0", -2.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["81K", 0.5, null], ["1,433", -6.5, null], ["0%", 3.1, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Mercyhurst
+  "2771": [["0", 0.0, null], ["32.7", -35.9, null], ["-1.15", -19.0, null], ["0", -2.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["147K", 6.4, null], ["4,873", -3.2, null], ["0%", 3.5, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$2M", -3.2, null]], // Merrimack
+  "2400": [["0", 0.0, null], ["20.2", -63.8, null], ["-1.89", -61.3, null], ["15", 8.8, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["69K", -0.7, null], ["5,105", -2.9, null], ["0%", 3.5, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Mississippi Valley State
+  "2405": [["0", 0.0, null], ["43.9", -10.9, null], ["-0.76", 3.6, null], ["3", 1.3, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["213K", 11.1, null], ["2,948", -5.0, null], ["0%", 3.9, null], ["#274", 8.6, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$2M", -0.8, null]], // Monmouth
+  "149": [["0", 0.0, null], ["62.8", 31.1, null], ["-0.34", 27.9, null], ["32", 11.6, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["94K", 1.9, null], ["24,060", 15.6, null], ["0%", 5.8, null], ["#255", 10.1, null, "US News national #377, QS about #901, ARWU about #651, US News Global #913."], ["$103M", 57.3, null]], // Montana
+  "147": [["0", 0.0, null], ["60.0", 25.1, null], ["-0.36", 26.7, null], ["23", 11.2, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["89K", 1.4, null], ["18,689", 10.4, null], ["3%", 8.0, null], ["#250", 10.5, null, "US News national #296, Times Higher Education about #901, ARWU about #951, US News Global #872."], ["$177M", 65.5, null]], // Montana State
+  "2413": [["0", 0.0, null], ["24.9", -53.3, null], ["-1.47", -37.0, null], ["5", 3.6, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["78K", 0.3, null], ["5,681", -2.4, null], ["0%", 3.8, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$3M", 0.9, null]], // Morehead State
+  "2415": [["0", 0.0, null], ["30.3", -41.3, null], ["-1.37", -31.2, null], ["17", 7.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["158K", 7.3, null], ["5,518", -2.5, null], ["0%", 3.3, null], ["#223", 12.9, null, "On none of the five, so estimated from research spending."], ["$29M", 37.6, null]], // Morgan State
+  "93": [["0", 0.0, null], ["39.8", -20.1, null], ["-1.12", -16.9, null], ["10", 5.6, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["94K", 1.9, null], ["6,748", -1.3, null], ["0%", 2.0, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$3M", 3.6, null]], // Murray State
+  "160": [["0", 0.0, null], ["52.3", 7.7, null], ["-0.60", 12.8, null], ["13", 6.6, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["149K", 6.6, null], ["8,169", 0.1, null], ["0%", 3.1, null], ["#133", 23.5, null, "US News national #109, QS about #901, ARWU about #651, US News Global #722."], ["$176M", 65.4, null]], // New Hampshire
+  "2441": [["0", 0.0, null], ["34.8", -31.3, null], ["-1.24", -23.7, null], ["2", 0.5, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["170K", 8.1, null], ["5,693", -2.4, null], ["0%", 3.5, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$4M", 7.5, null]], // New Haven
+  "2447": [["0", 0.0, null], ["43.9", -11.0, null], ["-0.96", -7.7, null], ["16", 11.2, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["83K", 0.8, null], ["6,275", -1.8, null], ["0%", 1.8, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$2M", -6.9, null]], // Nicholls
+  "2450": [["0", 0.0, null], ["31.5", -38.7, null], ["-1.35", -30.3, null], ["16", 7.1, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["110K", 3.3, null], ["10,889", 2.7, null], ["1%", 4.8, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$7M", 15.1, null]], // Norfolk State
+  "2453": [["0", 0.0, null], ["39.8", -20.2, null], ["-1.05", -13.2, null], ["16", 9.2, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["120K", 4.3, null], ["8,537", 0.4, null], ["1%", 3.9, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // North Alabama
+  "2448": [["0", 0.0, null], ["39.5", -20.9, null], ["-1.11", -16.6, null], ["24", 12.1, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["139K", 5.8, null], ["13,744", 5.5, null], ["1%", 3.3, null], ["#244", 11.0, null, "US News national #231, US News Global #1642."], ["$49M", 45.8, null]], // North Carolina A&T
+  "2428": [["0", 0.0, null], ["37.8", -24.5, null], ["-1.10", -15.8, null], ["25", 10.6, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["119K", 4.1, null], ["8,122", 0.0, null], ["2%", 6.9, null], ["#356", 3.1, null, "On none of the five, so estimated from research spending."], ["$14M", 27.0, null]], // North Carolina Central
+  "155": [["0", 0.0, null], ["53.4", 10.3, null], ["-0.57", 14.3, null], ["17", 7.5, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["46K", -3.5, null], ["9,761", 1.6, null], ["0%", 1.8, null], ["#227", 12.5, null, "US News national #227."], ["$131M", 61.0, null]], // North Dakota
+  "2464": [["0", 0.0, null], ["50.5", 3.8, null], ["-0.70", 6.8, null], ["28", 10.1, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["81K", 0.6, null], ["7,418", -0.7, null], ["1%", 4.2, null], ["#195", 15.6, null, "US News national #244, QS about #1301, Times Higher Education about #551, ARWU about #551, US News Global #519."], ["$60M", 49.1, null]], // Northern Arizona
+  "2458": [["0", 0.0, null], ["39.3", -21.3, null], ["-1.16", -19.4, null], ["9", 6.2, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["87K", 1.2, null], ["4,395", -3.6, null], ["0%", 2.8, null], ["#352", 3.4, null, "US News national #352."], ["$5M", 11.4, null]], // Northern Colorado
+  "2460": [["0", 0.0, null], ["60.2", 25.4, null], ["-0.34", 27.6, null], ["20", 17.0, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["121K", 4.3, null], ["10,127", 2.0, null], ["0%", 1.3, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$4M", 6.5, null]], // Northern Iowa
+  "2466": [["0", 0.0, null], ["38.6", -22.8, null], ["-1.16", -19.1, null], ["31", 16.1, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["82K", 0.7, null], ["6,951", -1.1, null], ["0%", 3.1, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Northwestern State
+  "219": [["33", 20.2, null], ["46.4", -5.3, null], ["-0.70", 7.3, null], ["7", 7.6, null], ["46", 18.6, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["301K", 16.2, null], ["7,284", -0.8, null], ["0%", 4.1, null], ["#8", 82.3, null, "US News national #7, QS #15, Times Higher Education #14, ARWU #14, US News Global #17."], ["$1.52B", 98.5, null]], // Pennsylvania
+  "2502": [["0", 0.0, null], ["46.8", -4.4, null], ["-0.82", 0.0, null], ["16", 7.1, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["156K", 7.2, null], ["4,309", -3.7, null], ["1%", 1.4, null], ["#236", 11.7, null, "US News national #259, QS about #1301, Times Higher Education about #901, ARWU about #851, US News Global #1171."], ["$50M", 46.2, null]], // Portland State
+  "2504": [["0", 0.0, null], ["34.6", -31.8, null], ["-1.01", -10.9, null], ["10", 4.8, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["107K", 3.1, null], ["8,739", 0.6, null], ["1%", 4.9, null], ["#415", -0.0, null, "US News national #415."], ["$22M", 33.3, null]], // Prairie View A&M
+  "2506": [["0", 0.0, null], ["28.3", -45.7, null], ["-1.35", -30.2, null], ["1", 0.3, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["101K", 2.5, null], ["2,757", -5.2, null], ["0%", 3.8, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Presbyterian
+  "163": [["32", 22.5, null], ["48.0", -1.7, null], ["-0.58", 13.8, null], ["13", 5.0, null], ["65", 23.0, null, "1 Heisman winner (1951)."], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["312K", 16.8, null], ["7,356", -0.7, null], ["0%", 4.3, null], ["#3", 99.2, null, "US News national #2, QS #27, Times Higher Education #3, ARWU #6, US News Global #14."], ["$403M", 78.2, null]], // Princeton
+  "227": [["0", 0.0, null], ["44.1", -10.6, null], ["-1.04", -12.6, null], ["8", 3.2, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["143K", 6.2, null], ["4,560", -3.5, null], ["0%", 3.8, null], ["#156", 20.2, null, "US News national #148, Times Higher Education about #701, US News Global #749."], ["$119M", 59.5, null]], // Rhode Island
+  "257": [["0", 0.0, null], ["53.7", 11.0, null], ["-0.60", 12.8, null], ["28", 13.4, null], ["2", 9.3, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["169K", 8.1, null], ["6,807", -1.3, null], ["0%", 2.8, null], ["#70", 36.9, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$3M", 3.2, null]], // Richmond
+  "2523": [["0", 0.0, null], ["31.3", -39.2, null], ["-1.41", -33.4, null], ["1", -0.4, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["102K", 2.6, null], ["1,948", -6.0, null], ["0%", 3.2, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$1M", -8.5, null]], // Robert Morris
+  "2545": [["0", 0.0, null], ["49.0", 0.4, null], ["-0.65", 10.1, null], ["9", 9.2, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["102K", 2.7, null], ["5,422", -2.6, null], ["0%", 3.2, null], ["#369", 2.4, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$3M", 2.7, null]], // SE Louisiana
+  "2529": [["0", 0.0, null], ["34.2", -32.6, null], ["-1.21", -22.2, null], ["1", -0.5, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["175K", 8.5, null], ["3,726", -4.3, null], ["0%", 3.9, null], ["#209", 14.2, null, "US News national #209."], ["$5M", 10.8, null]], // Sacred Heart
+  "2535": [["0", 0.0, null], ["48.8", -0.0, null], ["-0.69", 7.8, null], ["6", 9.1, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["173K", 8.4, null], ["5,428", -2.6, null], ["1%", 1.8, null], ["#143", 22.0, null, "US News national #143."], ["–", -26.1, null]], // Samford
+  "301": [["0", 0.0, null], ["38.9", -22.1, null], ["-0.83", -0.6, null], ["2", 2.1, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["100K", 2.5, null], ["2,580", -5.4, null], ["0%", 3.7, null], ["#119", 25.8, null, "US News national #98, QS about #1101, Times Higher Education about #701."], ["$8M", 18.2, null]], // San Diego
+  "2569": [["0", 0.0, null], ["41.8", -15.7, null], ["-0.80", 1.6, null], ["48", 18.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["140K", 5.9, null], ["12,272", 4.1, null], ["1%", 5.2, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$10M", 22.3, null]], // South Carolina State
+  "233": [["2", 2.8, null], ["55.0", 13.8, null], ["-0.56", 14.9, null], ["12", 3.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["86K", 1.1, null], ["7,411", -0.7, null], ["3%", 6.4, null], ["#259", 9.8, null, "US News national #273, Times Higher Education about #701, US News Global #1680."], ["$29M", 38.1, null]], // South Dakota
+  "2571": [["0", 0.0, null], ["67.4", 41.6, null], ["-0.06", 44.0, null], ["20", 13.8, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["96K", 2.1, null], ["13,374", 5.2, null], ["4%", 5.8, null], ["#268", 9.0, null, "US News national #266, US News Global #1446."], ["$68M", 50.8, null]], // South Dakota State
+  "2546": [["0", 0.0, null], ["44.0", -10.8, null], ["-0.81", 1.0, null], ["13", 4.3, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["94K", 1.8, null], ["4,950", -3.1, null], ["1%", 4.0, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Southeast Missouri State
+  "2582": [["0", 0.0, null], ["37.4", -25.5, null], ["-1.14", -18.2, null], ["52", 16.4, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["100K", 2.4, null], ["18,980", 10.6, null], ["3%", 9.3, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$5M", 11.1, null]], // Southern
+  "79": [["0", 0.0, null], ["56.8", 17.8, null], ["-0.45", 21.4, null], ["17", 13.5, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["125K", 4.7, null], ["8,051", -0.1, null], ["0%", 2.5, null], ["#288", 7.5, null, "US News national #288."], ["$55M", 47.8, null]], // Southern Illinois
+  "253": [["0", 0.0, null], ["48.1", -1.5, null], ["-0.73", 5.4, null], ["4", 4.8, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["51K", -2.9, null], ["4,920", -3.1, null], ["0%", 1.8, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$2M", -4.8, null]], // Southern Utah
+  "2900": [["0", 0.0, null], ["38.2", -23.7, null], ["-0.99", -9.8, null], ["5", -0.6, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["106K", 3.0, null], ["3,724", -4.3, null], ["0%", 3.5, null], ["#148", 21.3, null, "US News national #148."], ["$4M", 6.8, null]], // St. Thomas (MN)
+  "2617": [["0", 0.0, null], ["47.8", -2.3, null], ["-0.62", 11.5, null], ["25", 13.3, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["111K", 3.4, null], ["7,764", -0.3, null], ["2%", 4.6, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$4M", 9.1, null]], // Stephen F. Austin
+  "56": [["0", 0.0, null], ["16.8", -71.5, null], ["-1.69", -49.6, null], ["0", -2.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["93K", 1.8, null], ["2,340", -5.6, null], ["0%", 3.8, null], ["#237", 11.6, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["–", -26.1, null]], // Stetson
+  "284": [["0", 0.0, null], ["30.1", -41.8, null], ["-1.50", -38.6, null], ["0", -2.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["140K", 5.9, null], ["1,900", -6.1, null], ["0%", 4.0, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Stonehill
+  "2619": [["0", 0.0, null], ["41.7", -15.8, null], ["-0.87", -2.4, null], ["0", -2.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["207K", 10.7, null], ["5,953", -2.1, null], ["0%", 3.2, null], ["#67", 37.7, null, "US News national #58, QS #452, Times Higher Education #279, ARWU about #176, US News Global #230."], ["$273M", 72.2, null]], // Stony Brook
+  "2627": [["0", 0.0, null], ["52.4", 8.1, null], ["-0.47", 20.2, null], ["3", 2.5, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["117K", 4.0, null], ["17,135", 8.8, null], ["1%", 5.4, null], ["#373", 2.2, null, "US News national #373."], ["$17M", 29.7, null]], // Tarleton State
+  "2634": [["0", 0.0, null], ["40.1", -19.5, null], ["-0.99", -9.5, null], ["87", 24.9, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["180K", 8.9, null], ["11,361", 3.2, null], ["1%", 3.4, null], ["#91", 31.5, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$23M", 34.2, null]], // Tennessee State
+  "2635": [["0", 0.0, null], ["40.3", -19.0, null], ["-0.96", -7.9, null], ["9", 5.3, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["121K", 4.3, null], ["6,377", -1.7, null], ["0%", 2.7, null], ["#288", 7.5, null, "US News national #288."], ["$19M", 31.2, null]], // Tennessee Tech
+  "2640": [["0", 0.0, null], ["27.0", -48.6, null], ["-1.52", -39.8, null], ["32", 13.5, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["136K", 5.6, null], ["7,741", -0.4, null], ["0%", 2.4, null], ["#415", -0.0, null, "US News national #415."], ["$10M", 22.2, null]], // Texas Southern
+  "2643": [["0", 0.0, null], ["45.0", -8.6, null], ["-0.81", 0.5, null], ["8", 6.6, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["126K", 4.8, null], ["10,829", 2.7, null], ["0%", 1.6, null], ["#147", 21.5, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$4M", 5.8, null]], // The Citadel
+  "119": [["0", 0.0, null], ["47.1", -3.8, null], ["-0.85", -1.5, null], ["6", 5.8, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["197K", 10.0, null], ["5,768", -2.3, null], ["0%", 2.5, null], ["#197", 15.4, null, "US News national #197."], ["$8M", 18.0, null]], // Towson
+  "399": [["0", 0.0, null], ["42.4", -14.3, null], ["-0.84", -1.2, null], ["2", 0.3, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["145K", 6.3, null], ["4,813", -3.2, null], ["0%", 2.9, null], ["#135", 23.3, null, "US News national #121, QS about #926, Times Higher Education about #551, ARWU about #551, US News Global #601."], ["$238M", 70.1, null]], // UAlbany
+  "302": [["0", 0.0, null], ["53.5", 10.4, null], ["-0.61", 12.1, null], ["17", 9.0, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["134K", 5.4, null], ["9,223", 1.1, null], ["0%", 4.1, null], ["#34", 52.0, null, "US News national #32, QS #114, Times Higher Education #62, ARWU about #126, US News Global #96."], ["$841M", 89.4, null]], // UC Davis
+  "2630": [["0", 0.0, null], ["45.9", -6.4, null], ["-0.70", 6.9, null], ["9", 6.0, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["106K", 3.0, null], ["4,078", -3.9, null], ["0%", 1.7, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // UT Martin
+  "292": [["0", 0.0, null], ["51.2", 5.3, null], ["-0.59", 13.5, null], ["0", -2.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["82K", 0.7, null], ["12,406", 4.2, null], ["0%", 3.1, null], ["#223", 12.9, null, "US News national #213, Times Higher Education about #1351, ARWU about #851, US News Global #966."], ["$65M", 50.2, null]], // UT Rio Grande Valley
+  "3101": [["0", 0.0, null], ["38.5", -23.0, null], ["-1.30", -27.4, null], ["0", -2.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["48K", -3.2, null], ["4,257", -3.8, null], ["0%", 2.3, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Utah Tech
+  "2678": [["1", 2.6, null], ["34.0", -33.2, null], ["-1.11", -16.6, null], ["3", 0.5, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["92K", 1.7, null], ["5,133", -2.9, null], ["0%", 3.8, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$2M", -3.2, null]], // VMI
+  "2674": [["0", 0.0, null], ["19.9", -64.6, null], ["-1.80", -55.8, null], ["1", -1.9, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["79K", 0.4, null], ["1,992", -6.0, null], ["0%", 3.8, null], ["#204", 14.7, null, "US News national #204."], ["–", -26.1, null]], // Valparaiso
+  "222": [["2", 5.7, null], ["56.8", 17.8, null], ["-0.46", 21.1, null], ["19", 12.3, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["310K", 16.7, null], ["5,873", -2.2, null], ["1%", 3.1, null], ["#58", 40.8, null, "US News national #42, US News Global #959."], ["$23M", 34.1, null]], // Villanova
+  "2681": [["0", 0.0, null], ["28.7", -44.9, null], ["-1.49", -38.1, null], ["2", 1.1, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["222K", 11.6, null], ["2,116", -5.9, null], ["0%", 3.6, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // Wagner
+  "2692": [["0", 0.0, null], ["52.5", 8.3, null], ["-0.62", 11.9, null], ["26", 11.1, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["88K", 1.3, null], ["7,195", -0.9, null], ["0%", 2.2, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$4M", 6.1, null]], // Weber State
+  "110242": [["0", 0.0, null], ["~43.4", -12.0, null], ["-0.88", -3.0, null], ["0", -2.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["113K", 3.7, null], ["5,448", -2.6, null], ["0%", 2.7, null], ["#289", 7.4, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$35M", 40.8, null]], // West Florida
+  "2698": [["0", 0.0, null], ["44.6", -9.5, null], ["-1.11", -16.7, null], ["2", 1.6, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["145K", 6.3, null], ["3,996", -4.0, null], ["0%", 4.1, null], ["#415", 0.0, null, "On none of the five and no research figures, so it gets the lowest score."], ["–", -26.1, null]], // West Georgia
+  "2717": [["0", 0.0, null], ["44.7", -9.3, null], ["-0.89", -3.9, null], ["8", 2.8, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["132K", 5.3, null], ["10,031", 1.9, null], ["1%", 2.9, null], ["#231", 12.1, null, "US News national #231."], ["$2M", -2.6, null]], // Western Carolina
+  "2710": [["0", 0.0, null], ["46.7", -4.8, null], ["-0.84", -1.0, null], ["29", 11.4, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["96K", 2.1, null], ["5,009", -3.0, null], ["0%", 2.9, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$3M", 1.8, null]], // Western Illinois
+  "2729": [["1", 3.6, null], ["51.1", 5.1, null], ["-0.60", 12.6, null], ["23", 11.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["152K", 6.8, null], ["9,435", 1.3, null], ["0%", 3.7, null], ["#96", 30.2, null, "US News national #51, QS about #926, Times Higher Education about #701, US News Global #1049."], ["$72M", 51.8, null]], // William & Mary
+  "2747": [["0", 0.0, null], ["50.5", 3.8, null], ["-0.65", 9.9, null], ["0", -2.7, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["145K", 6.3, null], ["5,812", -2.2, null], ["0%", 3.1, null], ["#94", 30.7, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["–", -26.1, null]], // Wofford
+  "43": [["30", 22.2, null], ["49.8", 2.1, null], ["-0.51", 17.7, null], ["22", 9.2, null], ["100", 27.2, null, "2 Heisman winners (1936, 1937)."], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["288K", 15.5, null], ["12,114", 3.9, null], ["0%", 4.8, null], ["#5", 90.0, null, "US News national #4, QS #21, Times Higher Education #10, ARWU #11, US News Global #8."], ["$1.11B", 93.6, null]], // Yale
+  "2754": [["0", 0.0, null], ["56.0", 16.1, null], ["-0.48", 19.5, null], ["15", 8.6, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["167K", 7.9, null], ["11,576", 3.4, null], ["2%", 3.3, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$4M", 5.5, null]], // Youngstown State
+  "1000012": [["0", 0.0, null], ["~48.0", -1.9, null], ["-0.70", 7.0, null], ["20", 8.9, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["151K", 6.8, null], ["–", -7.9, null], ["–", -5.5, null], ["#131", 23.8, null, "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."], ["$17M", 30.1, null]], // Cal State Fullerton
+  "1000006": [["0", 0.0, null], ["~54.3", 12.3, null], ["-0.46", 20.8, null], ["27", 12.6, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["154K", 6.9, null], ["–", -7.9, null], ["–", -5.5, null], ["#164", 19.2, null, "US News national #109, QS about #1301, Times Higher Education #1001, US News Global #1790."], ["$20M", 31.9, null]], // Long Beach State
+  "1000044": [["2", 6.3, null], ["~52.3", 7.7, null], ["-0.54", 16.3, null], ["23", 8.1, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["130K", 5.1, null], ["–", -7.9, null], ["–", -5.5, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$6M", 12.8, null]], // Pacific
+  "1000058": [["0", 0.0, null], ["~44.9", -8.8, null], ["-0.82", 0.1, null], ["24", 9.9, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["168K", 8.0, null], ["–", -7.9, null], ["–", -5.5, null], ["#204", 14.6, null, "US News national #231, QS about #1101, Times Higher Education about #701, ARWU about #751, US News Global #793."], ["$122M", 59.8, null]], // Texas-Arlington
+  "2704": [["0", 0.0, null], ["~39.1", -21.8, null], ["-1.04", -12.5, null], ["27", 12.5, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["63K", -1.4, null], ["1,433", -6.5, null], ["0%", -5.5, null], ["#415", 0.0, null, "On none of the five, so estimated from research spending."], ["$8M", 18.1, null]], // West Texas
+  "1000063": [["0", 0.0, null], ["~46.5", -5.1, null], ["-0.76", 3.8, null], ["11", 5.8, null], ["0", 0.0, null], ["≤$100M", 0.0, null], ["≤$190M", 0.0, null], ["89K", 1.4, null], ["–", -7.9, null], ["–", -5.5, null], ["#87", 32.3, null, "On none of the five, so estimated from research spending."], ["$199M", 67.4, null]], // Wichita State
 });

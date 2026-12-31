@@ -13,6 +13,7 @@ const ALIASES = {
   "152": ["North Carolina State"],
   "193": ["Miami (Ohio)"],
   "219": ["Penn"],
+  "221": ["Pitt"],
   "235": ["Memphis State"],
   "236": ["Tennessee-Chattanooga"],
   "249": ["North Texas State"],
