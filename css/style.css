@@ -106,6 +106,29 @@ main { flex: 1; min-height: 0; display: grid; grid-template-columns: 300px minma
 .details thead th:nth-child(4) { width: 43px; }
 .details thead th:nth-child(5) { width: 34px; }
 .details .value { padding-left: 9px; }
+.details tbody tr { cursor: help; }
+.details tbody tr:hover, .details tbody tr:focus { background: #eef3fa; }
+.details tbody tr:focus-visible { outline-offset: -2px; }
+
+.tip {
+  position: fixed;
+  z-index: 20;
+  width: min(300px, calc(100vw - 24px));
+  padding: 12px 14px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 13.5px;
+  line-height: 1.4;
+  box-shadow: 0 6px 20px rgb(0 0 0 / 35%);
+  pointer-events: none;
+}
+.tip[hidden] { display: none; }
+.tip h3 { margin: 0 0 4px; font: 700 18px/1.2 var(--display); }
+.tip p { margin: 0; }
+.tip .note, .tip .share { margin-top: 8px; }
+.tip .share { color: var(--flag); }
+
 .bar { display: block; height: 6px; border-radius: 3px; background: var(--rule); overflow: hidden; }
 .bar i { display: block; height: 100%; background: #4a7fc4; }
 

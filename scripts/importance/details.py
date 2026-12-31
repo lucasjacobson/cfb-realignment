@@ -9,19 +9,46 @@ import numpy as np
 from common import BY_ID, RAW, ROOT, SCHOOLS, TEAMS, find_school, find_team, read_csv
 from measures import AUDIENCE, scale
 
-# Part of the score: (label, what the figure is)
+# Part of the score: (label in the table, title of its pop-up, how it's calculated)
 PARTS = {
-    "football_value": ("Football value", "The Athletic's 2026 estimate. Schools it left out count as its lowest value"),
-    "department_value": ("Athletics value", "CNBC's 2025 estimate for the whole department. Schools it left out count as its lowest value"),
-    "polls": ("Top 25 finishes", "Seasons in TipTop25's final top 25, 1901-2025"),
-    "fans": ("Estimated fans", "Modeled from population, local interest, distance and team strength"),
-    "attendance": ("Avg. attendance", "Home games since 2002, recent seasons counting more"),
-    "tv": ("On major TV", "Regular-season games since 2016 on ABC, CBS, NBC, Fox or ESPN"),
-    "sagarin": ("Sagarin rating", "Average since 1998, recent seasons counting more"),
-    "score_rating": ("Game rating", "From every game score since 1869, recent seasons counting more. 0 is about average"),
-    "draft": ("NFL draft picks", "Players drafted since 1970"),
-    "academics": ("US News rank", "National universities; – means not ranked there. The score also blends in four global rankings"),
-    "research": ("Research a year", "Average R&D spending since 2010, recent years counting more; – means not listed by NSF"),
+    "football_value": ("Football (Athletic)", "Football program value",
+        "The Athletic's 2026 estimate of what the football program is worth. It covers 68 schools. The rest "
+        "count as its lowest value, shown with a ≤. CNBC values athletic departments by a different method, "
+        "so the two dollar figures can't be compared."),
+    "department_value": ("Athletics (CNBC)", "Athletic department value",
+        "CNBC's 2025 estimate of what the whole athletic department is worth. It covers 75 schools. The rest "
+        "count as its lowest value, shown with a ≤. The Athletic values football by a different method, so "
+        "this can come out lower than football alone."),
+    "polls": ("Top 25 finishes", "Final top 25 finishes",
+        "Seasons finished in TipTop25's top 25, 1901–2025. For the score, a #1 finish earns 25 points, down "
+        "to 1 point for #25, and a season's points halve in value every 25 years."),
+    "fans": ("Estimated fans", "Estimated number of fans",
+        "A model, not a survey. It takes each county's population and local interest in college football "
+        "(from Google Trends), then splits those fans between teams by strength, distance and home state."),
+    "attendance": ("Avg. attendance", "Average home attendance",
+        "Average crowd at regular-season home games since 2002, leaving out 2020 and neutral sites. A "
+        "season's weight halves every 10 years. Source: ESPN."),
+    "tv": ("On major TV", "Television draw",
+        "The figure is the share of regular-season games since 2016 on ABC, CBS, NBC, Fox or ESPN. The score "
+        "uses an assumed audience for every network and splits the credit with the opponent. A season's "
+        "weight halves every 5 years."),
+    "sagarin": ("Sagarin rating", "Sagarin rating",
+        "Average of Jeff Sagarin's computer ratings, 1998–2025, which measure how strong a team was each "
+        "season. A season's weight halves every 10 years."),
+    "score_rating": ("Game rating", "Rating from game scores",
+        "Our own rating from the score of every game since 1869, adjusted for opponent and home field, with "
+        "blowouts counting a little less. Higher is better. A season's weight halves every 25 years. "
+        "Source: CollegeFootballData."),
+    "draft": ("NFL draft picks", "NFL draft picks",
+        "Players drafted since 1970. For the score, early picks are worth more, and a draft's weight halves "
+        "every 25 years. Source: Wikipedia."),
+    "academics": ("Academic rank", "Academic ranking",
+        "A blend of up to five rankings, on the scale of US News national ranks: half US News national, half "
+        "the average of four global rankings. US News counts for more when a school is on fewer than three "
+        "global lists."),
+    "research": ("Research spending", "Research spending",
+        "Average yearly research and development spending, 2010–2025. A year's weight halves every 10 years. "
+        "A dash means the National Science Foundation doesn't list the school, so it gets the lowest score."),
 }
 
 
@@ -44,7 +71,6 @@ def figures(measures, estimated, fans):
     games = [g for g in read_csv(RAW / "games.csv") if g["season_type"] == "regular" and int(g["season"]) >= 2016]
     major = [g for g in games if any(AUDIENCE.get(n, 0) >= 2 for n in g["networks"].split("|"))]
     played, shown = (count(BY_ID.get(g[side]) for g in some for side in ("home_id", "away_id")) for some in (games, major))
-    us_news = {r["school"]: r["usnwr_nu"] for r in read_csv(RAW / "academic_rankings.csv")}
     funded = {r["school"] for r in read_csv(RAW / "research_spending.csv")}
     return {
         "football_value": value("football_value"),
@@ -57,23 +83,49 @@ def figures(measures, estimated, fans):
         "score_rating": [f"{v:+.2f}" for v in measures["score_rating"]],
         "draft": [str(n) for n in count(
             find_team(r["college_team"]) if r["college_team"] else None for r in read_csv(RAW / "draft_picks.csv"))],
-        "academics": [f"#{us_news[s]}" if us_news.get(s) else "–" for s in SCHOOLS],
+        "academics": [f"#{np.exp(-v):.0f}" for v in measures["academics"]],
         "research": [money(np.exp(v) * 1e3) if s in funded else "–" for s, v in zip(SCHOOLS, measures["research"])],
     }
+
+
+def academic_notes():
+    """The rankings behind each school's blended academic rank, or how it was set without them."""
+    lists = {"usnwr_nu": "US News national", "qs_w": "QS", "thes_w": "Times Higher Education", "arwu_w": "ARWU",
+             "usnwr_w": "US News Global"}
+    funded = {r["school"] for r in read_csv(RAW / "research_spending.csv")}
+    notes = {}
+    for r in read_csv(RAW / "academic_rankings.csv"):
+        # A half means the middle of a band such as 301-400
+        found = [f"{name} {'about ' if float(r[k]) % 1 else ''}#{np.ceil(float(r[k])):.0f}"
+                 for k, name in lists.items() if r[k]]
+        if r["school"] in ("Army", "Navy", "Air Force"):
+            note = "Set to #50 by judgment: US News ranks the service academies with liberal arts colleges."
+        elif found:
+            note = ", ".join(found) + "."
+        elif r["forbes"] or r["the_wsj"] or r["wamo_nu"]:
+            note = "On none of the five, so estimated from Forbes, Wall Street Journal or Washington Monthly."
+        elif r["school"] in funded:
+            note = "On none of the five, so estimated from research spending."
+        else:
+            note = "On none of the five and no research figures, so it gets the lowest score."
+        notes[r["school"]] = note
+    return notes
 
 
 def write_details(measures, estimated, fans, weights):
     shown = figures(measures, estimated, fans)
     points = {k: scale(measures[k]) for k in weights}
     rank = {k: [1 + int((v > x + 1e-9).sum()) for x in v] for k, v in points.items()}
-    parts = [{"label": PARTS[k][0], "about": PARTS[k][1], "weight": 100 * w / sum(weights.values())}
+    parts = [{"label": PARTS[k][0], "title": PARTS[k][1], "about": PARTS[k][2], "weight": 100 * w / sum(weights.values())}
              for k, w in weights.items()]
+    notes = academic_notes()
     text = lambda x: json.dumps(x, ensure_ascii=False)
     lines = "".join(
-        f'  "{t["id"]}": {text([[shown[k][i], round(float(points[k][i]), 1), rank[k][i]] for k in weights])},'
+        f'  "{t["id"]}": {text([[shown[k][i], round(float(points[k][i]), 1), rank[k][i]]
+                                    + ([notes[t["school"]]] if k == "academics" else []) for k in weights])},'
         f' // {t["school"]}\n' for i, t in enumerate(TEAMS))
     (ROOT / "js" / "details.js").write_text(
         "// Generated by scripts/importance/score.py. Do not edit by hand.\n"
-        "// The parts of the importance score, and each team's [figure, 0-100 value, rank] for every part\n"
+        "// The parts of the importance score, and each team's [figure, 0-100 value, rank, optional note] for every part\n"
         f"const PARTS = {json.dumps(parts, ensure_ascii=False, indent=2)};\nconst DETAILS = {{\n{lines}}};\n",
         "utf8", newline="\n")

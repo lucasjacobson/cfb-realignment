@@ -283,19 +283,43 @@ function renderDetails() {
     const [figure, value, rank] = team ? DETAILS[team.id][i] : ["–", 0, null];
     const bar = el("i");
     bar.style.width = `${value}%`;
-    return el(
+    const row = el(
       "tr",
-      { title: part.about + (team ? `\n${team.school} gets ${value} out of 100` : "") },
+      { tabIndex: 0 },
       el("th", { scope: "row", textContent: part.label }),
       el("td", { className: "weight", textContent: `${part.weight}%` }),
       el("td", { textContent: figure }),
       el("td", { className: "value" }, el("span", { className: "bar" }, bar)),
       el("td", { className: "place", textContent: rank ? `#${rank}` : "–" })
     );
+    row.dataset.part = i;
+    row.setAttribute("aria-describedby", "tip");
+    return row;
   });
   const headings = ["Part", "Weight", "Figure", "0–100", "Rank"].map((text) => el("th", { scope: "col", textContent: text }));
   $("details").replaceChildren(head, el("table", {}, el("thead", {}, el("tr", {}, ...headings)), el("tbody", {}, ...rows)));
   document.body.classList.toggle("viewing", Boolean(team));
+  hideTip();
+}
+
+/** Pop up how a row's part of the score is calculated, beside the box or, on phones, above the row. */
+function showTip(row) {
+  const part = PARTS[row.dataset.part];
+  const team = teamById.get(viewed);
+  const [, value, , note] = team ? DETAILS[team.id][row.dataset.part] : [];
+  const share = `${part.weight}% of the score.` + (team ? ` ${team.school} gets ${value} out of 100.` : "");
+  const tip = $("tip");
+  tip.replaceChildren(el("h3", { textContent: part.title }), el("p", { textContent: part.about }), ...(note ? [el("p", { className: "note", textContent: `${team.school}: ${note}` })] : []), el("p", { className: "share", textContent: share }));
+  tip.hidden = false;
+  const box = row.getBoundingClientRect();
+  const beside = box.right + 24 + tip.offsetWidth <= innerWidth;
+  const top = beside ? box.top + box.height / 2 - tip.offsetHeight / 2 : box.top - tip.offsetHeight - 6;
+  tip.style.left = `${beside ? box.right + 24 : (innerWidth - tip.offsetWidth) / 2}px`;
+  tip.style.top = `${Math.max(8, Math.min(top, innerHeight - tip.offsetHeight - 8))}px`;
+}
+
+function hideTip() {
+  $("tip").hidden = true;
 }
 
 function view(id) {
@@ -453,6 +477,7 @@ document.addEventListener("click", (e) => {
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
     if (drag) return endDrag(false);
+    hideTip();
     selected.clear();
     renderSelection();
   } else if ((e.ctrlKey || e.metaKey) && !e.shiftKey && e.key.toLowerCase() === "z" && !e.target.closest("input")) {
@@ -477,5 +502,17 @@ $("clear").addEventListener("click", () => change((s) => (s.placement = {}), "Al
 $("reset").textContent = `Reset to ${SEASON}`;
 $("reset").addEventListener("click", () => change((s) => Object.assign(s, defaultState()), `Reset to ${SEASON} conferences`));
 $("search").addEventListener("input", renderSearch);
+
+// Hovering with a mouse, tabbing to a row or tapping it (which focuses it) explains that part of the score.
+const partRow = (e) => e.target.closest("tr[data-part]");
+$("details").addEventListener("pointerover", (e) => {
+  if (e.pointerType !== "mouse" || drag?.active) return;
+  if (partRow(e)) showTip(partRow(e));
+  else hideTip();
+});
+$("details").addEventListener("pointerleave", (e) => e.pointerType === "mouse" && hideTip());
+$("details").addEventListener("focusin", (e) => partRow(e) && showTip(partRow(e)));
+$("details").addEventListener("focusout", hideTip);
+$("details").addEventListener("scroll", hideTip);
 
 render();
