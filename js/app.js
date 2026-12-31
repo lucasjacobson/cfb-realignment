@@ -468,16 +468,20 @@ function conferenceCard(conf, teamIds) {
   return card;
 }
 
+const NEARBY = 3; // places over which a pair's pull on the order drops to about a third
+
 /**
  * Order teams so the darkest cells sit near the diagonal, which puts teams that fit together side by side.
- * It minimizes the sum of each pair's shade times the number of places between the two teams. Trying every
- * order would take far too long, so it starts from several sensible orders, slides one team at a time to its
- * best place until nothing helps, and keeps the best result.
+ * It adds up each pair's shade, counted less the more places apart the two teams are, and looks for the highest
+ * total. So only nearby places matter much, and a remote team stays with its neighbors. Trying every order would
+ * take far too long: it starts from several sensible orders, moves or flips runs of teams until nothing helps, and
+ * keeps the best result.
  */
 function groupTeams(grid, teamIds) {
   const n = teamIds.length;
   if (n < 2) return teamIds;
   const shades = teamIds.map((a) => teamIds.map((b) => (a === b ? 0 : grid.shade(grid.value(a, b)))));
+  const near = teamIds.map((_, places) => Math.exp(-places / NEARBY));
   const all = teamIds.map((_, i) => i);
 
   // Begin with one team, then keep adding the team closest to those already placed, recent ones most
@@ -494,40 +498,67 @@ function groupTeams(grid, teamIds) {
     return order;
   };
 
+  /** Swap the teams at places p and p + 1, and return how much that adds to the total. */
+  const swap = (order, p) => {
+    const a = shades[order[p]], b = shades[order[p + 1]];
+    let gain = 0;
+    for (let k = 0; k < p; k++) gain += (b[order[k]] - a[order[k]]) * (near[p - k] - near[p + 1 - k]);
+    for (let k = p + 2; k < n; k++) gain += (a[order[k]] - b[order[k]]) * (near[k - p - 1] - near[k - p]);
+    [order[p], order[p + 1]] = [order[p + 1], order[p]];
+    return gain;
+  };
+
+  /** The best place for the run of teams that starts at a place, found by sliding it both ways. */
+  const slide = (order, start, length) => {
+    let best = { gain: 1e-9, order };
+    for (const step of [-1, 1]) {
+      const trial = order.slice();
+      let gain = 0;
+      for (let at = start; step < 0 ? at > 0 : at + length < n; at += step) {
+        // The team being passed moves to the other side of the run, one swap at a time
+        for (let i = 0; i < length; i++) gain += swap(trial, step < 0 ? at - 1 + i : at + length - 1 - i);
+        if (gain > best.gain) best = { gain, order: trial.slice() };
+      }
+    }
+    return best.order;
+  };
+
+  /** How much reversing the teams from one place to another adds to the total. */
+  const flipGain = (order, from, to) => {
+    let gain = 0;
+    for (let p = from; p <= to; p++) {
+      const row = shades[order[p]], flipped = from + to - p;
+      for (let k = 0; k < from; k++) gain += row[order[k]] * (near[flipped - k] - near[p - k]);
+      for (let k = to + 1; k < n; k++) gain += row[order[k]] * (near[k - flipped] - near[k - p]);
+    }
+    return gain;
+  };
+
   const improve = (order) => {
     for (let improved = true; improved; ) {
       improved = false;
-      for (const team of all) {
-        const others = order.filter((i) => i !== team);
-        // Moving the team one place to the right changes the cost by its shades and by those of the team it
-        // passes, which ends up one place closer to everything on its left
-        const total = shades[team].reduce((sum, shade) => sum + shade, 0);
-        let before = 0;
-        let cost = 0;
-        const costs = [0];
-        others.forEach((other, place) => {
-          let otherSides = 0;
-          others.forEach((third, i) => (otherSides += i < place ? -shades[other][third] : shades[other][third]));
-          const shade = shades[team][other];
-          cost += before - (total - before - shade) + otherSides;
-          before += shade;
-          costs.push(cost);
-        });
-        const from = order.indexOf(team);
-        const to = costs.reduce((best, c, i) => (c < costs[best] - 1e-9 ? i : best), from);
-        if (to === from) continue;
-        others.splice(to, 0, team);
-        order = others;
-        improved = true;
+      for (let length = 1; length <= 3; length++) {
+        for (let start = 0; start + length <= n; start++) {
+          const moved = slide(order, start, length);
+          if (moved !== order) improved = true;
+          order = moved;
+        }
+      }
+      for (let from = 0; from < n; from++) {
+        for (let to = from + 1; to < n; to++) {
+          if (flipGain(order, from, to) <= 1e-9) continue;
+          order = [...order.slice(0, from), ...order.slice(from, to + 1).reverse(), ...order.slice(to + 1)];
+          improved = true;
+        }
       }
     }
-    let cost = 0;
-    for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) cost += shades[order[i]][order[j]] * (j - i);
-    return { order, cost };
+    let total = 0;
+    for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) total += shades[order[i]][order[j]] * near[j - i];
+    return { order, total };
   };
 
   const starts = [all, ...all.slice(0, n > 30 ? 3 : n).map(chain)];
-  const { order } = starts.map(improve).reduce((best, next) => (next.cost < best.cost - 1e-9 ? next : best));
+  const { order } = starts.map(improve).reduce((best, next) => (next.total > best.total + 1e-9 ? next : best));
   const grouped = order.map((i) => teamIds[i]);
   // Either direction is equally good, so run from west to east: longitude should rise down the list
   const trend = grouped.reduce((sum, id, place) => sum + (place - (n - 1) / 2) * CAMPUSES[id][1], 0);
